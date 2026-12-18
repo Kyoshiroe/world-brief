@@ -1,6 +1,6 @@
 {
  "world": {
-  "updated": "2026-12-18T15:01+00:00",
+  "updated": "2026-12-18T20:32+00:00",
   "outlets": [
    "Al Jazeera",
    "BBC News",
@@ -18,18 +18,13 @@
     "text": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
     "outlet": "BBC News",
     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-18T14:44+00:00",
+    "date": "2026-12-18T18:22+00:00",
     "topic": "Conflict",
     "others": [
      {
       "outlet": "CBS News",
       "title": "Ukraine strikes bridge linking Russia to Crimea, Moscow says",
       "url": "https://www.cbsnews.com/news/ukraine-russia-crimea-kerch-bridge-moscow-strike/"
-     },
-     {
-      "outlet": "Al Jazeera",
-      "title": "Ukraine strikes key bridge that connects Russia with Crimea",
-      "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss"
      },
      {
       "outlet": "The Guardian",
@@ -42,12 +37,35 @@
     "lon": 31.3
    },
    {
+    "title": "16 migrants, including 8 children, dead in shipwreck off Italian island",
+    "text": "Lampedusa sits just 90 miles off the coast of Tunisia and is an entry point for migrants hoping to reach Europe.",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/",
+    "date": "2026-12-18T16:35+00:00",
+    "topic": "Humanitarian",
+    "others": [
+     {
+      "outlet": "BBC News",
+      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
+      "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss"
+     }
+    ],
+    "place": "Italy",
+    "lat": 43.4,
+    "lon": 12.4
+   },
+   {
     "title": "What Sara Duterte's ouster means for Philippine politics",
     "text": "The impeachment of Philippine Vice President Sara Duterte has upended the nation's 2028 presidential race. But \"Dutertismo,\" the political movement her family has inspired, is far from over. Ana P. Santos reports.",
     "outlet": "DW",
     "url": "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-world-4025-rdf",
     "date": "2026-12-18T13:35+00:00",
-    "topic": "Politics",
+    "topic": "Crime and justice",
     "others": [
      {
       "outlet": "NPR",
@@ -60,11 +78,6 @@
       "url": "https://news.sky.com/story/philippines-vice-president-sara-duterte-removed-from-post-over-unexplained-wealth-13624830"
      },
      {
-      "outlet": "BBC News",
-      "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
-      "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss"
-     },
-     {
       "outlet": "New York Times",
       "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
       "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html"
@@ -75,32 +88,32 @@
     "lon": 121.6
    },
    {
-    "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
-    "text": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of Parliament with an elected \"Senate of the Nations and Regions.\"",
-    "outlet": "NPR",
-    "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
-    "date": "2026-12-18T10:10+00:00",
+    "title": "German states back motion which could lead to ban of far-right AfD party",
+    "text": "Germany’s upper house of parliament has backed a non-binding motion which could lead to a ban on the far-right Alternative for Germany (AfD) party.",
+    "outlet": "Sky News",
+    "url": "https://news.sky.com/story/german-states-back-motion-which-could-lead-to-ban-of-far-right-afd-party-13625362",
+    "date": "2026-12-18T18:49+00:00",
     "topic": "Politics",
     "others": [
      {
-      "outlet": "CBS News",
-      "title": "U.K. leader Andy Burnham announces plan to abolish House of Lords",
-      "url": "https://www.cbsnews.com/news/uk-house-of-lords-andy-burnham-plan-to-abolish-parliamentary-chamber/"
+      "outlet": "BBC News",
+      "title": "German states back commission to assess possible ban on far-right AfD",
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
      },
      {
       "outlet": "New York Times",
-      "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
-      "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html"
+      "title": "German States Vote to Explore a Ban on the Far-Right AfD Party",
+      "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html"
      },
      {
-      "outlet": "Al Jazeera",
-      "title": "UK plans to abolish 700-year-old House of Lords: What happens next?",
-      "url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next?traffic_source=rss"
+      "outlet": "The Guardian",
+      "title": "German states appoint working group to examine possible AfD ban",
+      "url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd"
      }
     ],
-    "place": "United Kingdom",
-    "lat": 53.8,
-    "lon": -2.6
+    "place": "Germany",
+    "lat": 51.1,
+    "lon": 10.3
    },
    {
     "title": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
@@ -121,87 +134,90 @@
     "lon": 35
    },
    {
-    "title": "Bondi inquiry finds no intelligence failure before deadly attack on Jewish event",
-    "text": "An inquiry into the mass shooting at Bondi Beach has found \"no reasonable basis\" that intelligence agencies or more police could have prevented it.",
-    "outlet": "Sky News",
-    "url": "https://news.sky.com/story/bondi-beach-shooting-inquiry-finds-no-intelligence-failure-before-attack-on-jewish-hanukkah-event-13625223",
-    "date": "2026-12-18T08:56+00:00",
-    "topic": "Crime and justice",
+    "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
+    "text": "PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
+    "date": "2026-12-18T20:06+00:00",
+    "topic": "Conflict",
     "others": [
      {
       "outlet": "BBC News",
-      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-      "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss"
+      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "place": "Lebanon",
+    "lat": 33.9,
+    "lon": 35.9
+   },
+   {
+    "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
+    "text": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of Parliament with an elected \"Senate of the Nations and Regions.\"",
+    "outlet": "NPR",
+    "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
+    "date": "2026-12-18T09:06+00:00",
+    "topic": "Politics",
+    "others": [
+     {
+      "outlet": "CBS News",
+      "title": "U.K. leader Andy Burnham announces plan to abolish House of Lords",
+      "url": "https://www.cbsnews.com/news/uk-house-of-lords-andy-burnham-plan-to-abolish-parliamentary-chamber/"
      },
      {
       "outlet": "New York Times",
-      "title": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
-      "url": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html"
-     }
-    ]
-   },
-   {
-    "title": "14 migrants, including 6 children, dead in shipwreck off Italian island",
-    "text": "Lampedusa sits just 90 miles off the coast of Tunisia and is an entry point for migrants hoping to reach Europe.",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/",
-    "date": "2026-12-18T12:05+00:00",
-    "topic": "Humanitarian",
-    "others": [
-     {
-      "outlet": "BBC News",
-      "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
-      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
+      "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
+      "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html"
      }
     ],
-    "place": "Italy",
-    "lat": 43.4,
-    "lon": 12.4
+    "place": "United Kingdom",
+    "lat": 53.8,
+    "lon": -2.6
    },
    {
-    "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
-    "text": "Meanwhile, Russian troops appear to be failing to gain territory and losing forward positions.",
+    "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
+    "text": "New government to keep troops in the war-torn enclave until objectives, including destruction of Hamas, have been met.",
     "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss",
-    "date": "2026-12-18T12:30+00:00",
+    "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
+    "date": "2026-12-18T18:23+00:00",
     "topic": "Conflict",
     "others": [],
-    "place": "Russia",
-    "lat": 65.9,
-    "lon": 95.7
-   },
-   {
-    "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
-    "text": "Tehran has also warned it will act against any country supporting the US naval blockade of its ports.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
-    "date": "2026-12-18T13:38+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Iran",
-    "lat": 32.5,
-    "lon": 54.5
+    "place": "Israel",
+    "lat": 31.5,
+    "lon": 35
    }
   ],
   "briefs": [
    {
-    "title": "Why Europe Struggles to Stop Russia’s Shadow War",
-    "text": "Western officials predict “hybrid” attacks will escalate in 2027, especially as artificial intelligence grows in sophistication. Here’s what you need to know.",
-    "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2026/12/18/world/europe/russia-hybrid-shadow-war-europe-what-to-know.html",
-    "date": "2026-12-18T09:41+00:00",
+    "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
+    "text": "German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb.",
+    "outlet": "DW",
+    "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-rdf",
+    "date": "2026-12-18T17:33+00:00",
     "topic": "Conflict",
     "others": [],
-    "place": "Russia",
-    "lat": 65.9,
-    "lon": 95.7
+    "place": "Germany",
+    "lat": 51.1,
+    "lon": 10.3
    },
    {
-    "title": "Trump Keeps Siding With Russia. Zelensky Is Fed Up.",
-    "text": "President Trump said Ukraine did not want to end the war. “Nonsense,” the Ukrainian president, Volodymyr Zelensky, replied.",
-    "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html",
-    "date": "2026-12-17T17:33+00:00",
+    "title": "Miliband warns US against renewing hostilities against Iran",
+    "text": "UK foreign secretary underlines impact of conflict on cost of living during summit of European and Middle Eastern ministers in Berlin The start of 2027 must bring an end to the Iran conflict through diplomacy and not escalation…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
+    "date": "2026-12-18T17:17+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "Eleven former officials sue Trump administration for revoking security clearances",
+    "text": "Officials, most of them senior ex-CIA officers, claim ‘adverse actions’ were undertaken solely for ‘political retribution’ Eleven former intelligence and military officials – including a former secretary of the US air force – are…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/18/trump-administration-security-clearances-lawsuit",
+    "date": "2026-12-18T19:21+00:00",
     "topic": "Conflict",
     "others": [],
     "place": "United States",
@@ -221,11 +237,23 @@
     "lon": 35
    },
    {
-    "title": "Former US marines pilot Daniel Duggan accused of ‘profound betrayal’ as he is extradited from Australia",
-    "text": "Duggan, accused by the US of illegally training Chinese military pilots, faces up to 65 years in prison Get our breaking news email , free app or daily news podcast Daniel Duggan faces up to 65 years in prison and will appear…",
-    "outlet": "The Guardian",
-    "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
-    "date": "2026-12-17T22:51+00:00",
+    "title": "China warns Japan to 'stop crossing the line' on Taiwan",
+    "text": "China and Japan have been trading barbs since November 2025, when Japanese PM Sanae Takaichi warned of the dangers a Chinese attack on Taiwan would pose. A new Japan-Taiwan trade deal is set to ramp up the pressure.",
+    "outlet": "DW",
+    "url": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-world-4025-rdf",
+    "date": "2026-12-18T14:51+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "China",
+    "lat": 36.7,
+    "lon": 103.4
+   },
+   {
+    "title": "Trump Keeps Siding With Russia. Zelensky Is Fed Up.",
+    "text": "President Trump said Ukraine did not want to end the war. “Nonsense,” the Ukrainian president, Volodymyr Zelensky, replied.",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html",
+    "date": "2026-12-17T17:33+00:00",
     "topic": "Conflict",
     "others": [],
     "place": "United States",
@@ -233,71 +261,42 @@
     "lon": -98.7
    },
    {
-    "title": "Freed captive leaves Israel, citing ‘civil war’ and ‘hatred’",
-    "text": "Rom Braslavski previously spoke of his desire to ‘hang’ Palestinian prisoners.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/18/freed-captive-leaves-israel-citing-civil-war-and?traffic_source=rss",
-    "date": "2026-12-18T12:06+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Israel",
-    "lat": 31.5,
-    "lon": 35
-   },
-   {
-    "title": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
-    "text": "Raja Abu Hatab is third infant in Gaza to die from extreme cold this winter, as officials warn figure is likely to rise.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss",
-    "date": "2026-12-18T12:17+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Palestine",
-    "lat": 31.9,
-    "lon": 35.3
-   },
-   {
-    "title": "India mine explosion deaths rise as hopes fade of finding survivors",
-    "text": "The number of people killed in an explosion at an underground coal mine in India has risen to 42 as hopes fade of finding survivors.",
-    "outlet": "Sky News",
-    "url": "https://news.sky.com/story/india-mine-explosion-deaths-rise-to-42-as-hopes-fade-of-finding-survivors-13625199",
-    "date": "2026-12-18T07:09+00:00",
+    "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+    "text": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-18T19:55+00:00",
     "topic": "General",
     "others": [
      {
       "outlet": "The Guardian",
-      "title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
-      "url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission"
+      "title": "Hundreds attend funeral of Jacky Jie Cai Liang as family calls for love, not hate",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/jacky-jie-cai-liang-funeral-new-york-city"
      }
     ],
-    "place": "India",
-    "lat": 22.8,
-    "lon": 79.5
+    "place": "China",
+    "lat": 36.7,
+    "lon": 103.4
    },
    {
-    "title": "US Congress overrides Trump's veto of Epstein files bill",
-    "text": "The vote in the Senate completes the bipartisan Congressional rebuke of President Donald Trump, after the House voted to override his veto. The votes are a clear sign of Trump's diminished influence in Washington.",
-    "outlet": "DW",
-    "url": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-world-4025-rdf",
-    "date": "2026-12-18T14:39+00:00",
-    "topic": "Politics",
-    "others": [
-     {
-      "outlet": "The Guardian",
-      "title": "Trump says he has ‘nothing to hide’ as Congress overrides veto on release of Epstein files – US politics live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates"
-     }
-    ],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
+    "title": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
+    "text": "US opposition stalled a deal for UK to return the islands to Mauritius and lease back military base.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
+    "date": "2026-12-18T18:50+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "United Kingdom",
+    "lat": 53.8,
+    "lon": -2.6
    }
   ]
  },
  "costa-rica": {
-  "updated": "2026-12-18T15:01+00:00",
+  "updated": "2026-12-18T20:32+00:00",
   "outlets": [
    "Delfino.cr",
+   "El Observador",
    "La Nación",
    "Monumental",
    "Semanario Universidad",
@@ -305,49 +304,51 @@
   ],
   "stories": [
    {
-    "title": "Banco Central responde por caso Del Monte: ¿Qué herramientas tiene para enfrentar la caída del dólar?",
-    "text": "Expresidente del BCCR cuestiona manejo de tasas de interés",
+    "title": "Laura Fernández y Salvador Padilla protagonizan tensa reunión: Mandataria calificó de “charlatanería” las pruebas",
+    "text": "Ante señalamientos por narcogobierno",
     "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/18/banco-central-responde-por-caso-del-monte-que-herramientas-tiene-para-enfrentar-la-caida-del-dolar/",
-    "date": "2026-12-18T14:31+00:00",
-    "topic": "Economy",
+    "url": "https://www.monumental.co.cr/2026/12/18/laura-fernandez-y-salvador-padilla-protagonizan-tensa-reunion-mandataria-califico-de-charlataneria-las-pruebas/",
+    "date": "2026-12-18T18:27+00:00",
+    "topic": "Crime and justice",
     "others": [
      {
-      "outlet": "Delfino.cr",
-      "title": "Banco Central rechaza culpar solo al tipo de cambio por el cierre de fincas de Del Monte",
-      "url": "https://delfino.cr/2026/12/banco-central-rechaza-culpar-solo-al-tipo-de-cambio-por-el-cierre-de-fincas-de-del-monte"
+      "outlet": "El Observador",
+      "title": "“En esas pruebas hay 14 nombres relacionados a su Gobierno”: Salvador Padilla y Laura Fernández protagonizan tenso intercambio en el Congreso",
+      "url": "https://observador.cr/en-esas-pruebas-hay-14-nombres-relacionados-a-su-gobierno-salvador-padilla-y-laura-fernandez-protagonizan-tenso-intercambio-en-el-congreso/"
      },
      {
       "outlet": "La Nación",
-      "title": "Banco Central afirma que cierre de fincas de Fresh Del Monte no se explica solo por la caída del dólar",
-      "url": "https://www.nacion.com/economia/banco-central-afirma-que-cierre-de-fincas-de-fresh/FOQVI2GVR5CBVM6GXHFTG6IM3E/story/"
+      "title": "Laura Fernández llega al Congreso con un notario a exigir pruebas de supuesto ‘narcogobierno’; Padilla le reproduce audios atribuidos a extraditable chino-tico",
+      "url": "https://www.nacion.com/politica/laura-fernandez-llega-al-congreso-con-un-notario/F5LOGAUX7RBZ5M2K2BIBXBY6KQ/story/"
      }
     ]
    },
    {
-    "title": "MEIC denuncia a tres outlets tras detectar irregularidades en comercios de San José y Alajuela",
-    "text": "Se exponen a multas de hasta ¢18,4 millones",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/18/meic-denuncia-a-tres-outlets-tras-detectar-irregularidades-en-comercios-de-san-jose-y-alajuela/",
-    "date": "2026-12-18T14:36+00:00",
-    "topic": "Crime and justice",
+    "title": "Magistrado Max Esquivel asume la presidencia del TSE",
+    "text": "Nuevo jerarca sustituye a Eugenia Zamora, recién pensionada. La entrada Magistrado Max Esquivel asume la presidencia del TSE aparece primero en Semanario Universidad .",
+    "outlet": "Semanario Universidad",
+    "url": "https://semanariouniversidad.com/pais/magistrado-max-esquivel-asume-la-presidencia-del-tse/",
+    "date": "2026-12-18T16:59+00:00",
+    "topic": "Politics",
     "others": [
      {
       "outlet": "Delfino.cr",
-      "title": "MEIC detecta incumplimientos en 8 de 9 comercios tipo outlet fiscalizados en San José y Alajuela",
-      "url": "https://delfino.cr/2026/12/meic-detecta-incumplimientos-en-8-de-9-comercios-tipo-outlet-fiscalizados-en-san-jose-y-alajuela"
+      "title": "Max Esquivel Faerron asume la presidencia del TSE",
+      "url": "https://delfino.cr/2026/12/max-esquivel-faerron-asume-la-presidencia-del-tse"
+     },
+     {
+      "outlet": "La Nación",
+      "title": "Max Esquivel Faerron es el nuevo presidente del TSE tras jubilación de Eugenia Zamora",
+      "url": "https://www.nacion.com/politica/max-esquivel-faerron-es-el-nuevo-presidente-del/2O3RDG7IMVBRBNWPKZ4U2LG5B4/story/"
      }
-    ],
-    "place": "San José",
-    "lat": 9.93,
-    "lon": -84.08
+    ]
    },
    {
-    "title": "ICE pide moderar uso de aires acondicionados ante El Niño y un sistema eléctrico bajo presión, según sus análisis",
-    "text": "Documento del ICE en Sicop admitió riesgo de desabastecimiento para 2027-2029. Aunque descarta apagones, anuncia generación térmica para respaldo",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/el-pais/ice-pide-moderar-uso-de-aires-acondicionados-ante/CPTYNEGSGRHDLPPDEPZ5JAWSJ4/story/",
-    "date": "2026-12-18T14:52+00:00",
+    "title": "ICE pide programar aires acondicionados a 23 °C para reducir consumo de electricidad durante época seca",
+    "text": "Institución promueve ahorro energético ante efectos de El Niño",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/18/ice-pide-programar-aires-acondicionados-a-23-c-para-reducir-consumo-de-electricidad-durante-epoca-seca/",
+    "date": "2026-12-18T16:49+00:00",
     "topic": "General",
     "others": [
      {
@@ -358,138 +359,165 @@
     ]
    },
    {
-    "title": "Banco Central mantiene comisiones que pagan comercios por recibir pagos con tarjeta para inicios del 2027",
-    "text": "Por recibir pagos con tarjeta",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/18/banco-central-mantiene-comisiones-que-pagan-comercios-por-recibir-pagos-con-tarjeta-para-inicios-del-2027/",
-    "date": "2026-12-18T14:40+00:00",
-    "topic": "Economy",
-    "others": [
-     {
-      "outlet": "La Nación",
-      "title": "Banco Central mantiene comisiones máximas por pagos con tarjetas para 2027",
-      "url": "https://www.nacion.com/economia/banco-central-mantiene-comisiones-maximas-por/4YRPC74TQZE45LB2SI4YLZIJ5M/story/"
-     }
-    ]
-   },
-   {
-    "title": "CCSS reanuda pago de licencias a cuidadores de pacientes terminales y menores gravemente enfermos",
-    "text": "Estas licencias estuvieron suspendidas desde finales de octubre y hasta el 15 de diciembre, debido a la falta de recursos del programa.",
-    "outlet": "Semanario Universidad",
-    "url": "https://semanariouniversidad.com/pais/ccss-reanuda-pago-de-licencias-a-cuidadores-de-pacientes-terminales-y-menores-gravemente-enfermos/",
-    "date": "2026-12-18T00:11+00:00",
-    "topic": "Health",
-    "others": [
-     {
-      "outlet": "La Nación",
-      "title": "CCSS reanuda pago de licencias de cuido tras recibir ¢991 millones",
-      "url": "https://www.nacion.com/el-pais/ccss-reanuda-pago-de-licencias-de-cuido-tras/4WR727EDCNBKFAC35S5XNJH4C4/story/"
-     }
-    ]
-   },
-   {
-    "title": "La vida, artístico poema de la muerte: San Francisco de Asís, la finitud y el cuidado de la casa común",
-    "text": "Vivir con autenticidad exige aceptar nuestras pequeñas muertes cotidianas.",
+    "title": "Restricción vehicular en San José se suspenderá del 22 de diciembre al 1 de enero",
+    "text": "La medida dejará de aplicarse durante las vacaciones colectivas del sector público y se retomará el lunes 4 de enero de 2027, con las placas terminadas en 1 y 2.",
     "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/la-vida-artistico-poema-de-la-muerte-san-francisco-de-asis-la-finitud-y-el-cuidado-de-la-casa-comun",
-    "date": "2026-12-18T13:36+00:00",
+    "url": "https://delfino.cr/2026/12/restriccion-vehicular-en-san-jose-se-suspendera-del-22-de-diciembre-al-1-de-enero",
+    "date": "2026-12-18T15:22+00:00",
     "topic": "General",
-    "others": []
+    "others": [
+     {
+      "outlet": "La Nación",
+      "title": "Restricción vehicular: estas son las fechas en que dejará de regir durante fin de año",
+      "url": "https://www.nacion.com/el-pais/restriccion-vehicular-estas-son-las-fechas-en-que/VWVBGJMLFJD4RLFGIVYKYQZGMQ/story/"
+     }
+    ],
+    "place": "San José",
+    "lat": 9.93,
+    "lon": -84.08
    },
    {
-    "title": "Sala Constitucional cierra el 2026 con récord de casos y presiones como nunca",
-    "text": "Magistrados ven señal de confianza de la población: recursos de amparo en salud casi se triplicaron entre 2018 y 2026 y asuntos votados llegaron casi a 50.000 en este año.",
+    "title": "Tres fuentes independientes confirman a ‘La Nación’ autenticidad de audios en los que el extraditable chino-tico habla de viaje con el gobierno y fiesta con el partido",
+    "text": "Tres fuentes independientes corroboraron a La Nación la autenticidad de las grabaciones en las que Guobin Tam Zhang menciona una misión comercial a Vietnam y una celebración del triunfo electoral del oficialismo.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/sucesos/tres-fuentes-independientes-confirman-a-la-nacion/IAZVHFRTIBDWXJAFSSAR4KBDJA/story/",
+    "date": "2026-12-18T18:05+00:00",
+    "topic": "Politics",
+    "others": [
+     {
+      "outlet": "El Observador",
+      "title": "Salvador Padilla recibió a Laura Fernández con dos audios del extraditable Goubin Tam Zhang que lo relacionarían con el Gobierno",
+      "url": "https://observador.cr/salvador-padilla-recibio-a-laura-fernandez-con-dos-audios-del-extraditable-goubin-tam-zhang-que-lo-relacionan-con-el-gobierno/"
+     }
+    ]
+   },
+   {
+    "title": "Costa Rica concreta primera extradición triple hacia Texas: entregan a expresidente del Municipal Liberia, alias “Noni” y alias “El Profe”",
+    "text": "Con la salida de Wilder Eusse, Jordie Picado Grijalba y Jonathan Álvarez Alfaro el país suma nueve costarricenses extraditados a Estados Unidos en 2026.",
     "outlet": "Semanario Universidad",
-    "url": "https://semanariouniversidad.com/pais/sala-constitucional-cierra-el-2026-con-record-de-casos-y-presiones-como-nunca/",
-    "date": "2026-12-18T13:00+00:00",
-    "topic": "Health",
-    "others": []
+    "url": "https://semanariouniversidad.com/pais/costa-rica-concreta-primera-extradicion-triple-hacia-texas-entregan-a-expresidente-del-municipal-liberia-alias-noni-y-alias-el-profe/",
+    "date": "2026-12-18T16:48+00:00",
+    "topic": "Crime and justice",
+    "others": [
+     {
+      "outlet": "La Nación",
+      "title": "La sonrisa del Gato, la última imagen de Jonathan Álvarez antes de ser extraditado. Wilder Eusse y Jordie Picado también viajaron a Texas",
+      "url": "https://www.nacion.com/sucesos/la-sonrisa-del-gato-la-ultima-imagen-de-jonathan/CVBWV2IOGFDS7GGRDCI2Q2FWIU/story/"
+     }
+    ],
+    "place": "Liberia",
+    "lat": 10.63,
+    "lon": -85.44
    },
    {
-    "title": "56% de marchamos aún no están pagados a dos semanas de finalizar periodo de cobro ordinario",
-    "text": "Menos de un millón de depósitos",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/18/56-de-marchamos-aun-no-estan-pagados-a-dos-semanas-de-finalizar-periodo-de-cobro-ordinario/",
-    "date": "2026-12-18T14:53+00:00",
-    "topic": "General",
-    "others": []
+    "title": "Vientos de hasta 95 km/h y escasas lluvias: así estará el tiempo este viernes en Costa Rica",
+    "text": "Una masa de aire seco sobre Centroamérica favorecerá condiciones de poca nubosidad y una muy baja probabilidad de precipitaciones.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/vientos-de-hasta-95-km-h-y-escasas-lluvias-asi-estara-el-tiempo-este-viernes-en-costa-rica/",
+    "date": "2026-12-18T16:20+00:00",
+    "topic": "Climate and nature",
+    "others": [
+     {
+      "outlet": "La Nación",
+      "title": "Masa de aire seco reducirá las lluvias en Costa Rica, pero persistirán los fuertes vientos",
+      "url": "https://www.nacion.com/sucesos/masa-de-aire-seco-reducira-las-lluvias-en-costa/PDQQAL3EPND7JF6PUWIC62BFS4/story/"
+     }
+    ]
+   },
+   {
+    "title": "Costa Rica extradita a Estados Unidos a Eusse, Noni y Profe",
+    "text": "El expresidente del Municipal Liberia, el hermano de alias Shock y un hombre ligado a una red internacional de cocaína son entregados a la DEA para enfrentar juicio en Texas; es la primera vez que el país envía a tres nacionales…",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/costa-rica-extradita-a-estados-unidos-a-eusse-noni-y-profe",
+    "date": "2026-12-18T15:10+00:00",
+    "topic": "Crime and justice",
+    "others": [
+     {
+      "outlet": "El Observador",
+      "title": "Video | Así abordaron el avión de la DEA el expresidente del Municipal Liberia, alias “Noni” y alias “Gato”",
+      "url": "https://observador.cr/video-asi-abordaron-el-avion-de-la-dea-el-expresidente-del-municipal-liberia-alias-noni-y-alias-gato/"
+     }
+    ],
+    "place": "Liberia",
+    "lat": 10.63,
+    "lon": -85.44
    }
   ],
   "briefs": [
    {
-    "title": "Max Esquivel Faerron asume la presidencia del TSE",
-    "text": "La magistratura también eligió a Zetty Bou Valverde como vicepresidenta del organismo electoral. Ambos nombramientos rigen desde el 17 de diciembre y corresponden a un período de tres años.",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/max-esquivel-faerron-asume-la-presidencia-del-tse",
-    "date": "2026-12-18T14:52+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Costa Rica es el segundo país del mundo con peores condiciones de tráfico, solo detrás de Nigeria",
-    "text": "Especialista en transporte y movilidad alerta sobre urgencia de que se valorice el carácter de “servicio público esencial” del transporte público.",
+    "title": "Sector agrícola cayó a peores niveles de empleo y producción desde antes de despidos de Del Monte",
+    "text": "Empleo agrícola representó apenas 8,7% de empleo total y PIB agrícola a 2,9% del PIB total. Hace una década, representaban el 12% del empleo y el 5% de la producción. Reducción de área sembrada en últimos 4 años fue de un 14,5%.",
     "outlet": "Semanario Universidad",
-    "url": "https://semanariouniversidad.com/pais/costa-rica-es-el-segundo-pais-del-mundo-con-peores-condiciones-de-trafico-solo-detras-de-nigeria/",
-    "date": "2026-12-18T13:30+00:00",
-    "topic": "General",
+    "url": "https://semanariouniversidad.com/pais/sector-agricola-cayo-a-peores-niveles-de-empleo-y-produccion-desde-antes-de-despidos-de-del-monte/",
+    "date": "2026-12-18T18:09+00:00",
+    "topic": "Economy",
     "others": []
    },
    {
-    "title": "En vivo: Tres extraditables salen hoy de Costa Rica rumbo a Estados Unidos",
-    "text": "Dos costarricenses y un colombiano naturalizado tico saldrán este viernes por la mañana rumbo a Texas, Estados Unidos, para responder acusaciones por tráfico internacional de drogas.",
+    "title": "Pilar Cisneros descalifica audios presentados por Salvador Padilla; en 2023, gobierno de Rodrigo Chaves sustentó denuncia de ‘megacaso’ en un TikTok",
+    "text": "Pilar Cisneros cuestionó los audios de Salvador Padilla, pese a que en 2023 el Gobierno de Rodrigo Chaves sustentó la denuncia de un ‘megacaso’ de evasión fiscal en un tiktok.",
     "outlet": "La Nación",
-    "url": "https://www.nacion.com/sucesos/en-vivo-tres-estraditables-salen-hoy-de-costa-rica/JEVVFPNYGFENBDXCWBNESRK2IM/story/",
-    "date": "2026-12-18T14:45+00:00",
+    "url": "https://www.nacion.com/politica/pilar-cisneros-descalifica-audios-presentados-por/C4C77TXSFNEGNHPOZYJ7MXO5JU/story/",
+    "date": "2026-12-18T18:48+00:00",
+    "topic": "Politics",
+    "others": []
+   },
+   {
+    "title": "Costa Rica impulsa uso de la inteligencia artificial en salud para mejorar la atención de pacientes",
+    "text": "La Agenda Nacional de Inteligencia Artificial en Salud 2025–2030 es una hoja de ruta de política pública que propone un marco de acción para la incorporación responsable de la IA en salud, alineado con los principios de ética…",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/costa-rica-impulsa-uso-de-la-inteligencia-artificial-en-salud-para-mejorar-la-atencion-de-pacientes",
+    "date": "2026-12-18T20:15+00:00",
+    "topic": "Health",
+    "others": []
+   },
+   {
+    "title": "Diputado PLN y Fernández se encararon sobre presuntas pruebas de «narcogobierno» y un audio comprometedor atribuido a Tam",
+    "text": "Encuentro en oficina del legislador se convirtió en un altercado, con la mandataria diciendo que fue \"una pérdida de tiempo\" y que destruiría los documentos recibidos.",
+    "outlet": "Semanario Universidad",
+    "url": "https://semanariouniversidad.com/pais/diputado-pln-y-fernandez-se-encararon-sobre-presuntas-pruebas-de-narcogobierno-y-un-audio-comprometedor-atribuido-a-tam/",
+    "date": "2026-12-18T19:08+00:00",
     "topic": "Crime and justice",
     "others": []
    },
    {
-    "title": "Cómo disfrutar las celebraciones de Navidad sin terminar con el abdomen inflamado",
-    "text": "¿Las cenas de Navidad le inflaman el estómago? Conozca qué errores al comer pueden provocar distensión abdominal, cómo prevenirla y cuándo consultar al médico",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/mi-bienestar/como-disfrutar-las-celebraciones-de-navidad-sin/XU6XQ52E25CM3AX7URMSRZYC6Y/story/",
-    "date": "2026-12-18T14:41+00:00",
+    "title": "CCSS prevé recibir en febrero ofertas para hospitales de Guápiles y Limón: El de Cartago se encuentra en fase de diseño",
+    "text": "En procesos de contratación para el 2027",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/18/ccss-preve-recibir-en-febrero-ofertas-para-hospitales-de-guapiles-y-limon-el-de-cartago-se-encuentra-en-fase-de-diseno/",
+    "date": "2026-12-18T18:11+00:00",
+    "topic": "Health",
+    "others": [],
+    "place": "Guápiles",
+    "lat": 10.21,
+    "lon": -83.79
+   },
+   {
+    "title": "La trágica muerte de una moderadora de Facebook e Instagram y la lucha de su familia por justicia",
+    "text": "Advertencia: esta historia contiene detalles que algunos lectores podrían encontrar perturbadores.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/la-tragica-muerte-de-una-moderadora-de-facebook-e-instagram-y-la-lucha-de-su-familia-por-justicia/",
+    "date": "2026-12-18T19:55+00:00",
     "topic": "General",
     "others": []
    },
    {
-    "title": "Niñas y adolescentes: agentes de cambio a todo volumen",
-    "text": "La iniciativa Nuestras Voces es una plataforma virtual de expresión, aprendizaje y participación plena para niñas y adolescentes que fue presentada el martes 16 de diciembre por la Fundación La Libertad y la Organización de…",
-    "outlet": "Semanario Universidad",
-    "url": "https://semanariouniversidad.com/cultura/ninas-y-adolescentes-agentes-de-cambio-a-todo-volumen/",
-    "date": "2026-12-18T12:32+00:00",
+    "title": "Crítica de ‘Avengers: Doomsday’: ni la nostalgia pudo salvar un multiverso en colapso",
+    "text": "Ni el regreso de Robert Downey Jr. ni el choque entre los Vengadores, los X-Men y los Cuatro Fantásticos salvan a 'Avengers: Doomsday'.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/ancora/critica-de-avengers-doomsday-ni-la-nostalgia-pudo/UQ7TOJN3IFHLFFVCXXFCZYWKDQ/story/",
+    "date": "2026-12-18T20:08+00:00",
     "topic": "General",
     "others": []
    },
    {
-    "title": "El mercurio de la minería de oro intoxica a indígenas de Bolivia: ‘Es muy tarde para mí, ya estoy contaminado’",
-    "text": "El mercurio de la minería de oro intoxica a indígenas en la Amazonía boliviana; el pescado está contaminado.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/el-mundo/el-mercurio-de-la-mineria-de-oro-intoxica-a/RHBQX7LTOBAKXMVS2MFZQ4JJZ4/story/",
-    "date": "2026-12-18T13:57+00:00",
+    "title": "Producción de leche se mantuvo estable en 2026, pero productores advierten sobre el avance de las importaciones",
+    "text": "La Cámara Nacional de Productores de Leche indica que el clima y la apreciación del colón presionaron al sector",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/produccion-de-leche-se-mantuvo-estable-en-2026-pero-productores-advierten-sobre-el-avance-de-las-importaciones/",
+    "date": "2026-12-18T19:55+00:00",
     "topic": "Climate and nature",
     "others": []
-   },
-   {
-    "title": "Sense and Sensibility, el arte de triangular dos puntos",
-    "text": "La satisfacción y el entusiasmo pueden estar en los lugares más insospechados.",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/sense-and-sensibility-el-arte-de-triangular-dos-puntos",
-    "date": "2026-12-18T13:36+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Costa Rica recibió un 5,9% menos de turistas en noviembre de 2026",
-    "text": "Las 6.320 llegadas adicionales de Guanacaste compensaron menos de un tercio de las 19.814 que perdió el aeropuerto de San José.",
-    "outlet": "Semanario Universidad",
-    "url": "https://semanariouniversidad.com/pais/costa-rica-recibio-un-59-menos-de-turistas-en-noviembre-de-2026/",
-    "date": "2026-12-18T12:00+00:00",
-    "topic": "Economy",
-    "others": [],
-    "place": "Guanacaste",
-    "lat": 10.5,
-    "lon": -85.4
    }
   ]
  }
