@@ -28,6 +28,7 @@ nav a:first-child{border-radius:6px 0 0 6px;border-right:0}nav a:last-child{bord
 nav a[aria-current]{background:var(--ink);color:var(--paper)}
 #lead{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,9fr);gap:12px 36px;align-items:center;padding-block:10px 22px}
 #lead h1{font-size:clamp(30px,3.5vw,44px);margin-bottom:14px}
+#lead h1.long{font-size:clamp(26px,2.7vw,34px)}
 #when{font-size:15px;margin-top:14px;font-weight:600}
 #map{position:relative}#map svg{display:block;width:100%;height:auto;overflow:hidden}
 #map button{position:absolute;width:30px;height:30px;min-height:0;padding:2px 0 0;border:2px solid var(--paper);border-radius:50%;background:var(--pin);color:var(--onpin);font-size:15px;font-weight:800;line-height:1;transform:translate(-50%,-50%)}
@@ -107,7 +108,7 @@ function drawList(){
 function draw(){
   const d=doc(),s=d?.stories||[];
   document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+page?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
-  $('head').textContent=s[0]?.title||(trouble?'No news to show yet':'Loading the latest news');$('sum').textContent=s[0]?.text||'';
+  $('head').textContent=s[0]?.title||(trouble?'No news to show yet':'Loading the latest news');$('sum').textContent=s[0]?.text||'';$('head').className=$('head').textContent.length>75?'long':'';
   const late=d&&Date.now()-new Date(d.updated)>12*36e5;
   $('when').textContent=[d&&'Updated '+new Date(d.updated).toLocaleString([],{weekday:'long',month:'long',day:'numeric',hour:'numeric',minute:'2-digit'})+'.',late&&'The automatic update looks late, so some of this may be out of date.',trouble].filter(Boolean).join(' ');
   const keep=$('topic').value,ts=[...new Set(s.map(x=>x.topic))].sort();
