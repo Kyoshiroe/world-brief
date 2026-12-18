@@ -321,6 +321,7 @@
    "Delfino.cr",
    "El Observador",
    "La Nación",
+   "Monumental",
    "Semanario Universidad",
    "The Tico Times"
   ],
@@ -342,6 +343,21 @@
       "outlet": "Delfino.cr",
       "title": "CCSS reanuda pago de licencias de cuido tras seis semanas de suspensión",
       "url": "https://delfino.cr/2026/12/ccss-reanuda-pago-de-licencias-de-cuido-tras-seis-semanas-de-suspension"
+     }
+    ]
+   },
+   {
+    "title": "Congreso concluyó última sesión del año aprobando proyecto sobre asociaciones criminales: ¿De qué se trata?",
+    "text": "Aprobado en primer debate",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/17/congreso-concluyo-ultima-sesion-del-ano-aprobando-proyecto-sobre-asociaciones-criminales-de-que-se-trata/",
+    "date": "2026-12-17T21:20+00:00",
+    "topic": "Politics",
+    "others": [
+     {
+      "outlet": "La Nación",
+      "title": "Diputados endurecen leyes para castigar asociación de dos o más personas con objetivos criminales",
+      "url": "https://www.nacion.com/politica/diputados-endurecen-leyes-para-castigar-asociacion/YVNS664ZVJB57NK65MPJ63VDNU/story/"
      }
     ]
    },
@@ -431,6 +447,17 @@
     "date": "2026-12-18T06:01+00:00",
     "topic": "Economy",
     "others": []
+   }
+  ],
+  "briefs": [
+   {
+    "title": "Laura Fernández visitará el Congreso este viernes y sostendrá reunión con el diputado Salvador Padilla",
+    "text": "Legislador presentó denuncia ante el OIJ",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/17/laura-fernandez-visitara-el-congreso-este-viernes-y-sostendra-reunion-con-el-diputado-salvador-padilla/",
+    "date": "2026-12-17T23:59+00:00",
+    "topic": "Politics",
+    "others": []
    },
    {
     "title": "Cortes de luz del ICE afectarán Limón y Puntarenas este viernes",
@@ -443,9 +470,7 @@
     "place": "Limón",
     "lat": 9.99,
     "lon": -83.04
-   }
-  ],
-  "briefs": [
+   },
    {
     "title": "José Miguel Villalobos dice que, si la Sala Constitucional frena referéndum sobre Crucitas, hay que solicitar ‘ayuda policial o militar internacional’",
     "text": "El diputado José Miguel Villalobos planteó solicitar ayuda policial o militar internacional si la Sala Constitucional frena el referéndum sobre Crucitas.",
@@ -502,27 +527,6 @@
     "date": "2026-12-17T23:39+00:00",
     "topic": "Health",
     "others": []
-   },
-   {
-    "title": "“Hay luces y sombras”: jefe del oficialismo hace balance legislativo y PLN cuestiona caída en aprobación de leyes",
-    "text": "Congreso terminó el jueves el año laboral y volverá a sus funciones el 11 de enero de 2027",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/hay-luces-y-sombras-jefe-del-oficialismo-hace-balance-legislativo-y-pln-cuestiona-caida-en-aprobacion-de-leyes/",
-    "date": "2026-12-18T06:04+00:00",
-    "topic": "Politics",
-    "others": []
-   },
-   {
-    "title": "OIJ detiene a joven de 17 años por homicidio de alemana en Guanacaste: esto habría ocurrido",
-    "text": "OIJ detuvo a un joven de 17 años sospechoso del homicidio de una alemana de 64 años en Santa Cruz, Guanacaste.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/sucesos/oij-detiene-a-joven-de-17-anos-por-homicidio-de/G3T7HBKDHVFLXMHHAGAXVWGQDE/story/",
-    "date": "2026-12-17T23:57+00:00",
-    "topic": "Crime and justice",
-    "others": [],
-    "place": "Guanacaste",
-    "lat": 10.5,
-    "lon": -85.4
    }
   ]
  }
