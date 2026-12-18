@@ -1,6 +1,6 @@
 {
  "world": {
-  "updated": "2026-12-18T06:54+00:00",
+  "updated": "2026-12-18T06:57+00:00",
   "outlets": [
    "Al Jazeera",
    "BBC News",
@@ -120,6 +120,42 @@
     "lon": 134.2
    },
    {
+    "title": "U.S. envoys meet Russian, Ukrainian officials during prisoner swap",
+    "text": "President Trump's envoys Jared Kushner and Steve Witkoff met with Russian and Ukrainian officials during a massive prisoner exchange between the warring nations.",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/",
+    "date": "2026-12-17T00:37+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "New York Times",
+      "title": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
+      "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html"
+     }
+    ],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+    "text": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+    "date": "2026-12-18T00:00+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "New York Times",
+      "title": "Iran War Pushed Global Coal Use to a Record High",
+      "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html"
+     }
+    ],
+    "place": "Iran",
+    "lat": 32.5,
+    "lon": 54.5
+   },
+   {
     "title": "Cuba strengthens defences as US military pressure mounts",
     "text": "Havana says it has updated plans for possible air strikes as Cuban lawmakers warn against US military intervention.",
     "outlet": "Al Jazeera",
@@ -136,6 +172,80 @@
     "place": "Cuba",
     "lat": 21.6,
     "lon": -78.9
+   },
+   {
+    "title": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+    "text": "New Israeli PM orders investigation as Syrian government condemns ‘blatant attack’ on UN site The Israeli military has killed four Nepalese peacekeepers and wounded 10 other UN staff after it “inadvertently” struck a UN post with…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+    "date": "2026-12-16T21:15+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "New York Times",
+      "title": "Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says",
+      "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html"
+     }
+    ],
+    "place": "Israel",
+    "lat": 31.5,
+    "lon": 35
+   }
+  ],
+  "briefs": [
+   {
+    "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+    "text": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-18T05:44+00:00",
+    "topic": "Politics",
+    "others": [
+     {
+      "outlet": "DW",
+      "title": "US Congress overrides Trump's veto of Epstein files bill",
+      "url": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-world-4025-rdf"
+     }
+    ],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "ECB raises interest rates again amid Iran war energy inflation",
+    "text": "The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US.",
+    "outlet": "DW",
+    "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-world-4025-rdf",
+    "date": "2026-12-17T14:54+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Iran",
+    "lat": 32.5,
+    "lon": 54.5
+   },
+   {
+    "title": "Israel-Syria security deal in high demand, but details still unclear",
+    "text": "This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Israel's new government, even though obstacles remain.",
+    "outlet": "DW",
+    "url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-world-4025-rdf",
+    "date": "2026-12-17T19:32+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Israel",
+    "lat": 31.5,
+    "lon": 35
+   },
+   {
+    "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
+    "text": "Gold is a financial lifeline for Tehran. Iran’s central bank, military financiers and companies tied to the supreme leader import the precious metal in bulk.",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
+    "date": "2026-12-17T17:17+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Iran",
+    "lat": 32.5,
+    "lon": 54.5
    },
    {
     "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
@@ -174,6 +284,18 @@
     "lon": -98.7
    },
    {
+    "title": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
+    "text": "International diplomacy is not akin to a property deal and Trump’s envoys can easily acknowledge Russia’s invasion Steve Witkoff and Jared Kushner were in their element on the Belarus-Ukraine border this week as they oversaw a…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
+    "date": "2026-12-18T05:00+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Russia",
+    "lat": 65.9,
+    "lon": 95.7
+   },
+   {
     "title": "Trump expected to meet with new Israeli prime minister, sources say",
     "text": "President Trump is expected to meet with Israeli Prime Minister Gadi Eisenkot next week at his Mar-a-Lago resort, multiple sources say.",
     "outlet": "CBS News",
@@ -191,161 +313,14 @@
     "lat": 39.9,
     "lon": -98.7
    }
-  ],
-  "briefs": [
-   {
-    "title": "Israel approves new West Bank settler plans - but orders illegal homes evacuation",
-    "text": "Israel has approved plans for thousands of settler homes in the occupied West Bank while also ordering the evacuation of illegal outposts in parts of the occupied territory.",
-    "outlet": "Sky News",
-    "url": "https://news.sky.com/story/israel-approves-new-west-bank-settler-plans-but-also-orders-illegal-homes-evacuation-13625105",
-    "date": "2026-12-17T21:20+00:00",
-    "topic": "General",
-    "others": [
-     {
-      "outlet": "The Guardian",
-      "title": "Israel approves new settlement expansion in occupied West Bank",
-      "url": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government"
-     }
-    ],
-    "place": "Israel",
-    "lat": 31.5,
-    "lon": 35
-   },
-   {
-    "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
-    "text": "Nicolás Maduro and wife Cilia Flores face Manhattan hearing on drug-trafficking and torture charges A lawyer for ousted Venezuelan president Nicolás Maduro urged a federal judge on Thursday to dismiss the criminal drug…",
-    "outlet": "The Guardian",
-    "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
-    "date": "2026-12-18T01:20+00:00",
-    "topic": "Crime and justice",
-    "others": [
-     {
-      "outlet": "Al Jazeera",
-      "title": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
-      "url": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity?traffic_source=rss"
-     }
-    ],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "Canada suggests Iran link to Toronto shootings, offers few details",
-    "text": "Spy chief says attacks bear ‘hallmarks of Iranian tradecraft’ but stops short of directly blaming Tehran.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
-    "date": "2026-12-18T01:28+00:00",
-    "topic": "Economy",
-    "others": [
-     {
-      "outlet": "New York Times",
-      "title": "Canada’s Spy Chief Sees Signs of Iran in Toronto Shootings",
-      "url": "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html"
-     }
-    ],
-    "place": "Canada",
-    "lat": 58.4,
-    "lon": -97.9
-   },
-   {
-    "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-    "text": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-    "date": "2026-12-18T00:00+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "New York Times",
-      "title": "Iran War Pushed Global Coal Use to a Record High",
-      "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html"
-     }
-    ],
-    "place": "Iran",
-    "lat": 32.5,
-    "lon": 54.5
-   },
-   {
-    "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-    "text": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security…",
-    "outlet": "The Guardian",
-    "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
-    "date": "2026-12-17T19:21+00:00",
-    "topic": "Crime and justice",
-    "others": [
-     {
-      "outlet": "New York Times",
-      "title": "ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials",
-      "url": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html"
-     }
-    ],
-    "place": "Venezuela",
-    "lat": 7.2,
-    "lon": -66.2
-   },
-   {
-    "title": "Five countries first to receive cash from UN loss and damage climate fund",
-    "text": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-17T23:59+00:00",
-    "topic": "Climate and nature",
-    "others": [
-     {
-      "outlet": "Al Jazeera",
-      "title": "New climate fund approves first tranche of $84m for five countries",
-      "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss"
-     }
-    ],
-    "place": "Armenia",
-    "lat": 40.2,
-    "lon": 45
-   },
-   {
-    "title": "TikTok fined record £1.6bn by EU",
-    "text": "TikTok has been fined a record £1.6bn (1.9bn euros) by the European Union.",
-    "outlet": "Sky News",
-    "url": "https://news.sky.com/story/tiktok-fined-record-16bn-by-eu-13624220",
-    "date": "2026-12-17T14:03+00:00",
-    "topic": "General",
-    "others": [
-     {
-      "outlet": "BBC News",
-      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "place": "Belgium",
-    "lat": 50.7,
-    "lon": 4.6
-   },
-   {
-    "title": "Nigeria hit by nationwide blackouts after power grid collapse",
-    "text": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-18T01:38+00:00",
-    "topic": "General",
-    "others": [
-     {
-      "outlet": "New York Times",
-      "title": "Nigeria Faces Second Widespread Blackout in 24 Hours",
-      "url": "https://www.nytimes.com/2026/12/17/world/africa/nigeria-energy-blackouts.html"
-     }
-    ],
-    "place": "Nigeria",
-    "lat": 9.5,
-    "lon": 8
-   }
   ]
  },
  "costa-rica": {
-  "updated": "2026-12-18T06:54+00:00",
+  "updated": "2026-12-18T06:57+00:00",
   "outlets": [
    "Delfino.cr",
    "El Observador",
    "La Nación",
-   "Monumental",
    "Semanario Universidad",
    "The Tico Times"
   ],
@@ -367,36 +342,6 @@
       "outlet": "Delfino.cr",
       "title": "CCSS reanuda pago de licencias de cuido tras seis semanas de suspensión",
       "url": "https://delfino.cr/2026/12/ccss-reanuda-pago-de-licencias-de-cuido-tras-seis-semanas-de-suspension"
-     }
-    ]
-   },
-   {
-    "title": "Congreso de EE. UU. resella ley de transparencia sobre archivos Epstein tras veto de Trump",
-    "text": "Este es el contenido curado de los acontecimientos diarios más relevantes alrededor del mundo. Congreso de EE. UU.",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/congreso-de-ee-uu-resella-ley-de-transparencia-sobre-archivos-epstein-tras-veto-de-trump",
-    "date": "2026-12-18T06:52+00:00",
-    "topic": "Politics",
-    "others": [
-     {
-      "outlet": "La Nación",
-      "title": "Congreso de Estados Unidos anula definitivamente veto de Trump a ley para revelar más archivos de Epstein",
-      "url": "https://www.nacion.com/el-mundo/congreso-de-estados-unidos-anula-definitivamente/NPBUF2WXBJAGZDRHSHSJSLIEFE/story/"
-     }
-    ]
-   },
-   {
-    "title": "Congreso concluyó última sesión del año aprobando proyecto sobre asociaciones criminales: ¿De qué se trata?",
-    "text": "Aprobado en primer debate",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/17/congreso-concluyo-ultima-sesion-del-ano-aprobando-proyecto-sobre-asociaciones-criminales-de-que-se-trata/",
-    "date": "2026-12-17T21:20+00:00",
-    "topic": "Politics",
-    "others": [
-     {
-      "outlet": "La Nación",
-      "title": "Diputados endurecen leyes para castigar asociación de dos o más personas con objetivos criminales",
-      "url": "https://www.nacion.com/politica/diputados-endurecen-leyes-para-castigar-asociacion/YVNS664ZVJB57NK65MPJ63VDNU/story/"
      }
     ]
    },
@@ -477,9 +422,7 @@
       "url": "https://www.nacion.com/economia/banco-central-mantiene-comisiones-maximas-por/4YRPC74TQZE45LB2SI4YLZIJ5M/story/"
      }
     ]
-   }
-  ],
-  "briefs": [
+   },
    {
     "title": "Sala IV aclarará en enero cómo cumplir fallo sobre el presupuesto 2027 tras tomar la Asamblea “otra ruta”, según su presidente",
     "text": "El 2 de diciembre, los diputados de Pueblo Soberano aprobaron una moción de orden para que rigiera el texto avalado en primer debate.",
@@ -487,15 +430,6 @@
     "url": "https://observador.cr/sala-iv-aclarara-en-enero-como-cumplir-fallo-sobre-el-presupuesto-2027-tras-tomar-la-asamblea-otra-ruta-segun-su-presidente/",
     "date": "2026-12-18T06:01+00:00",
     "topic": "Economy",
-    "others": []
-   },
-   {
-    "title": "Laura Fernández visitará el Congreso este viernes y sostendrá reunión con el diputado Salvador Padilla",
-    "text": "Legislador presentó denuncia ante el OIJ",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/17/laura-fernandez-visitara-el-congreso-este-viernes-y-sostendra-reunion-con-el-diputado-salvador-padilla/",
-    "date": "2026-12-17T23:59+00:00",
-    "topic": "Politics",
     "others": []
    },
    {
@@ -509,7 +443,9 @@
     "place": "Limón",
     "lat": 9.99,
     "lon": -83.04
-   },
+   }
+  ],
+  "briefs": [
    {
     "title": "José Miguel Villalobos dice que, si la Sala Constitucional frena referéndum sobre Crucitas, hay que solicitar ‘ayuda policial o militar internacional’",
     "text": "El diputado José Miguel Villalobos planteó solicitar ayuda policial o militar internacional si la Sala Constitucional frena el referéndum sobre Crucitas.",
@@ -557,6 +493,36 @@
     "date": "2026-12-18T04:55+00:00",
     "topic": "Climate and nature",
     "others": []
+   },
+   {
+    "title": "Junta Directiva de la CCSS retomó sesiones este jueves con nueva representante de cooperativas",
+    "text": "Después de varias semanas sin sesionar, el máximo órgano sesionó este jueves con la nueva representante de los trabajadores, Yanina Núñez.",
+    "outlet": "Semanario Universidad",
+    "url": "https://semanariouniversidad.com/pais/junta-directiva-de-la-ccss-retomo-sesiones-este-jueves-con-nueva-representante-de-cooperativas/",
+    "date": "2026-12-17T23:39+00:00",
+    "topic": "Health",
+    "others": []
+   },
+   {
+    "title": "“Hay luces y sombras”: jefe del oficialismo hace balance legislativo y PLN cuestiona caída en aprobación de leyes",
+    "text": "Congreso terminó el jueves el año laboral y volverá a sus funciones el 11 de enero de 2027",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/hay-luces-y-sombras-jefe-del-oficialismo-hace-balance-legislativo-y-pln-cuestiona-caida-en-aprobacion-de-leyes/",
+    "date": "2026-12-18T06:04+00:00",
+    "topic": "Politics",
+    "others": []
+   },
+   {
+    "title": "OIJ detiene a joven de 17 años por homicidio de alemana en Guanacaste: esto habría ocurrido",
+    "text": "OIJ detuvo a un joven de 17 años sospechoso del homicidio de una alemana de 64 años en Santa Cruz, Guanacaste.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/sucesos/oij-detiene-a-joven-de-17-anos-por-homicidio-de/G3T7HBKDHVFLXMHHAGAXVWGQDE/story/",
+    "date": "2026-12-17T23:57+00:00",
+    "topic": "Crime and justice",
+    "others": [],
+    "place": "Guanacaste",
+    "lat": 10.5,
+    "lon": -85.4
    }
   ]
  }
