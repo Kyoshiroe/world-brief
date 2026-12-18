@@ -45,6 +45,7 @@ SKIP = re.compile(r"/(sport|sports|deportes|puro-deporte|football|soccer|tennis|
                   r"program|gallery|ancla|el-explicador)/", re.I)
 SKIP_TITLE = re.compile(r"\b(podcast|quiz|crossword|horóscopo|lotería|chances|in pictures|letters|recipe|receta|world cup|champions league|"
                         r"premier league|open tennis|saprissa|alajuelense|herediano|futbol|fútbol|soccer|football|selección nacional)\b", re.I)
+FOREIGN = re.compile(r"\b(EE\.? ?UU|Estados Unidos|Trump|Rusia|Ucrania|Irán|Israel|Gaza|China|España|México|Venezuela|Cuba|Argentina|Iran|Ukraine|Russia)\b", re.I)
 WEIGHTY = re.compile(r"\b(war|guerra|attack\w*|strikes?|ceasefire|killed|dead|deaths|muert\w+|missile\w*|troops|invasion|nuclear|sanctions|"
                      r"famine|hunger|earthquake|terremoto|sismo|flood\w*|inundacion\w*|hurricane|huracán|emergenc\w+|outbreak|epidemic|"
                      r"election\w*|eleccion\w*|referend\w+|referéndum|president\w*|gobierno|congress|asamblea|diputad\w+|court|corte|ley|"
@@ -184,6 +185,11 @@ def locate(page, title, text):
     return None
 
 
+def topic_of(lead, g):
+    everything = " ".join(i["title"] + " " + i["text"] for i in g[:4])
+    return next((n for text in (lead["title"], everything) for n, p in TOPICS if re.search(p, text, re.I)), "General")
+
+
 def build(page, now):
     print(page)
     with ThreadPoolExecutor(6) as pool:
@@ -193,6 +199,12 @@ def build(page, now):
         if i["url"] not in urls and timedelta(hours=-1) < now - i["date"] < timedelta(hours=HOURS[page]):
             urls.add(i["url"])
             items.append(i)
+    # How many outlets have any headline about each place: a big crisis is often covered from many angles
+    covered = {}
+    for i in items:
+        spot = locate(page, i["title"], "")
+        if spot:
+            covered.setdefault(spot[0], set()).add(i["outlet"])
     ranked = []
     for g in group(items):
         newest = max(i["date"] for i in g)
@@ -202,19 +214,32 @@ def build(page, now):
             + max(0, 1.5 - min(i["rank"] for i in g) * 0.15) - (now - newest).total_seconds() / 3600 / 14
         # lead with a report that has a description and sits high in its own outlet's feed
         lead = min(g, key=lambda i: (not i["text"], i["rank"]))
-        ranked.append((score, g, lead, newest))
+        spot = locate(page, lead["title"], lead["text"])
+        if page == "world" and spot and topic_of(lead, g) in ("Conflict", "Humanitarian", "Disaster"):
+            score += 1.1 * min(len(covered.get(spot[0], ())), 6)
+        if page == "costa-rica" and FOREIGN.search(lead["title"]) and not re.search(r"costa rica|tico", lead["title"], re.I):
+            score -= 5
+        ranked.append((score, g, lead, newest, spot))
     ranked.sort(key=lambda r: r[0], reverse=True)
+    # at most two top stories about the same place, so one subject cannot fill the page
+    top, rest, used_places = [], [], Counter()
+    for r in ranked:
+        place = r[4][0] if r[4] and page == "world" else None
+        if len(top) < STORIES and (not place or used_places[place] < 2):
+            used_places[place] += 1
+            top.append(r)
+        else:
+            rest.append(r)
+    ranked = top + rest
     stories = []
-    for _, g, lead, newest in ranked[:STORIES + BRIEFS]:
-        everything = " ".join(i["title"] + " " + i["text"] for i in g[:4])
+    for _, g, lead, newest, spot in ranked[:STORIES + BRIEFS]:
         others, used = [], {lead["outlet"]}
         for i in sorted(g, key=lambda i: i["rank"]):
             if i["outlet"] not in used:
                 used.add(i["outlet"])
                 others.append({"outlet": i["outlet"], "title": i["title"], "url": i["url"]})
-        spot = locate(page, lead["title"], lead["text"])
         stories.append({"title": lead["title"], "text": lead["text"], "outlet": lead["outlet"], "url": lead["url"], "date": newest.isoformat(timespec="minutes"),
-                        "topic": next((n for n, p in TOPICS if re.search(p, lead["title"], re.I)), next((n for n, p in TOPICS if re.search(p, everything, re.I)), "General")),
+                        "topic": topic_of(lead, g),
                         "others": others[:4], **({"place": spot[0], "lat": spot[1], "lon": spot[2]} if spot else {})})
     return {"updated": now.isoformat(timespec="minutes"), "outlets": sorted({i["outlet"] for i in items}),
             "stories": stories[:STORIES], "briefs": stories[STORIES:]}
