@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>World Brief</title>
+<meta name="description" content="The biggest world news and Costa Rica news, updated every two hours.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%2313242e'/%3E%3Ccircle cx='20' cy='12' r='6' fill='%23c90f73'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--sea:light-dark(#bfe3ee,#0d2530);--land:light-dark(#fbfbf2,#24424d);--near:light-dark(#dcebe6,#183440);--line:light-dark(#b9c7bd,#0d2530);--paper:light-dark(#fff,#0d1c24);--ink:light-dark(#13242e,#eaf3f4);--soft:light-dark(#465a64,#a9bfc7);--rule:light-dark(#cfdadd,#294552);--pin:light-dark(#c90f73,#ff6db5);--onpin:light-dark(#fff,#2a0418)}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Overpass,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1240px;margin:auto;padding-inline:max(5vw,16px)}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-weight:800;line-height:1.12;text-wrap:balance}
+a{color:inherit;text-decoration-color:var(--pin);text-underline-offset:3px}
+button,select,input{font:inherit;font-size:16px;color:inherit;min-height:44px;border:1.5px solid var(--ink);background:transparent;border-radius:6px;padding:6px 14px}
+button{cursor:pointer;font-weight:600}select,input{background:var(--paper)}option{background:var(--paper)}
+:focus-visible{outline:3px solid var(--pin);outline-offset:2px}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+#top{background:var(--sea);padding-bottom:8px}
+#bar{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;padding-block:14px}
+#bar b{font-size:22px;font-weight:800}
+nav{display:flex;margin-right:auto}nav a{display:flex;align-items:center;min-height:44px;padding:6px 16px;border:1.5px solid var(--ink);text-decoration:none;font-weight:600}
+nav a:first-child{border-radius:6px 0 0 6px;border-right:0}nav a:last-child{border-radius:0 6px 6px 0}
+nav a[aria-current]{background:var(--ink);color:var(--paper)}
+#lead{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,9fr);gap:12px 36px;align-items:center;padding-block:10px 22px}
+#lead h1{font-size:clamp(30px,3.5vw,44px);margin-bottom:14px}
+#when{font-size:15px;margin-top:14px;font-weight:600}
+#map{position:relative}#map svg{display:block;width:100%;height:auto;overflow:hidden}
+#map button{position:absolute;width:30px;height:30px;min-height:0;padding:2px 0 0;border:2px solid var(--paper);border-radius:50%;background:var(--pin);color:var(--onpin);font-size:15px;font-weight:800;line-height:1;transform:translate(-50%,-50%)}
+#map button::after{content:"";position:absolute;inset:-5px}
+#map button:hover,#map button:focus-visible{background:var(--ink);color:var(--paper);z-index:2}
+#map text{font:600 19px Overpass,sans-serif;fill:var(--soft)}
+@media(max-width:820px){#lead{grid-template-columns:minmax(0,1fr)}#map.cr{max-width:520px;width:100%;margin:auto}}
+@media(max-width:560px){#map button{width:25px;height:25px;font-size:13px}}
+</style>
+<div id="top"><div class="w">
+<header id="bar"><b>World Brief</b>
+<nav aria-label="Pages"><a href="#world">World</a><a href="#costa-rica">Costa Rica</a></nav></header>
+<main id="lead"><div><h1 id="head">Loading the latest news</h1><p id="sum"></p><p id="when" role="status"></p></div><div id="map"></div></main>
+</div></div>
+
+<style>
+#tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding-block:28px 6px}
+#tools h2{font-size:30px;margin-right:auto}#tools input{width:min(230px,100%)}
+</style>
+<div class="w"><div id="tools"><h2>Top stories</h2>
+<input id="find" type="search" placeholder="Search stories" aria-label="Search stories">
+<select id="topic" aria-label="Topic"><option value="">All topics</option></select></div>
+
+<style>
+.s{display:grid;grid-template-columns:44px minmax(0,7fr) minmax(0,5fr);gap:6px 24px;padding-block:28px;border-top:1.5px solid var(--rule);scroll-margin-top:8px}
+.s:first-child{border-top:0}.s.hit{animation:hit 1.6s}@keyframes hit{0%,60%{background:var(--sea)}}
+.n{width:38px;height:38px;border-radius:50%;background:var(--pin);color:var(--onpin);display:grid;place-items:center;font-weight:800;padding-top:3px}
+.s h3{font-size:25px;margin-block:2px 10px}.m{font-size:15px;color:var(--soft);font-weight:600}
+.m mark{background:var(--pin);color:var(--onpin);padding:2px 8px 0;border-radius:4px;margin-right:8px}
+.s h4{margin:0 0 2px;font-size:16px;font-weight:800}.x p+h4{margin-top:14px}.x{font-size:16px}
+.x ul{list-style:none;margin:0;padding:0}.x li{padding-block:5px;line-height:1.4}.x li b{display:block;font-size:15px;color:var(--soft);font-weight:600}.s h3 a{text-decoration:none}.s h3 a:hover{text-decoration:underline}
+.src{font-size:15px;margin-top:12px;display:flex;flex-wrap:wrap;gap:4px 16px}.src a{padding-block:5px}
+#none{padding-block:32px}
+@media(max-width:820px){.s{grid-template-columns:38px minmax(0,1fr);gap:12px 14px}.x{grid-column:2}.s h3{font-size:22px}}
+#also{background:var(--sea);margin-top:24px;padding-block:36px 44px}
+#also h2{font-size:30px;margin-bottom:18px}#also ul{list-style:none;margin:0;padding:0;columns:2;column-gap:40px}
+#also li{break-inside:avoid;padding-bottom:18px;font-size:16px}#also li b{display:block;font-weight:800;font-size:18px;line-height:1.3}
+@media(max-width:700px){#also ul{columns:1}}
+footer{padding-block:24px 40px;font-size:15px;color:var(--soft)}
+</style>
+<div id="list"></div><p id="none" hidden>No stories match. Clear the search or pick another topic.</p></div>
+<section id="also" hidden><div class="w"><h2>Also worth knowing</h2><ul></ul></div></section>
+<footer class="w">Stories are chosen automatically: those reported by more news outlets come first. Headlines and short descriptions belong to the linked outlets. Map: Natural Earth.</footer>
+
+<script src="map.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i), esc=v=>String(v??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const link=(u,t)=>/^https:\/\//.test(u||'')?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t);
+let page='world', news={}, trouble='';
+const doc=()=>news[page];
+const ago=d=>{const m=Math.max(0,Math.round((Date.now()-new Date(d))/6e4));return m<60?'less than an hour ago':m<120?'1 hour ago':m<2880?Math.floor(m/60)+' hours ago':Math.floor(m/1440)+' days ago'};
+// Natural Earth projection for the world, plain scaling for Costa Rica
+const place=(lat,lon)=>{
+  if(page!=='world')return[(lon+86.35)*1000/4.05,(11.45-lat)*1000/4.05/Math.cos(9.7*Math.PI/180)];
+  const r=Math.PI/180,p=lat*r,a=p*p,b=a*a;
+  return[500+182.7*lon*r*(.8707-.131979*a+b*(-.013791+b*(.003971*a-.001529*b))),-MAPS.world.top-182.7*p*(1.007226+a*(.015085+b*(-.044475+.028874*a-.005916*b)))];
+};
+function drawMap(){
+  const w=page==='world',m=w?MAPS.world:MAPS.cr,box=$('map');box.className=w?'':'cr';
+  const towns=w?'':[['San José',9.93,-84.08],['Limón',9.99,-83.03],['Liberia',10.63,-85.44],['Pérez Zeledón',9.37,-83.7]].map(([n,a,o])=>{const[x,y]=place(a,o);return`<circle cx="${x}" cy="${y}" r="4" fill="var(--soft)"/><text x="${x+9}" y="${y+(n==="San José"?62:24)}">${n}</text>`}).join('');
+  box.innerHTML=`<svg viewBox="0 0 1000 ${m.h}" role="img" aria-label="${w?'World':'Costa Rica'} map with numbered stories">${w?'':`<path d="${m.near}" fill="var(--near)"/>`}<path d="${m.land}" fill="var(--land)"/>${w?`<path d="${m.borders}" fill="none" stroke="var(--line)" stroke-width=".8"/>`:towns}</svg>`;
+  const k=box.clientWidth/1000,gap=box.clientWidth<520?25:31;
+  const pins=(doc()?.stories||[]).map((s,i)=>({i,s,ok:Number.isFinite(s.lat)&&Number.isFinite(s.lon)})).filter(p=>p.ok).map(p=>{const[x,y]=place(p.s.lat,p.s.lon);return{...p,x:x*k,y:y*k}});
+  for(let t=0;t<80;t++)for(const a of pins)for(const b of pins)if(a.i<b.i){let dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy);if(d<gap){if(d<.5){dx=1;dy=.6;d=1.17}const q=(gap-d)/2+.2;a.x-=dx/d*q;a.y-=dy/d*q;b.x+=dx/d*q;b.y+=dy/d*q}}
+  for(const p of pins){const b=document.createElement('button');b.textContent=p.i+1;b.title=p.s.title;b.setAttribute('aria-label',`Story ${p.i+1}: ${p.s.title}`);
+    b.style.left=Math.min(box.clientWidth-14,Math.max(14,p.x))+'px';b.style.top=Math.min(m.h*k-14,Math.max(14,p.y))+'px';
+    b.onclick=()=>{$('find').value='';$('topic').value='';drawList();const e=$('story-'+(p.i+1));e.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});e.classList.remove('hit');void e.offsetWidth;e.classList.add('hit')};box.append(b)}
+}
+function drawList(){
+  const d=doc(),q=$('find').value.trim().toLowerCase(),t=$('topic').value;let n=0;
+  $('list').innerHTML=(d?.stories||[]).map((s,i)=>{
+    if(t&&s.topic!==t||q&&!JSON.stringify([s.title,s.place,s.topic,s.text,s.others]).toLowerCase().includes(q))return'';n++;
+    return`<article class="s" id="story-${i+1}"><div class="n">${i+1}</div><div><p class="m">${[s.place,s.topic,ago(s.date)].filter(Boolean).map(esc).join(' · ')}</p><h3>${link(s.url,s.title)}</h3><p>${esc(s.text)}</p><p class="src">${link(s.url,'Read it at '+s.outlet)}</p></div><div class="x">${s.others.length?`<h4>Also reported by</h4><ul>${s.others.map(o=>`<li><b>${esc(o.outlet)}</b> ${link(o.url,o.title)}</li>`).join('')}</ul>`:''}</div></article>`}).join('');
+  $('none').hidden=!d||n>0;
+}
+function draw(){
+  const d=doc(),s=d?.stories||[];
+  document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+page?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  $('head').textContent=s[0]?.title||(trouble?'No news to show yet':'Loading the latest news');$('sum').textContent=s[0]?.text||'';
+  const late=d&&Date.now()-new Date(d.updated)>12*36e5;
+  $('when').textContent=[d&&'Updated '+new Date(d.updated).toLocaleString([],{weekday:'long',month:'long',day:'numeric',hour:'numeric',minute:'2-digit'})+'.',late&&'The automatic update looks late, so some of this may be out of date.',trouble].filter(Boolean).join(' ');
+  const keep=$('topic').value,ts=[...new Set(s.map(x=>x.topic))].sort();
+  $('topic').innerHTML='<option value="">All topics</option>'+ts.map(x=>`<option>${esc(x)}</option>`).join('');$('topic').value=ts.includes(keep)?keep:'';
+  const b=d?.briefs||[];$('also').hidden=!b.length;
+  $('also').querySelector('ul').innerHTML=b.map(x=>`<li><b>${link(x.url,x.title)}</b><span class="m">${esc(x.outlet)} · ${ago(x.date)}</span></li>`).join('');
+  drawMap();drawList();
+}
+async function load(){
+  try{const r=await fetch('news.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error(r.status);const n=await r.json(),old=doc()?.updated;news=n;const had=trouble;trouble='';if(!old||had||doc()?.updated!==old)draw()}
+  catch(e){console.error(e);trouble=doc()?'Could not check for newer stories just now.':'The news could not be loaded. Check your connection and try again.';draw()}
+}
+const go=()=>{page=location.hash==='#costa-rica'?'costa-rica':'world';$('find').value='';draw()};
+addEventListener('hashchange',go);$('find').oninput=$('topic').onchange=drawList;
+let wide=0;const ro=new ResizeObserver(()=>{if($('map').clientWidth!==wide){wide=$('map').clientWidth;drawMap()}});ro.observe($('map'));
+go();load();setInterval(load,15*6e4);document.addEventListener('visibilitychange',()=>document.hidden||load());
+}
+</script></body></html>
