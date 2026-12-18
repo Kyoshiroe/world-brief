@@ -1,0 +1,563 @@
+{
+ "world": {
+  "updated": "2026-12-18T06:54+00:00",
+  "outlets": [
+   "Al Jazeera",
+   "BBC News",
+   "CBS News",
+   "DW",
+   "NPR",
+   "New York Times",
+   "Sky News",
+   "The Guardian"
+  ],
+  "stories": [
+   {
+    "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+    "text": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
+    "outlet": "NPR",
+    "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+    "date": "2026-12-18T02:06+00:00",
+    "topic": "Crime and justice",
+    "others": [
+     {
+      "outlet": "Sky News",
+      "title": "Philippines' vice president removed from post",
+      "url": "https://news.sky.com/story/philippines-vice-president-sara-duterte-removed-from-post-over-unexplained-wealth-13624830"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "outlet": "New York Times",
+      "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+      "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+      "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid"
+     }
+    ],
+    "place": "Philippines",
+    "lat": 15.7,
+    "lon": 121.6
+   },
+   {
+    "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+    "text": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+    "date": "2026-12-18T02:02+00:00",
+    "topic": "Crime and justice",
+    "others": [
+     {
+      "outlet": "BBC News",
+      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "outlet": "New York Times",
+      "title": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
+      "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+      "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss"
+     }
+    ],
+    "place": "Egypt",
+    "lat": 26.5,
+    "lon": 29.9
+   },
+   {
+    "title": "Zelenskyy calls Trump claim Ukraine doesn't want peace \"nonsense\"",
+    "text": "Ukraine's leader Volodymyr Zelenskyy says President Trump's claim that he doesn't want a peace deal is \"nonsense,\" and he is ready to make a \"fair compromise.\"",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/zelenskyy-trump-russia-ukraine-war-putin-peace/",
+    "date": "2026-12-17T17:33+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "New York Times",
+      "title": "Trump Keeps Siding With Russia. Zelensky Is Fed Up.",
+      "url": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "place": "Ukraine",
+    "lat": 49.2,
+    "lon": 31.3
+   },
+   {
+    "title": "Imprisoned Marine vet extradited from Australia to U.S., wife says",
+    "text": "A U.S. Marine veteran facing federal charges of illegally training Chinese military pilots has been extradited from Australia to the U.S., his wife said.",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/daniel-duggan-extradited-australia-china-pilots/",
+    "date": "2026-12-17T22:51+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "The Guardian",
+      "title": "Former US marines pilot Daniel Duggan accused of ‘profound betrayal’ as he is extradited from Australia",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Former fighter pilot extradited from Australia to face charges in US",
+      "url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "place": "Australia",
+    "lat": -25.6,
+    "lon": 134.2
+   },
+   {
+    "title": "Cuba strengthens defences as US military pressure mounts",
+    "text": "Havana says it has updated plans for possible air strikes as Cuban lawmakers warn against US military intervention.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss",
+    "date": "2026-12-18T03:46+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "NPR",
+      "title": "Is Cuba next? Trump ramps up pressure on Havana",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6081561/cuba-us-venezuela-castro-trump-rubio"
+     }
+    ],
+    "place": "Cuba",
+    "lat": 21.6,
+    "lon": -78.9
+   },
+   {
+    "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
+    "text": "Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country.",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+    "date": "2026-12-17T22:44+00:00",
+    "topic": "Politics",
+    "others": [
+     {
+      "outlet": "CBS News",
+      "title": "U.K. leader Andy Burnham announces plan to abolish House of Lords",
+      "url": "https://www.cbsnews.com/news/uk-house-of-lords-andy-burnham-plan-to-abolish-parliamentary-chamber/"
+     }
+    ],
+    "place": "United Kingdom",
+    "lat": 53.8,
+    "lon": -2.6
+   },
+   {
+    "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+    "text": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
+    "outlet": "NPR",
+    "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+    "date": "2026-12-18T02:51+00:00",
+    "topic": "Politics",
+    "others": [
+     {
+      "outlet": "The Guardian",
+      "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – as it happened",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates"
+     }
+    ],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "Trump expected to meet with new Israeli prime minister, sources say",
+    "text": "President Trump is expected to meet with Israeli Prime Minister Gadi Eisenkot next week at his Mar-a-Lago resort, multiple sources say.",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/trump-israeli-prime-minister-gadi-eisenkot-expected-meeting-florida/",
+    "date": "2026-12-17T22:05+00:00",
+    "topic": "Politics",
+    "others": [
+     {
+      "outlet": "New York Times",
+      "title": "Israel’s New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says",
+      "url": "https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html"
+     }
+    ],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   }
+  ],
+  "briefs": [
+   {
+    "title": "Israel approves new West Bank settler plans - but orders illegal homes evacuation",
+    "text": "Israel has approved plans for thousands of settler homes in the occupied West Bank while also ordering the evacuation of illegal outposts in parts of the occupied territory.",
+    "outlet": "Sky News",
+    "url": "https://news.sky.com/story/israel-approves-new-west-bank-settler-plans-but-also-orders-illegal-homes-evacuation-13625105",
+    "date": "2026-12-17T21:20+00:00",
+    "topic": "General",
+    "others": [
+     {
+      "outlet": "The Guardian",
+      "title": "Israel approves new settlement expansion in occupied West Bank",
+      "url": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government"
+     }
+    ],
+    "place": "Israel",
+    "lat": 31.5,
+    "lon": 35
+   },
+   {
+    "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
+    "text": "Nicolás Maduro and wife Cilia Flores face Manhattan hearing on drug-trafficking and torture charges A lawyer for ousted Venezuelan president Nicolás Maduro urged a federal judge on Thursday to dismiss the criminal drug…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+    "date": "2026-12-18T01:20+00:00",
+    "topic": "Crime and justice",
+    "others": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
+      "url": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity?traffic_source=rss"
+     }
+    ],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "Canada suggests Iran link to Toronto shootings, offers few details",
+    "text": "Spy chief says attacks bear ‘hallmarks of Iranian tradecraft’ but stops short of directly blaming Tehran.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
+    "date": "2026-12-18T01:28+00:00",
+    "topic": "Economy",
+    "others": [
+     {
+      "outlet": "New York Times",
+      "title": "Canada’s Spy Chief Sees Signs of Iran in Toronto Shootings",
+      "url": "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html"
+     }
+    ],
+    "place": "Canada",
+    "lat": 58.4,
+    "lon": -97.9
+   },
+   {
+    "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+    "text": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+    "date": "2026-12-18T00:00+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "New York Times",
+      "title": "Iran War Pushed Global Coal Use to a Record High",
+      "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html"
+     }
+    ],
+    "place": "Iran",
+    "lat": 32.5,
+    "lon": 54.5
+   },
+   {
+    "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+    "text": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+    "date": "2026-12-17T19:21+00:00",
+    "topic": "Crime and justice",
+    "others": [
+     {
+      "outlet": "New York Times",
+      "title": "ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials",
+      "url": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html"
+     }
+    ],
+    "place": "Venezuela",
+    "lat": 7.2,
+    "lon": -66.2
+   },
+   {
+    "title": "Five countries first to receive cash from UN loss and damage climate fund",
+    "text": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-17T23:59+00:00",
+    "topic": "Climate and nature",
+    "others": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "New climate fund approves first tranche of $84m for five countries",
+      "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss"
+     }
+    ],
+    "place": "Armenia",
+    "lat": 40.2,
+    "lon": 45
+   },
+   {
+    "title": "TikTok fined record £1.6bn by EU",
+    "text": "TikTok has been fined a record £1.6bn (1.9bn euros) by the European Union.",
+    "outlet": "Sky News",
+    "url": "https://news.sky.com/story/tiktok-fined-record-16bn-by-eu-13624220",
+    "date": "2026-12-17T14:03+00:00",
+    "topic": "General",
+    "others": [
+     {
+      "outlet": "BBC News",
+      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "place": "Belgium",
+    "lat": 50.7,
+    "lon": 4.6
+   },
+   {
+    "title": "Nigeria hit by nationwide blackouts after power grid collapse",
+    "text": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-18T01:38+00:00",
+    "topic": "General",
+    "others": [
+     {
+      "outlet": "New York Times",
+      "title": "Nigeria Faces Second Widespread Blackout in 24 Hours",
+      "url": "https://www.nytimes.com/2026/12/17/world/africa/nigeria-energy-blackouts.html"
+     }
+    ],
+    "place": "Nigeria",
+    "lat": 9.5,
+    "lon": 8
+   }
+  ]
+ },
+ "costa-rica": {
+  "updated": "2026-12-18T06:54+00:00",
+  "outlets": [
+   "Delfino.cr",
+   "El Observador",
+   "La Nación",
+   "Monumental",
+   "Semanario Universidad",
+   "The Tico Times"
+  ],
+  "stories": [
+   {
+    "title": "CCSS reanuda pago de licencias a cuidadores de pacientes terminales y menores gravemente enfermos",
+    "text": "Estas licencias estuvieron suspendidas desde finales de octubre y hasta el 15 de diciembre, debido a la falta de recursos del programa.",
+    "outlet": "Semanario Universidad",
+    "url": "https://semanariouniversidad.com/pais/ccss-reanuda-pago-de-licencias-a-cuidadores-de-pacientes-terminales-y-menores-gravemente-enfermos/",
+    "date": "2026-12-18T00:11+00:00",
+    "topic": "Health",
+    "others": [
+     {
+      "outlet": "La Nación",
+      "title": "CCSS reanuda pago de licencias de cuido tras recibir ¢991 millones",
+      "url": "https://www.nacion.com/el-pais/ccss-reanuda-pago-de-licencias-de-cuido-tras/4WR727EDCNBKFAC35S5XNJH4C4/story/"
+     },
+     {
+      "outlet": "Delfino.cr",
+      "title": "CCSS reanuda pago de licencias de cuido tras seis semanas de suspensión",
+      "url": "https://delfino.cr/2026/12/ccss-reanuda-pago-de-licencias-de-cuido-tras-seis-semanas-de-suspension"
+     }
+    ]
+   },
+   {
+    "title": "Congreso de EE. UU. resella ley de transparencia sobre archivos Epstein tras veto de Trump",
+    "text": "Este es el contenido curado de los acontecimientos diarios más relevantes alrededor del mundo. Congreso de EE. UU.",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/congreso-de-ee-uu-resella-ley-de-transparencia-sobre-archivos-epstein-tras-veto-de-trump",
+    "date": "2026-12-18T06:52+00:00",
+    "topic": "Politics",
+    "others": [
+     {
+      "outlet": "La Nación",
+      "title": "Congreso de Estados Unidos anula definitivamente veto de Trump a ley para revelar más archivos de Epstein",
+      "url": "https://www.nacion.com/el-mundo/congreso-de-estados-unidos-anula-definitivamente/NPBUF2WXBJAGZDRHSHSJSLIEFE/story/"
+     }
+    ]
+   },
+   {
+    "title": "Congreso concluyó última sesión del año aprobando proyecto sobre asociaciones criminales: ¿De qué se trata?",
+    "text": "Aprobado en primer debate",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/17/congreso-concluyo-ultima-sesion-del-ano-aprobando-proyecto-sobre-asociaciones-criminales-de-que-se-trata/",
+    "date": "2026-12-17T21:20+00:00",
+    "topic": "Politics",
+    "others": [
+     {
+      "outlet": "La Nación",
+      "title": "Diputados endurecen leyes para castigar asociación de dos o más personas con objetivos criminales",
+      "url": "https://www.nacion.com/politica/diputados-endurecen-leyes-para-castigar-asociacion/YVNS664ZVJB57NK65MPJ63VDNU/story/"
+     }
+    ]
+   },
+   {
+    "title": "Banco Central afirma que cierre de fincas de Fresh Del Monte no se explica solo por la caída del dólar",
+    "text": "BCCR argumenta que en aumento de costos, el clima y la Sigatoka Negra incidió en situación de la multinacional",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/economia/banco-central-afirma-que-cierre-de-fincas-de-fresh/FOQVI2GVR5CBVM6GXHFTG6IM3E/story/",
+    "date": "2026-12-18T00:44+00:00",
+    "topic": "Economy",
+    "others": [
+     {
+      "outlet": "Delfino.cr",
+      "title": "Banco Central rechaza culpar solo al tipo de cambio por el cierre de fincas de Del Monte",
+      "url": "https://delfino.cr/2026/12/banco-central-rechaza-culpar-solo-al-tipo-de-cambio-por-el-cierre-de-fincas-de-del-monte"
+     }
+    ]
+   },
+   {
+    "title": "Del precario a un condominio vertical: 192 familias tendrán una nueva vivienda sin abandonar su comunidad en San José",
+    "text": "El condominio Jacarandas apuesta por la construcción en altura para erradicar parte de un asentamiento informal.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/del-precario-a-un-condominio-vertical-192-familias-tendran-una-nueva-vivienda-sin-abandonar-su-comunidad-en-san-jose/",
+    "date": "2026-12-18T02:00+00:00",
+    "topic": "General",
+    "others": [
+     {
+      "outlet": "Delfino.cr",
+      "title": "Banhvi inaugura condominio de interés social con Bandera Azul Ecológica para 192 familias en Sagrada Familia",
+      "url": "https://delfino.cr/2026/12/banhvi-inaugura-condominio-de-interes-social-con-bandera-azul-ecologica-para-192-familias-en-sagrada-familia"
+     }
+    ],
+    "place": "San José",
+    "lat": 9.93,
+    "lon": -84.08
+   },
+   {
+    "title": "Google Maps incorpora rutas y horarios oficiales de buses y trenes en Costa Rica",
+    "text": "Las personas usuarias pueden consultar recorridos y paradas. El MOPT prevé añadir tarifas y ubicación de autobuses en tiempo real.",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/google-maps-incorpora-rutas-y-horarios-oficiales-de-buses-y-trenes-en-costa-rica",
+    "date": "2026-12-18T00:12+00:00",
+    "topic": "General",
+    "others": [
+     {
+      "outlet": "La Nación",
+      "title": "Google Maps ya permite consultar rutas y horarios de buses y trenes en Costa Rica: así funciona",
+      "url": "https://www.nacion.com/el-pais/google-maps-ya-permite-consultar-rutas-y-horarios/IQ3AOV4X6NDKDGWQ3BNNOKWB2U/story/"
+     }
+    ]
+   },
+   {
+    "title": "Clases comenzarán el 1.º de marzo y finalizarán en noviembre: conozca el calendario escolar 2027 del MEP",
+    "text": "El próximo curso busca atender necesidades identificadas en investigación en la que participaron unos 11.000 miembros de la comunidad educativa.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/clases-comenzaran-el-1-o-de-marzo-y-finalizaran-en-noviembre-conozca-el-calendario-escolar-2027-del-mep/",
+    "date": "2026-12-17T23:08+00:00",
+    "topic": "General",
+    "others": [
+     {
+      "outlet": "La Nación",
+      "title": "Calendario escolar 2027: consulte cuándo empiezan las clases y las vacaciones de medio año",
+      "url": "https://www.nacion.com/el-pais/calendario-escolar-2027-consulte-cuando-empiezan/DFHNFJM2CRARLKGAX6OLKPC3XA/story/"
+     }
+    ]
+   },
+   {
+    "title": "Banco Central mantendrá comisiones máximas por pagos con tarjeta durante 2027",
+    "text": "Pagos locales con tarjeta aumentaron de 348 millones a 1.323 millones en cinco años, mientras que la comisión promedio que pagan los comercios disminuyó del 2,63% al 1,86%.",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/banco-central-mantendra-comisiones-maximas-por-pagos-con-tarjeta-durante-2027",
+    "date": "2026-12-17T22:34+00:00",
+    "topic": "Economy",
+    "others": [
+     {
+      "outlet": "La Nación",
+      "title": "Banco Central mantiene comisiones máximas por pagos con tarjetas para 2027",
+      "url": "https://www.nacion.com/economia/banco-central-mantiene-comisiones-maximas-por/4YRPC74TQZE45LB2SI4YLZIJ5M/story/"
+     }
+    ]
+   }
+  ],
+  "briefs": [
+   {
+    "title": "Sala IV aclarará en enero cómo cumplir fallo sobre el presupuesto 2027 tras tomar la Asamblea “otra ruta”, según su presidente",
+    "text": "El 2 de diciembre, los diputados de Pueblo Soberano aprobaron una moción de orden para que rigiera el texto avalado en primer debate.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/sala-iv-aclarara-en-enero-como-cumplir-fallo-sobre-el-presupuesto-2027-tras-tomar-la-asamblea-otra-ruta-segun-su-presidente/",
+    "date": "2026-12-18T06:01+00:00",
+    "topic": "Economy",
+    "others": []
+   },
+   {
+    "title": "Laura Fernández visitará el Congreso este viernes y sostendrá reunión con el diputado Salvador Padilla",
+    "text": "Legislador presentó denuncia ante el OIJ",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/17/laura-fernandez-visitara-el-congreso-este-viernes-y-sostendra-reunion-con-el-diputado-salvador-padilla/",
+    "date": "2026-12-17T23:59+00:00",
+    "topic": "Politics",
+    "others": []
+   },
+   {
+    "title": "Cortes de luz del ICE afectarán Limón y Puntarenas este viernes",
+    "text": "El Instituto Costarricense de Electricidad programó dos cortes de luz para este viernes 18 de diciembre por labores de mantenimiento. Conozca cuáles lugares serán afectados y en qué horarios.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/el-pais/cortes-de-luz-del-ice-afectaran-limon-y-puntarenas/2ZBG3ER7BBEDHDCETN7BYO4Y3Y/story/",
+    "date": "2026-12-18T03:30+00:00",
+    "topic": "General",
+    "others": [],
+    "place": "Limón",
+    "lat": 9.99,
+    "lon": -83.04
+   },
+   {
+    "title": "José Miguel Villalobos dice que, si la Sala Constitucional frena referéndum sobre Crucitas, hay que solicitar ‘ayuda policial o militar internacional’",
+    "text": "El diputado José Miguel Villalobos planteó solicitar ayuda policial o militar internacional si la Sala Constitucional frena el referéndum sobre Crucitas.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/politica/jose-miguel-villalobos-dice-que-si-la-sala/I3YO574CVZAGLBYHTCSLS4KDLE/story/",
+    "date": "2026-12-18T00:59+00:00",
+    "topic": "Politics",
+    "others": [],
+    "place": "Crucitas",
+    "lat": 10.86,
+    "lon": -84.37
+   },
+   {
+    "title": "Segundo período de extraordinarias cerró el año con pocos proyectos y mucha guerra",
+    "text": "PPSO profundizó su estrategia de polarización, pero solo cosechó 11 proyectos de ley -sin contar las ratificaciones de presupuestos-, pese a su dominio en curules y en la agenda La entrada Segundo período de extraordinarias cerró…",
+    "outlet": "Semanario Universidad",
+    "url": "https://semanariouniversidad.com/pais/segundo-periodo-de-extraordinarias-cerro-el-ano-con-pocos-proyectos-y-mucha-guerra/",
+    "date": "2026-12-17T23:29+00:00",
+    "topic": "Conflict",
+    "others": []
+   },
+   {
+    "title": "OIJ proyecta cerrar el año con 1.300 investigaciones por venta de droga en medio de la incertidumbre por su presupuesto para 2027",
+    "text": "En cuatro años el país pasó de atender 488 casos por venta de droga a 1.300, lo que representaría un incremento del 166,4%.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/oij-proyecta-cerrar-el-ano-con-1-300-investigaciones-por-venta-de-droga-en-medio-de-la-incertidumbre-por-su-presupuesto-para-2027/",
+    "date": "2026-12-18T06:02+00:00",
+    "topic": "Crime and justice",
+    "others": []
+   },
+   {
+    "title": "Un incidente cada seis minutos: Tránsito atendió 236 incidentes en 24 horas",
+    "text": "La invasión de carril contrario, el exceso de velocidad y la imprudencia son las principales causas de accidentes viales.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/transito-atendio-236-accidentes-en-24-horas-se-registro-una-colision-cada-seis-minutos/",
+    "date": "2026-12-18T06:18+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "Masa de aire seco reducirá las lluvias en Costa Rica, pero persistirán los fuertes vientos",
+    "text": "Conozca el pronóstico del tiempo del IMN para este viernes 18 de diciembre en Costa Rica, las regiones con mayor intensidad de viento y las temperaturas esperadas.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/sucesos/masa-de-aire-seco-reducira-las-lluvias-en-costa/PDQQAL3EPND7JF6PUWIC62BFS4/story/",
+    "date": "2026-12-18T04:55+00:00",
+    "topic": "Climate and nature",
+    "others": []
+   }
+  ]
+ }
+}
