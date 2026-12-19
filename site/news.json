@@ -1,6 +1,6 @@
 {
  "world": {
-  "updated": "2026-12-19T07:55+00:00",
+  "updated": "2026-12-19T14:11+00:00",
   "outlets": [
    "Al Jazeera",
    "BBC News",
@@ -37,22 +37,63 @@
     "lon": 31.3
    },
    {
-    "title": "Rubio says Somalis without permanent residence can be deported",
-    "text": "Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported.",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
-    "date": "2026-12-19T04:57+00:00",
-    "topic": "Humanitarian",
+    "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+    "text": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+    "date": "2026-12-19T08:55+00:00",
+    "topic": "Conflict",
     "others": [
      {
       "outlet": "Al Jazeera",
-      "title": "Rubio clears way to deport Somali refugees without permanent residence",
-      "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss"
+      "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+      "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss"
      }
     ],
     "place": "United States",
     "lat": 39.9,
     "lon": -98.7
+   },
+   {
+    "title": "US says thousands of Somali refugees could be deported",
+    "text": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-19T07:27+00:00",
+    "topic": "Humanitarian",
+    "others": [
+     {
+      "outlet": "CBS News",
+      "title": "Rubio says Somalis without permanent residence can be deported",
+      "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/"
+     }
+    ],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+    "text": "Cinemas in several Chinese cities have also pulled advance screenings.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-19T12:37+00:00",
+    "topic": "General",
+    "others": [
+     {
+      "outlet": "CBS News",
+      "title": "\"Dune\" screening cancellations in China linked to Dalai Lama comments",
+      "url": "https://www.cbsnews.com/news/dune-part-three-china-cancelled-dalai-lama/"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+      "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment"
+     }
+    ],
+    "place": "China",
+    "lat": 36.7,
+    "lon": 103.4
    },
    {
     "title": "German states back motion which could lead to ban of far-right AfD party",
@@ -68,63 +109,11 @@
       "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html"
      },
      {
-      "outlet": "BBC News",
-      "title": "German states back commission to assess possible ban on far-right AfD",
-      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
-     },
-     {
       "outlet": "The Guardian",
       "title": "German states appoint working group to examine possible AfD ban",
       "url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd"
      }
     ],
-    "place": "Germany",
-    "lat": 51.1,
-    "lon": 10.3
-   },
-   {
-    "title": "What Sara Duterte's ouster means for Philippine politics",
-    "text": "The impeachment of Philippine Vice President Sara Duterte has upended the nation's 2028 presidential race. But \"Dutertismo,\" the political movement her family has inspired, is far from over. Ana P. Santos reports.",
-    "outlet": "DW",
-    "url": "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-world-4025-rdf",
-    "date": "2026-12-19T07:46+00:00",
-    "topic": "Crime and justice",
-    "others": [
-     {
-      "outlet": "Al Jazeera",
-      "title": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
-      "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss"
-     },
-     {
-      "outlet": "New York Times",
-      "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
-      "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html"
-     }
-    ],
-    "place": "Philippines",
-    "lat": 15.7,
-    "lon": 121.6
-   },
-   {
-    "title": "Waltz: If U.S. intervenes in Cuba, its people \"will be far better\"",
-    "text": "Asked how the administration is weighing the prospect of a military operation in Cuba, Waltz said \"it's not just military action,\" pointing to the charges against Raúl Castro.",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/mike-waltz-cuba-venezuela/",
-    "date": "2026-12-19T03:32+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
-    "text": "German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb.",
-    "outlet": "DW",
-    "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-rdf",
-    "date": "2026-12-18T17:33+00:00",
-    "topic": "Conflict",
-    "others": [],
     "place": "Germany",
     "lat": 51.1,
     "lon": 10.3
@@ -142,28 +131,43 @@
     "lon": 103.4
    },
    {
-    "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-    "text": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-19T00:05+00:00",
-    "topic": "Health",
+    "title": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia",
+    "text": "Ukrainian drone attacks overnight injured several people in Russia's Rostov region and damaged power lines.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss",
+    "date": "2026-12-19T13:21+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Russia",
+    "lat": 65.9,
+    "lon": 95.7
+   },
+   {
+    "title": "What Sara Duterte's ouster means for Philippine politics",
+    "text": "The impeachment of Philippine Vice President Sara Duterte has upended the nation's 2028 presidential race. But \"Dutertismo,\" the political movement her family has inspired, is far from over. Ana P. Santos reports.",
+    "outlet": "DW",
+    "url": "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-world-4025-rdf",
+    "date": "2026-12-19T07:46+00:00",
+    "topic": "Politics",
     "others": [
      {
-      "outlet": "The Guardian",
-      "title": "Luigi Mangione’s sentencing marks end of two-year saga that shocked America",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson"
+      "outlet": "New York Times",
+      "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+      "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html"
      }
-    ]
+    ],
+    "place": "Philippines",
+    "lat": 15.7,
+    "lon": 121.6
    }
   ],
   "briefs": [
    {
-    "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-    "text": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of…",
-    "outlet": "The Guardian",
-    "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
-    "date": "2026-12-19T01:17+00:00",
+    "title": "Waltz: If U.S. intervenes in Cuba, its people \"will be far better\"",
+    "text": "Asked how the administration is weighing the prospect of a military operation in Cuba, Waltz said \"it's not just military action,\" pointing to the charges against Raúl Castro.",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/mike-waltz-cuba-venezuela/",
+    "date": "2026-12-19T03:32+00:00",
     "topic": "Conflict",
     "others": [],
     "place": "United States",
@@ -183,67 +187,40 @@
     "lon": -98.7
    },
    {
-    "title": "US soldier who bet over $400k on Maduro's capture found guilty of wire fraud",
-    "text": "A US soldier who was on the team that captured Nicolas Maduro has been found guilty of wire fraud after betting on the Venezuelan leader's removal on Polymarket.",
-    "outlet": "Sky News",
-    "url": "https://news.sky.com/story/us-soldier-who-helped-capture-nicolas-maduro-guilty-of-wire-fraud-after-betting-over-400k-on-his-removal-13625528",
-    "date": "2026-12-19T01:51+00:00",
-    "topic": "General",
-    "others": [
-     {
-      "outlet": "BBC News",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-    "text": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-19T00:43+00:00",
-    "topic": "Climate and nature",
-    "others": [
-     {
-      "outlet": "Al Jazeera",
-      "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
-      "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss"
-     }
-    ],
-    "place": "Chile",
-    "lat": -35.9,
-    "lon": -71.2
-   },
-   {
-    "title": "Bondi inquiry finds no intelligence failure before deadly attack on Jewish event",
-    "text": "An inquiry into the mass shooting at Bondi Beach has found \"no reasonable basis\" that intelligence agencies or more police could have prevented it.",
-    "outlet": "Sky News",
-    "url": "https://news.sky.com/story/bondi-beach-shooting-inquiry-finds-no-intelligence-failure-before-attack-on-jewish-hanukkah-event-13625223",
-    "date": "2026-12-18T20:46+00:00",
-    "topic": "Crime and justice",
-    "others": [
-     {
-      "outlet": "New York Times",
-      "title": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
-      "url": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html"
-     }
-    ]
-   },
-   {
-    "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
-    "text": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
-    "outlet": "NPR",
-    "url": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
-    "date": "2026-12-18T23:51+00:00",
+    "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
+    "text": "German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb.",
+    "outlet": "DW",
+    "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-rdf",
+    "date": "2026-12-18T17:33+00:00",
     "topic": "Conflict",
+    "others": [],
+    "place": "Germany",
+    "lat": 51.1,
+    "lon": 10.3
+   },
+   {
+    "title": "19 migrants, including 9 children, dead in shipwreck off Italian island",
+    "text": "Lampedusa sits just 90 miles off the coast of Tunisia and is an entry point for migrants hoping to reach Europe.",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/",
+    "date": "2026-12-19T14:06+00:00",
+    "topic": "Humanitarian",
     "others": [],
     "place": "Italy",
     "lat": 43.4,
     "lon": 12.4
+   },
+   {
+    "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
+    "text": "Israel alleged to provide the groups combatting Hamas with financing, intelligence, tactical equipment and drones.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
+    "date": "2026-12-19T13:33+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Israel",
+    "lat": 31.5,
+    "lon": 35
    },
    {
     "title": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
@@ -258,27 +235,39 @@
     "lon": 103.4
    },
    {
-    "title": "India mine explosion deaths rise as hopes fade of finding survivors",
-    "text": "The number of people killed in an explosion at an underground coal mine in India has risen to 42 as hopes fade of finding survivors.",
-    "outlet": "Sky News",
-    "url": "https://news.sky.com/story/india-mine-explosion-deaths-rise-to-42-as-hopes-fade-of-finding-survivors-13625199",
-    "date": "2026-12-18T07:09+00:00",
-    "topic": "General",
+    "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
+    "text": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
+    "date": "2026-12-18T11:17+00:00",
+    "topic": "Disaster",
+    "others": [],
+    "place": "China",
+    "lat": 36.7,
+    "lon": 103.4
+   },
+   {
+    "title": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
+    "text": "A wildfire killed 138 people two years ago in Chile. Investigators discovered that those whose job was to fight fires had actually started it.",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
+    "date": "2026-12-19T03:25+00:00",
+    "topic": "Crime and justice",
     "others": [
      {
-      "outlet": "The Guardian",
-      "title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
-      "url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission"
+      "outlet": "BBC News",
+      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "place": "India",
-    "lat": 22.8,
-    "lon": 79.5
+    "place": "Chile",
+    "lat": -35.9,
+    "lon": -71.2
    }
   ]
  },
  "costa-rica": {
-  "updated": "2026-12-19T07:55+00:00",
+  "updated": "2026-12-19T14:11+00:00",
   "outlets": [
    "Delfino.cr",
    "El Observador",
@@ -289,17 +278,22 @@
   ],
   "stories": [
    {
-    "title": "Francisco Gamboa niega que chino tico extraditable haya integrado alguna delegación oficial a Vietnam",
-    "text": "El Ministerio de Comercio Exterior (Comex) negó Guobin Tam Zhang, alias ‘Chino Tam’, participara en delegaciones oficiales a Vietnam.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/politica/francisco-gamboa-niega-que-chino-tico-extraditable/JPSUUXRV75FY7IJ2XWGCFVWBEM/story/",
-    "date": "2026-12-19T00:22+00:00",
-    "topic": "Politics",
+    "title": "Juan Carlos Tam será extraditado este sábado a Estados Unidos tras aval del Tribunal Penal",
+    "text": "El fiscal general, Carlo Díaz, participa en el procedimiento, informó la institución. Tam, de nacionalidad china-costarricense, es requerido por presuntos vínculos con el narcotráfico.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/juan-carlos-tam-sera-extraditado-este-sabado-a-estados-unidos-tras-aval-del-tribunal-penal/",
+    "date": "2026-12-19T12:31+00:00",
+    "topic": "Crime and justice",
     "others": [
      {
-      "outlet": "Semanario Universidad",
-      "title": "Presidenta pide a Comex aclarar si extraditable Guobin Tam Zhang integró misión comercial oficial a Vietnam",
-      "url": "https://semanariouniversidad.com/pais/presidenta-pide-a-comex-aclarar-si-extraditable-guobin-tam-zhang-integro-mision-comercial-oficial-a-vietnam/"
+      "outlet": "Monumental",
+      "title": "Tribunal autoriza extradición voluntaria de Juan Carlos Tam a Estados Unidos",
+      "url": "https://www.monumental.co.cr/2026/12/18/tribunal-autoriza-extradicion-voluntaria-de-juan-carlos-tam-a-estados-unidos/"
+     },
+     {
+      "outlet": "La Nación",
+      "title": "Chino-tico Guobin Tam Zhang es extraditado a Estados Unidos",
+      "url": "https://www.nacion.com/sucesos/chino-tico-guobin-tam-zhang-es-extraditado-a/PWYIP7CXWNDT7MAS5BN33DLJAY/story/"
      }
     ]
    },
@@ -322,6 +316,21 @@
     "lon": -84.83
    },
    {
+    "title": "Francisco Gamboa niega que chino tico extraditable haya integrado alguna delegación oficial a Vietnam",
+    "text": "El Ministerio de Comercio Exterior (Comex) negó Guobin Tam Zhang, alias ‘Chino Tam’, participara en delegaciones oficiales a Vietnam.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/politica/francisco-gamboa-niega-que-chino-tico-extraditable/JPSUUXRV75FY7IJ2XWGCFVWBEM/story/",
+    "date": "2026-12-19T00:22+00:00",
+    "topic": "Politics",
+    "others": [
+     {
+      "outlet": "Semanario Universidad",
+      "title": "Presidenta pide a Comex aclarar si extraditable Guobin Tam Zhang integró misión comercial oficial a Vietnam",
+      "url": "https://semanariouniversidad.com/pais/presidenta-pide-a-comex-aclarar-si-extraditable-guobin-tam-zhang-integro-mision-comercial-oficial-a-vietnam/"
+     }
+    ]
+   },
+   {
     "title": "Laura Fernández y Salvador Padilla protagonizan tensa reunión: Mandataria calificó de “charlatanería” las pruebas",
     "text": "Ante señalamientos por narcogobierno",
     "outlet": "Monumental",
@@ -337,21 +346,6 @@
     ]
    },
    {
-    "title": "Max Esquivel Faerron asume la presidencia del TSE",
-    "text": "La magistratura también eligió a Zetty Bou Valverde como vicepresidenta del organismo electoral. Ambos nombramientos rigen desde el 17 de diciembre y corresponden a un período de tres años.",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/max-esquivel-faerron-asume-la-presidencia-del-tse",
-    "date": "2026-12-18T16:59+00:00",
-    "topic": "Politics",
-    "others": [
-     {
-      "outlet": "La Nación",
-      "title": "Max Esquivel Faerron es el nuevo presidente del TSE tras jubilación de Eugenia Zamora",
-      "url": "https://www.nacion.com/politica/max-esquivel-faerron-es-el-nuevo-presidente-del/2O3RDG7IMVBRBNWPKZ4U2LG5B4/story/"
-     }
-    ]
-   },
-   {
     "title": "ICE pide programar aires acondicionados a 23 °C para reducir consumo de electricidad durante época seca",
     "text": "Institución promueve ahorro energético ante efectos de El Niño",
     "outlet": "Monumental",
@@ -363,6 +357,21 @@
       "outlet": "Delfino.cr",
       "title": "ICE hace llamado a programar aires acondicionados en 23 °C",
       "url": "https://delfino.cr/2026/12/ice-hace-llamado-a-programar-aires-acondicionados-en-23-c"
+     }
+    ]
+   },
+   {
+    "title": "Max Esquivel Faerron asume la presidencia del TSE",
+    "text": "La magistratura también eligió a Zetty Bou Valverde como vicepresidenta del organismo electoral. Ambos nombramientos rigen desde el 17 de diciembre y corresponden a un período de tres años.",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/max-esquivel-faerron-asume-la-presidencia-del-tse",
+    "date": "2026-12-18T16:59+00:00",
+    "topic": "Politics",
+    "others": [
+     {
+      "outlet": "La Nación",
+      "title": "Max Esquivel Faerron es el nuevo presidente del TSE tras jubilación de Eugenia Zamora",
+      "url": "https://www.nacion.com/politica/max-esquivel-faerron-es-el-nuevo-presidente-del/2O3RDG7IMVBRBNWPKZ4U2LG5B4/story/"
      }
     ]
    },
@@ -392,45 +401,34 @@
     "place": "San José",
     "lat": 9.93,
     "lon": -84.08
-   },
-   {
-    "title": "Tribunal autoriza extradición voluntaria de Juan Carlos Tam a Estados Unidos",
-    "text": "Traslado no se realizará de forma inmediata",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/18/tribunal-autoriza-extradicion-voluntaria-de-juan-carlos-tam-a-estados-unidos/",
-    "date": "2026-12-18T21:44+00:00",
-    "topic": "General",
-    "others": [
-     {
-      "outlet": "La Nación",
-      "title": "Una precisión en las condiciones de la extradición frena la salida de Guobin Tam Zhang",
-      "url": "https://www.nacion.com/sucesos/una-precision-en-las-condiciones-de-la-extradicion/FO762STZZZCLZBKPPLU64E4OTM/story/"
-     },
-     {
-      "outlet": "El Observador",
-      "title": "Tribunal concede extradición de Juan Carlos Tam, pero exige a EE.UU. garantías de que no impondrá cadena perpetua",
-      "url": "https://observador.cr/tribunal-concede-extradicion-de-juan-carlos-tam-pero-exige-a-ee-uu-garantias-de-que-no-impondra-cadena-perpetua/"
-     }
-    ]
    }
   ],
   "briefs": [
    {
-    "title": "Cinco ampos y una reunión incómoda con la presidenta Fernández, con Salvador Padilla.",
-    "text": "¿Qué hizo el congreso esta semana? Del 14 al 17 de diciembre 2026",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/audio/cinco-ampos-y-una-reunion-incomoda-con-la-presidenta-fernandez-con-salvador-padilla",
-    "date": "2026-12-19T06:02+00:00",
-    "topic": "Politics",
+    "title": "Decir ‘no’ a invitaciones en diciembre: el miedo oculto que explica por qué le cuesta tanto y cómo soltarlo",
+    "text": "¿Siente culpa al rechazar invitaciones en diciembre? Una psicóloga explica el miedo detrás y comparte frases listas para poner límites sin herir a nadie.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/mi-bienestar/decir-no-a-invitaciones-en-diciembre-el-miedo/YMGJ3TAMPVHNFBBEVAFVP7KDUE/story/",
+    "date": "2026-12-19T13:38+00:00",
+    "topic": "General",
     "others": []
    },
    {
-    "title": "¿Cuáles proyectos viales avanzaron y cuáles arrancarán en 2027? Así se movieron las obras viales prometidas por el gobierno este año",
-    "text": "Los diez principales proyectos viales de Costa Rica, con inversiones superiores a $2.300 millones, cierran el 2026 con avances desiguales y retrasos.",
+    "title": "Seguridad ciudadana con inteligencia, justicia y dignidad",
+    "text": "La seguridad ciudadana no se construye con improvisación ni con promesas de castigo.",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/seguridad-ciudadana-con-inteligencia-justicia-y-dignidad",
+    "date": "2026-12-19T12:51+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "Hace 50 años: Lacsa y sus empleados llegaron a un acuerdo salarial tras seis meses de negociaciones",
+    "text": "Hace 50 años, Lacsa y su sindicato lograron un acuerdo laboral tras seis meses de diálogo, evitando huelgas y otorgando un aumento salarial del 10%.",
     "outlet": "La Nación",
-    "url": "https://www.nacion.com/el-pais/cuales-proyectos-viales-avanzaron-y-cuales/MA3KI4KFRJFUHJJNLOOSDDHONM/story/",
-    "date": "2026-12-19T07:00+00:00",
-    "topic": "Politics",
+    "url": "https://www.nacion.com/el-pais/hace-50-anos-lacsa-y-sus-empleados-llegaron-a-un/UFVNNQF26FDRHOREDEMELQW35Q/story/",
+    "date": "2026-12-19T13:30+00:00",
+    "topic": "General",
     "others": []
    },
    {
@@ -443,48 +441,39 @@
     "others": []
    },
    {
+    "title": "La nueva política nacional anticorrupción: avances clave y tareas pendientes",
+    "text": "Luego del gran esfuerzo que significó la Estrategia Nacional de Integridad y Prevención de la Corrupción (ENIPC) y la recomendación de la OCDE de transformar ese ejercicio en una política pública formal, la reciente presentación…",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/la-nueva-politica-nacional-anticorrupcion-avances-clave-y-tareas-pendientes",
+    "date": "2026-12-19T12:51+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "Del Monte, 3.000 empleos perdidos y el desafío científico que enfrenta Costa Rica",
+    "text": "Para atender un problema que podría hacerse evidente al abrir un contenedor en Europa, hoy podamos estudiar el ADN de una planta de banano que aún no ha producido su primer racimo.",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/del-monte-3-000-empleos-perdidos-y-el-desafio-cientifico-que-enfrenta-costa-rica",
+    "date": "2026-12-19T11:14+00:00",
+    "topic": "Economy",
+    "others": []
+   },
+   {
+    "title": "Viajes de fin de año: aspectos que se deben verificar antes de salir de Costa Rica para evitar contratiempos",
+    "text": "Al planificar un viaje de fin de año, la cuestión principal es si podrá cumplir los requisitos de ingreso a su regreso.",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/viajes-de-fin-de-ano-aspectos-que-se-deben-verificar-antes-de-salir-de-costa-rica-para-evitar-contratiempos",
+    "date": "2026-12-19T12:51+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
     "title": "Diputados regresarán en enero a asumir polémicas postergadas",
     "text": "Primer día deberán votar informe sobre hostigamiento sexual de diputado Obaldía, y en siguientes días deberán retomar comisiones de Defensoría y Financiamiento Electoral, y resoluciones de Sala Constitucional sobre presupuesto La…",
     "outlet": "Semanario Universidad",
     "url": "https://semanariouniversidad.com/pais/diputados-regresaran-en-enero-a-asumir-polemicas-postergadas/",
     "date": "2026-12-18T22:41+00:00",
     "topic": "Politics",
-    "others": []
-   },
-   {
-    "title": "After 30 Years of Speaking Spanish in Costa Rica, I’m Going on Strike",
-    "text": "After 30 years answering his Costa Rican family in Spanish, one expat declares a strike for 2027, with exceptions for pura vida, rum and the gringo price.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/18/spanish-strike-costa-rica-30-years",
-    "date": "2026-12-18T23:05+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Arrecife Mesoamericano pierde casi la mitad de su coral vivo en dos años, según informe",
-    "text": "Solo 14 de los 310 sitios evaluados están en buen estado y casi todos están en zonas de protección total, según el reporte de Healthy Reefs for Healthy People",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/arrecife-mesoamericano-pierde-casi-la-mitad-de-su-coral-vivo-en-dos-anos-segun-informe/",
-    "date": "2026-12-19T06:03+00:00",
-    "topic": "Health",
-    "others": []
-   },
-   {
-    "title": "‘¿Es ministro de algo?’ Laura Fernández preguntó quién es el viceministro citado en aparente informe confidencial sobre infiltración del crimen en el Ministerio de Seguridad",
-    "text": "La presidenta Laura Fernández preguntó este viernes quién es el viceministro de Seguridad que aparece citado en un aparente informe confidencial del Ministerio de Seguridad Pública (MSP), el cual alerta sobre la supuesta…",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/politica/es-ministro-de-algo-laura-fernandez-pregunto-quien/NJU4OQ7SENCBZKMNNYUXMFUKRY/story/",
-    "date": "2026-12-18T23:54+00:00",
-    "topic": "Politics",
-    "others": []
-   },
-   {
-    "title": "Costa Rica’s Largest Marine Protected Area Turns 5 Without Staff of Its Own",
-    "text": "Costa Rica's 106,285 km² Bicentennial Marine Management Area turns five, protecting sharks, turtles and whales but with no staff of its own.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/18/costa-rica-bicentennial-marine-area-five-years-staff",
-    "date": "2026-12-19T02:00+00:00",
-    "topic": "Climate and nature",
     "others": []
    }
   ]
