@@ -1,6 +1,6 @@
 {
  "world": {
-  "updated": "2026-12-19T01:18+00:00",
+  "updated": "2026-12-19T07:55+00:00",
   "outlets": [
    "Al Jazeera",
    "BBC News",
@@ -9,21 +9,22 @@
    "NPR",
    "New York Times",
    "Sky News",
-   "The Guardian"
+   "The Guardian",
+   "UN News"
   ],
   "stories": [
    {
-    "title": "Ukraine strikes bridge linking Russia to Crimea, Moscow says",
-    "text": "Ukraine strikes 12-mile bridge linking Russia to Crimea, Moscow says. The bridge, a symbol of Russia's occupation, has been a key target for Kyiv.",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/ukraine-russia-crimea-kerch-bridge-moscow-strike/",
-    "date": "2026-12-18T21:45+00:00",
+    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+    "text": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-19T05:13+00:00",
     "topic": "Conflict",
     "others": [
      {
-      "outlet": "BBC News",
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+      "outlet": "CBS News",
+      "title": "Ukraine strikes bridge linking Russia to Crimea, Moscow says",
+      "url": "https://www.cbsnews.com/news/ukraine-russia-crimea-kerch-bridge-moscow-strike/"
      },
      {
       "outlet": "The Guardian",
@@ -34,6 +35,24 @@
     "place": "Ukraine",
     "lat": 49.2,
     "lon": 31.3
+   },
+   {
+    "title": "Rubio says Somalis without permanent residence can be deported",
+    "text": "Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported.",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
+    "date": "2026-12-19T04:57+00:00",
+    "topic": "Humanitarian",
+    "others": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Rubio clears way to deport Somali refugees without permanent residence",
+      "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss"
+     }
+    ],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
    },
    {
     "title": "German states back motion which could lead to ban of far-right AfD party",
@@ -64,83 +83,39 @@
     "lon": 10.3
    },
    {
-    "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-    "text": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-19T00:05+00:00",
-    "topic": "Health",
+    "title": "What Sara Duterte's ouster means for Philippine politics",
+    "text": "The impeachment of Philippine Vice President Sara Duterte has upended the nation's 2028 presidential race. But \"Dutertismo,\" the political movement her family has inspired, is far from over. Ana P. Santos reports.",
+    "outlet": "DW",
+    "url": "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-world-4025-rdf",
+    "date": "2026-12-19T07:46+00:00",
+    "topic": "Crime and justice",
     "others": [
      {
       "outlet": "Al Jazeera",
-      "title": "Luigi Mangione sentenced to more than 35 years after health exec killing",
-      "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss"
+      "title": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
+      "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss"
      },
-     {
-      "outlet": "The Guardian",
-      "title": "Luigi Mangione’s sentencing marks end of two-year saga that shocked America",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson"
-     }
-    ]
-   },
-   {
-    "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
-    "text": "Defendants receive 21 to 38 years in prison for starting wildfires that killed 138 people in 2024.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
-    "date": "2026-12-19T00:43+00:00",
-    "topic": "Climate and nature",
-    "others": [
      {
       "outlet": "New York Times",
-      "title": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
-      "url": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html"
-     },
-     {
-      "outlet": "BBC News",
-      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss"
+      "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+      "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html"
      }
     ],
-    "place": "Chile",
-    "lat": -35.9,
-    "lon": -71.2
+    "place": "Philippines",
+    "lat": 15.7,
+    "lon": 121.6
    },
    {
-    "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-    "text": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-18T20:06+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "Al Jazeera",
-      "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
-      "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss"
-     }
-    ],
-    "place": "Lebanon",
-    "lat": 33.9,
-    "lon": 35.9
-   },
-   {
-    "title": "16 migrants, including 8 children, dead in shipwreck off Italian island",
-    "text": "Lampedusa sits just 90 miles off the coast of Tunisia and is an entry point for migrants hoping to reach Europe.",
+    "title": "Waltz: If U.S. intervenes in Cuba, its people \"will be far better\"",
+    "text": "Asked how the administration is weighing the prospect of a military operation in Cuba, Waltz said \"it's not just military action,\" pointing to the charges against Raúl Castro.",
     "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/",
-    "date": "2026-12-18T16:35+00:00",
-    "topic": "Humanitarian",
-    "others": [
-     {
-      "outlet": "BBC News",
-      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "place": "Italy",
-    "lat": 43.4,
-    "lon": 12.4
+    "url": "https://www.cbsnews.com/news/mike-waltz-cuba-venezuela/",
+    "date": "2026-12-19T03:32+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
    },
    {
     "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
@@ -155,20 +130,6 @@
     "lon": 10.3
    },
    {
-    "title": "Miliband warns US against renewing hostilities against Iran",
-    "text": "UK foreign secretary underlines impact of conflict on cost of living during summit of European and Middle Eastern ministers in Berlin The start of 2027 must bring an end to the Iran conflict through diplomacy and not escalation…",
-    "outlet": "The Guardian",
-    "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
-    "date": "2026-12-18T17:17+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   }
-  ],
-  "briefs": [
-   {
     "title": "China warns Japan to 'stop crossing the line' on Taiwan",
     "text": "China and Japan have been trading barbs since November 2025, when Japanese PM Sanae Takaichi warned of the dangers a Chinese attack on Taiwan would pose. A new Japan-Taiwan trade deal is set to ramp up the pressure.",
     "outlet": "DW",
@@ -181,28 +142,96 @@
     "lon": 103.4
    },
    {
-    "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
-    "text": "Iran claims the US continues to arm dissidents, saying nearly 500 smuggled weapons have been seized in a month.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
-    "date": "2026-12-19T00:00+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Iran",
-    "lat": 32.5,
-    "lon": 54.5
-   },
+    "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+    "text": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-19T00:05+00:00",
+    "topic": "Health",
+    "others": [
+     {
+      "outlet": "The Guardian",
+      "title": "Luigi Mangione’s sentencing marks end of two-year saga that shocked America",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson"
+     }
+    ]
+   }
+  ],
+  "briefs": [
    {
-    "title": "Trump Keeps Siding With Russia. Zelensky Is Fed Up.",
-    "text": "President Trump said Ukraine did not want to end the war. “Nonsense,” the Ukrainian president, Volodymyr Zelensky, replied.",
-    "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html",
-    "date": "2026-12-17T17:33+00:00",
+    "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+    "text": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+    "date": "2026-12-19T01:17+00:00",
     "topic": "Conflict",
     "others": [],
     "place": "United States",
     "lat": 39.9,
     "lon": -98.7
+   },
+   {
+    "title": "Miliband warns US against renewing hostilities against Iran",
+    "text": "UK foreign secretary underlines impact of conflict on cost of living during summit of European and Middle Eastern ministers in Berlin The start of 2027 must bring an end to the Iran conflict through diplomacy and not escalation…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
+    "date": "2026-12-18T17:17+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "US soldier who bet over $400k on Maduro's capture found guilty of wire fraud",
+    "text": "A US soldier who was on the team that captured Nicolas Maduro has been found guilty of wire fraud after betting on the Venezuelan leader's removal on Polymarket.",
+    "outlet": "Sky News",
+    "url": "https://news.sky.com/story/us-soldier-who-helped-capture-nicolas-maduro-guilty-of-wire-fraud-after-betting-over-400k-on-his-removal-13625528",
+    "date": "2026-12-19T01:51+00:00",
+    "topic": "General",
+    "others": [
+     {
+      "outlet": "BBC News",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+    "text": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-19T00:43+00:00",
+    "topic": "Climate and nature",
+    "others": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+      "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss"
+     }
+    ],
+    "place": "Chile",
+    "lat": -35.9,
+    "lon": -71.2
+   },
+   {
+    "title": "Bondi inquiry finds no intelligence failure before deadly attack on Jewish event",
+    "text": "An inquiry into the mass shooting at Bondi Beach has found \"no reasonable basis\" that intelligence agencies or more police could have prevented it.",
+    "outlet": "Sky News",
+    "url": "https://news.sky.com/story/bondi-beach-shooting-inquiry-finds-no-intelligence-failure-before-attack-on-jewish-hanukkah-event-13625223",
+    "date": "2026-12-18T20:46+00:00",
+    "topic": "Crime and justice",
+    "others": [
+     {
+      "outlet": "New York Times",
+      "title": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
+      "url": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html"
+     }
+    ]
    },
    {
     "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
@@ -229,57 +258,27 @@
     "lon": 103.4
    },
    {
-    "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-    "text": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-18T21:29+00:00",
+    "title": "India mine explosion deaths rise as hopes fade of finding survivors",
+    "text": "The number of people killed in an explosion at an underground coal mine in India has risen to 42 as hopes fade of finding survivors.",
+    "outlet": "Sky News",
+    "url": "https://news.sky.com/story/india-mine-explosion-deaths-rise-to-42-as-hopes-fade-of-finding-survivors-13625199",
+    "date": "2026-12-18T07:09+00:00",
     "topic": "General",
     "others": [
      {
-      "outlet": "Al Jazeera",
-      "title": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
-      "url": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss"
+      "outlet": "The Guardian",
+      "title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
+      "url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission"
      }
     ],
-    "place": "China",
-    "lat": 36.7,
-    "lon": 103.4
-   },
-   {
-    "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
-    "text": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some…",
-    "outlet": "The Guardian",
-    "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
-    "date": "2026-12-18T11:17+00:00",
-    "topic": "Disaster",
-    "others": [],
-    "place": "China",
-    "lat": 36.7,
-    "lon": 103.4
-   },
-   {
-    "title": "What Sara Duterte's ouster means for Philippine politics",
-    "text": "The impeachment of Philippine Vice President Sara Duterte has upended the nation's 2028 presidential race. But \"Dutertismo,\" the political movement her family has inspired, is far from over. Ana P. Santos reports.",
-    "outlet": "DW",
-    "url": "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-world-4025-rdf",
-    "date": "2026-12-18T13:35+00:00",
-    "topic": "Politics",
-    "others": [
-     {
-      "outlet": "New York Times",
-      "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
-      "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html"
-     }
-    ],
-    "place": "Philippines",
-    "lat": 15.7,
-    "lon": 121.6
+    "place": "India",
+    "lat": 22.8,
+    "lon": 79.5
    }
   ]
  },
  "costa-rica": {
-  "updated": "2026-12-19T01:18+00:00",
+  "updated": "2026-12-19T07:55+00:00",
   "outlets": [
    "Delfino.cr",
    "El Observador",
@@ -289,26 +288,6 @@
    "The Tico Times"
   ],
   "stories": [
-   {
-    "title": "Laura Fernández y Salvador Padilla protagonizan tensa reunión: Mandataria calificó de “charlatanería” las pruebas",
-    "text": "Ante señalamientos por narcogobierno",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/18/laura-fernandez-y-salvador-padilla-protagonizan-tensa-reunion-mandataria-califico-de-charlataneria-las-pruebas/",
-    "date": "2026-12-18T18:27+00:00",
-    "topic": "Crime and justice",
-    "others": [
-     {
-      "outlet": "El Observador",
-      "title": "“En esas pruebas hay 14 nombres relacionados a su Gobierno”: Salvador Padilla y Laura Fernández protagonizan tenso intercambio en el Congreso",
-      "url": "https://observador.cr/en-esas-pruebas-hay-14-nombres-relacionados-a-su-gobierno-salvador-padilla-y-laura-fernandez-protagonizan-tenso-intercambio-en-el-congreso/"
-     },
-     {
-      "outlet": "La Nación",
-      "title": "Laura Fernández llega al Congreso con un notario a exigir pruebas de supuesto ‘narcogobierno’; Padilla le reproduce audios atribuidos a extraditable chino-tico",
-      "url": "https://www.nacion.com/politica/laura-fernandez-llega-al-congreso-con-un-notario/F5LOGAUX7RBZ5M2K2BIBXBY6KQ/story/"
-     }
-    ]
-   },
    {
     "title": "Francisco Gamboa niega que chino tico extraditable haya integrado alguna delegación oficial a Vietnam",
     "text": "El Ministerio de Comercio Exterior (Comex) negó Guobin Tam Zhang, alias ‘Chino Tam’, participara en delegaciones oficiales a Vietnam.",
@@ -325,17 +304,35 @@
     ]
    },
    {
-    "title": "CAF aprueba $220 millones para infraestructura vial y eléctrica de Costa Rica",
-    "text": "Los recursos se distribuirán entre el Conavi y el ICE para financiar obras de conservación de carreteras, fortalecer la red de transmisión eléctrica y ampliar la capacidad del Sistema Eléctrico Nacional.",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/caf-aprueba-220-millones-para-infraestructura-vial-y-electrica-de-costa-rica",
-    "date": "2026-12-18T22:45+00:00",
-    "topic": "General",
+    "title": "Mareas más altas que en octubre y noviembre elevarán el riesgo de inundaciones en el Pacífico durante Navidad",
+    "text": "La advertencia abarca alrededores del Mercado Central de Puntarenas, comunidades del Pacífico Sur y algunas islas del golfo de Nicoya.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/mareas-mas-altas-que-en-octubre-y-noviembre-elevaran-el-riesgo-de-inundaciones-en-el-pacifico-durante-navidad/",
+    "date": "2026-12-19T06:02+00:00",
+    "topic": "Disaster",
     "others": [
      {
-      "outlet": "El Observador",
-      "title": "CAF aprueba préstamos hasta $220 millones para carreteras y obras eléctricas en Costa Rica",
-      "url": "https://observador.cr/caf-aprueba-prestamos-hasta-220-millones-para-carreteras-y-obras-electricas-en-costa-rica/"
+      "outlet": "Monumental",
+      "title": "¿Va de vacaciones al Pacífico? MIOCIMAR pide precaución por riesgo de inundaciones en las costas la próxima semana",
+      "url": "https://www.monumental.co.cr/2026/12/18/va-de-vacaciones-al-pacifico-miocimar-pide-precaucion-por-riesgo-de-inundaciones-en-las-costas-la-proxima-semana/"
+     }
+    ],
+    "place": "Puntarenas",
+    "lat": 9.98,
+    "lon": -84.83
+   },
+   {
+    "title": "Laura Fernández y Salvador Padilla protagonizan tensa reunión: Mandataria calificó de “charlatanería” las pruebas",
+    "text": "Ante señalamientos por narcogobierno",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/18/laura-fernandez-y-salvador-padilla-protagonizan-tensa-reunion-mandataria-califico-de-charlataneria-las-pruebas/",
+    "date": "2026-12-18T17:01+00:00",
+    "topic": "Crime and justice",
+    "others": [
+     {
+      "outlet": "La Nación",
+      "title": "Laura Fernández llega al Congreso con un notario a exigir pruebas de supuesto ‘narcogobierno’; Padilla le reproduce audios atribuidos a extraditable chino-tico",
+      "url": "https://www.nacion.com/politica/laura-fernandez-llega-al-congreso-con-un-notario/F5LOGAUX7RBZ5M2K2BIBXBY6KQ/story/"
      }
     ]
    },
@@ -370,6 +367,15 @@
     ]
    },
    {
+    "title": "CCSS asegura que saturación de Emergencias en el Max Peralta se redujo un 30% tras derivar casos menores a áreas de salud",
+    "text": "La Caja informó que aplica un plan de monitoreo en tiempo real y traslados para reducir el congestionamiento de los servicios de Emergencias.",
+    "outlet": "Semanario Universidad",
+    "url": "https://semanariouniversidad.com/pais/ccss-asegura-que-saturacion-de-emergencias-en-el-max-peralta-se-redujo-un-30-tras-derivar-casos-menores-a-areas-de-salud/",
+    "date": "2026-12-18T23:27+00:00",
+    "topic": "Health",
+    "others": []
+   },
+   {
     "title": "Restricción vehicular en San José se suspenderá del 22 de diciembre al 1 de enero",
     "text": "La medida dejará de aplicarse durante las vacaciones colectivas del sector público y se retomará el lunes 4 de enero de 2027, con las placas terminadas en 1 y 2.",
     "outlet": "Delfino.cr",
@@ -386,15 +392,6 @@
     "place": "San José",
     "lat": 9.93,
     "lon": -84.08
-   },
-   {
-    "title": "CCSS asegura que saturación de Emergencias en el Max Peralta se redujo un 30% tras derivar casos menores a áreas de salud",
-    "text": "La Caja informó que aplica un plan de monitoreo en tiempo real y traslados para reducir el congestionamiento de los servicios de Emergencias.",
-    "outlet": "Semanario Universidad",
-    "url": "https://semanariouniversidad.com/pais/ccss-asegura-que-saturacion-de-emergencias-en-el-max-peralta-se-redujo-un-30-tras-derivar-casos-menores-a-areas-de-salud/",
-    "date": "2026-12-18T23:27+00:00",
-    "topic": "Health",
-    "others": []
    },
    {
     "title": "Tribunal autoriza extradición voluntaria de Juan Carlos Tam a Estados Unidos",
@@ -419,6 +416,33 @@
   ],
   "briefs": [
    {
+    "title": "Cinco ampos y una reunión incómoda con la presidenta Fernández, con Salvador Padilla.",
+    "text": "¿Qué hizo el congreso esta semana? Del 14 al 17 de diciembre 2026",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/audio/cinco-ampos-y-una-reunion-incomoda-con-la-presidenta-fernandez-con-salvador-padilla",
+    "date": "2026-12-19T06:02+00:00",
+    "topic": "Politics",
+    "others": []
+   },
+   {
+    "title": "¿Cuáles proyectos viales avanzaron y cuáles arrancarán en 2027? Así se movieron las obras viales prometidas por el gobierno este año",
+    "text": "Los diez principales proyectos viales de Costa Rica, con inversiones superiores a $2.300 millones, cierran el 2026 con avances desiguales y retrasos.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/el-pais/cuales-proyectos-viales-avanzaron-y-cuales/MA3KI4KFRJFUHJJNLOOSDDHONM/story/",
+    "date": "2026-12-19T07:00+00:00",
+    "topic": "Politics",
+    "others": []
+   },
+   {
+    "title": "Más cuotas para pensionarse y cambios en las jubilaciones: propuestas que analizará la CCSS en 2027",
+    "text": "Las alternativas están en manos de la Mesa Técnica Nacional de Pensiones, instalada el pasado 28 de octubre, en la que participan representantes de los sectores que integran la Junta Directiva.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/mas-cuotas-para-pensionarse-y-cambios-en-las-jubilaciones-propuestas-que-analizara-la-ccss-en-2027/",
+    "date": "2026-12-19T06:04+00:00",
+    "topic": "Health",
+    "others": []
+   },
+   {
     "title": "Diputados regresarán en enero a asumir polémicas postergadas",
     "text": "Primer día deberán votar informe sobre hostigamiento sexual de diputado Obaldía, y en siguientes días deberán retomar comisiones de Defensoría y Financiamiento Electoral, y resoluciones de Sala Constitucional sobre presupuesto La…",
     "outlet": "Semanario Universidad",
@@ -437,11 +461,11 @@
     "others": []
    },
    {
-    "title": "Dos años después de orden de Contraloría, CCSS confirma cobros judiciales por deuda del Estado",
-    "text": "\"Los procesos están en curso en la vía judicial de aquellos cobros que ya agotaron la vía administrativa\", manifestó Mónica Taylor, presidenta de la Caja.",
+    "title": "Arrecife Mesoamericano pierde casi la mitad de su coral vivo en dos años, según informe",
+    "text": "Solo 14 de los 310 sitios evaluados están en buen estado y casi todos están en zonas de protección total, según el reporte de Healthy Reefs for Healthy People",
     "outlet": "El Observador",
-    "url": "https://observador.cr/dos-anos-despues-de-orden-de-contraloria-ccss-confirma-cobros-judiciales-por-deuda-del-estado/",
-    "date": "2026-12-18T21:35+00:00",
+    "url": "https://observador.cr/arrecife-mesoamericano-pierde-casi-la-mitad-de-su-coral-vivo-en-dos-anos-segun-informe/",
+    "date": "2026-12-19T06:03+00:00",
     "topic": "Health",
     "others": []
    },
@@ -455,39 +479,12 @@
     "others": []
    },
    {
-    "title": "Presunto grupo delictivo de alias “Tan” enfrenta juicio por triple homicidio en Batán",
-    "text": "El juicio de Tam y otros 23 sospechosos está previsto del 4 de enero al 2 de julio de 2027.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/presunto-grupo-delictivo-de-alias-tan-enfrenta-juicio-por-triple-homicidio-en-batan/",
-    "date": "2026-12-18T22:20+00:00",
-    "topic": "Crime and justice",
-    "others": []
-   },
-   {
-    "title": "Economía de Haití se contraerá 1.5% en 2026 arrastrada por la inseguridad, según la CEPAL",
-    "text": "",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/18/economia-de-haiti-se-contraera-1-5-en-2026-arrastrada-por-la-inseguridad-segun-la-cepal/",
-    "date": "2026-12-18T21:14+00:00",
-    "topic": "Economy",
-    "others": []
-   },
-   {
-    "title": "IMAS asumirá subsidios de cuido infantil que actualmente administra el PANI",
-    "text": "Ambas instituciones aseguraron que no habrá recortes presupuestarios, reducción de cupos ni traslados de las personas menores de edad a otros centros.",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/imas-asumira-subsidios-de-cuido-infantil-que-actualmente-administra-el-pani",
-    "date": "2026-12-18T22:49+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Justin Timberlake revela en un documental que sufrió abusos cuando era niño",
-    "text": "Timberlake no especificó quién, según sus acusaciones, abusó de él ni dónde ocurrió, pero el programa identificó una guardería.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/justin-timberlake-revela-en-un-documental-que-sufrio-abusos-cuando-era-nino/",
-    "date": "2026-12-18T23:50+00:00",
-    "topic": "General",
+    "title": "Costa Rica’s Largest Marine Protected Area Turns 5 Without Staff of Its Own",
+    "text": "Costa Rica's 106,285 km² Bicentennial Marine Management Area turns five, protecting sharks, turtles and whales but with no staff of its own.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2026/12/18/costa-rica-bicentennial-marine-area-five-years-staff",
+    "date": "2026-12-19T02:00+00:00",
+    "topic": "Climate and nature",
     "others": []
    }
   ]
