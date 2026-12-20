@@ -1,6 +1,6 @@
 {
  "world": {
-  "updated": "2026-12-20T18:22+00:00",
+  "updated": "2026-12-20T23:35+00:00",
   "outlets": [
    "Al Jazeera",
    "BBC News",
@@ -22,14 +22,14 @@
     "topic": "Conflict",
     "others": [
      {
-      "outlet": "NPR",
-      "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-      "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
-     },
-     {
       "outlet": "New York Times",
       "title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
       "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html"
+     },
+     {
+      "outlet": "NPR",
+      "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+      "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
      }
     ],
     "place": "Lebanon",
@@ -37,11 +37,34 @@
     "lon": 35.9
    },
    {
+    "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+    "text": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-20T22:19+00:00",
+    "topic": "General",
+    "others": [
+     {
+      "outlet": "DW",
+      "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+      "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf"
+     },
+     {
+      "outlet": "New York Times",
+      "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+      "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
+     }
+    ],
+    "place": "Russia",
+    "lat": 65.9,
+    "lon": 95.7
+   },
+   {
     "title": "Australia's department for national security hit by cyber attack",
     "text": "Australia's Department of Home Affairs says it is responding to a cyber attack, marking the latest incident in a spate of online hacks in the country.",
     "outlet": "Sky News",
     "url": "https://news.sky.com/story/australias-department-for-national-security-hit-by-cyber-attack-13625974",
-    "date": "2026-12-20T05:26+00:00",
+    "date": "2026-12-20T19:07+00:00",
     "topic": "Politics",
     "others": [
      {
@@ -78,40 +101,29 @@
     "lon": 25
    },
    {
-    "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-    "text": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-20T16:34+00:00",
-    "topic": "Politics",
-    "others": [
-     {
-      "outlet": "New York Times",
-      "title": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
-      "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html"
-     },
-     {
-      "outlet": "The Guardian",
-      "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
-      "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government"
-     }
-    ],
-    "place": "Israel",
-    "lat": 31.5,
-    "lon": 35
+    "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
+    "text": "It's been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his family only just survived.",
+    "outlet": "DW",
+    "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-world-4025-rdf",
+    "date": "2026-12-20T19:05+00:00",
+    "topic": "Humanitarian",
+    "others": [],
+    "place": "Ukraine",
+    "lat": 49.2,
+    "lon": 31.3
    },
    {
-    "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-    "text": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped…",
-    "outlet": "NPR",
-    "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+    "title": "Thousands of anti-government protesters rally in Tel Aviv",
+    "text": "Thousands of right-wing anti-government protesters gathered on Saturday night in central Tel Aviv for their largest rally yet since new Israeli Prime Minister Gadi Eisenkot took office earlier this month.",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
     "date": "2026-12-20T15:52+00:00",
     "topic": "Politics",
     "others": [
      {
-      "outlet": "CBS News",
-      "title": "Thousands of anti-government protesters rally in Tel Aviv",
-      "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/"
+      "outlet": "NPR",
+      "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
      },
      {
       "outlet": "The Guardian",
@@ -136,10 +148,10 @@
     "lon": -98.7
    },
    {
-    "title": "Flash flooding fuelled by powerful El Nino kills 12 in Ecuador",
-    "text": "At least 12 people have died and rescuers continue to search for the dozens missing after intense flooding hit the western Ecuadorian coast, fuelled by a particularly powerful El Nino.",
+    "title": "Flash flooding fuelled by powerful El Nino kills 22 in Ecuador",
+    "text": "At least 22 people have died after intense flooding hit the western Ecuadorian coast, fuelled by a particularly strong El Nino.",
     "outlet": "Sky News",
-    "url": "https://news.sky.com/story/flash-flooding-fuelled-by-powerful-el-nino-kills-12-along-ecuadors-coast-13626015",
+    "url": "https://news.sky.com/story/flash-flooding-fuelled-by-powerful-el-nino-kills-22-along-ecuadors-coast-13626015",
     "date": "2026-12-20T10:18+00:00",
     "topic": "Disaster",
     "others": [
@@ -152,7 +164,9 @@
     "place": "Ecuador",
     "lat": -1.5,
     "lon": -78.4
-   },
+   }
+  ],
+  "briefs": [
    {
     "title": "Ukraine charges suspect for car bomb that killed military commander",
     "text": "The Security Service of Ukraine said in a statement that the suspect planted the car bomb on the orders of Russian intelligence services.",
@@ -170,15 +184,13 @@
     "place": "Ukraine",
     "lat": 49.2,
     "lon": 31.3
-   }
-  ],
-  "briefs": [
+   },
    {
-    "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
-    "text": "US and South Korea face heightened tensions over trade deficits and military cost disagreements.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
-    "date": "2026-12-20T15:55+00:00",
+    "title": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
+    "text": "Communications aide offered biting criticism of Trump during 2012 election, before becoming ‘a true Maga warrior’ Caroline Wren – a newly appointed White House political and communications staffer, hired to work alongside new…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-staffer-caroline-wren-mocking-tweets",
+    "date": "2026-12-20T20:29+00:00",
     "topic": "Conflict",
     "others": [],
     "place": "United States",
@@ -186,12 +198,12 @@
     "lon": -98.7
    },
    {
-    "title": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
-    "text": "The move could affect more than 4,400 Somalis who entered the country as refugees, according to the White House.",
+    "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
+    "text": "US and South Korea face heightened tensions over trade deficits and military cost disagreements.",
     "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
-    "date": "2026-12-20T13:13+00:00",
-    "topic": "Humanitarian",
+    "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
+    "date": "2026-12-20T15:55+00:00",
+    "topic": "Conflict",
     "others": [],
     "place": "United States",
     "lat": 39.9,
@@ -210,47 +222,47 @@
     "lon": 31.3
    },
    {
-    "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
-    "text": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives.",
-    "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
-    "date": "2026-12-20T16:54+00:00",
-    "topic": "General",
+    "title": "Local New York governments sue Trump over Lake Ontario name change",
+    "text": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+    "date": "2026-12-20T23:07+00:00",
+    "topic": "Politics",
     "others": [
      {
-      "outlet": "BBC News",
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+      "outlet": "The Guardian",
+      "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order"
      }
     ],
-    "place": "Ukraine",
-    "lat": 49.2,
-    "lon": 31.3
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
    },
    {
-    "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
-    "text": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
-    "date": "2026-12-20T16:46+00:00",
+    "title": "Vance calls out hecklers as he's booed at conservative conference",
+    "text": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-20T15:29+00:00",
     "topic": "Conflict",
     "others": [],
-    "place": "Russia",
-    "lat": 65.9,
-    "lon": 95.7
+    "place": "Iran",
+    "lat": 32.5,
+    "lon": 54.5
    },
    {
-    "title": "Dozens of protesters arrested and police injured in Israel clashes",
-    "text": "At least 45 protesters were arrested and dozens of police officers were injured following anti-government demonstrations in Israel.",
-    "outlet": "Sky News",
-    "url": "https://news.sky.com/story/dozens-of-protesters-arrested-and-police-officers-injured-in-violent-clashes-in-israel-13625972",
-    "date": "2026-12-20T08:53+00:00",
-    "topic": "Crime and justice",
+    "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+    "text": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-20T16:34+00:00",
+    "topic": "Politics",
     "others": [
      {
       "outlet": "New York Times",
-      "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
-      "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html"
+      "title": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
+      "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html"
      }
     ],
     "place": "Israel",
@@ -274,51 +286,107 @@
     "place": "Serbia",
     "lat": 44.2,
     "lon": 20.8
-   },
-   {
-    "title": "Austrian aid group supports Romania's poorest children",
-    "text": "Romania has largely ended its notorious system of institutional childcare, but poverty and lack of education continue to be a problem for more than a million children. An Austrian aid organization is trying to help.",
-    "outlet": "DW",
-    "url": "https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-world-4025-rdf",
-    "date": "2026-12-20T08:07+00:00",
-    "topic": "Humanitarian",
-    "others": [],
-    "place": "Romania",
-    "lat": 45.9,
-    "lon": 25
    }
   ]
  },
  "costa-rica": {
-  "updated": "2026-12-20T18:22+00:00",
+  "updated": "2026-12-20T23:35+00:00",
   "outlets": [
    "Delfino.cr",
    "El Observador",
    "La Nación",
    "Monumental",
-   "Semanario Universidad",
    "The Tico Times"
   ],
   "stories": [
    {
-    "title": "Costa Rica extradita a Estados Unidos a Guobin Tam Zhang, conocido como Juan Carlos Tam",
-    "text": "El empresario de origen chino y naturalizado costarricense aceptó someterse a una extradición voluntaria; enfrentará siete cargos por narcotráfico internacional y lavado de dinero ante una corte federal en Florida.",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/costa-rica-extradita-a-estados-unidos-a-guobin-tam-zhang-conocido-como-juan-carlos-tam",
-    "date": "2026-12-19T17:08+00:00",
-    "topic": "Crime and justice",
+    "title": "Costa Rica iniciará la semana con temperaturas de hasta 37,1 °C: ¿por qué se sentirá más calor?",
+    "text": "Conozca el pronóstico del tiempo en Costa Rica para este lunes 21 de diciembre. El IMN anticipa temperaturas de hasta 37,1 °C, menos viento y una mayor sensación de calor.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/sucesos/costa-rica-iniciara-la-semana-con-temperaturas-de/IAJOVYNCGRGK5CBRDTRQDXAQLU/story/",
+    "date": "2026-12-20T22:35+00:00",
+    "topic": "Climate and nature",
     "others": [
      {
-      "outlet": "El Observador",
-      "title": "Costa Rica cierra las extradiciones de 2026 con la entrega de Juan Carlos Tam a Estados Unidos",
-      "url": "https://observador.cr/juan-carlos-tam-extraditado-estados-unidos-liberia/"
-     },
-     {
-      "outlet": "La Nación",
-      "title": "Avión que lleva a chino-tico Guobin Tam Zhang ya despegó rumbo a Estados Unidos",
-      "url": "https://www.nacion.com/sucesos/avion-que-llevara-a-chino-tico-guobin-tam-zhang-ya/7LMF3LTQVZEHDAMQJGM5VJ7NT4/story/"
+      "outlet": "Monumental",
+      "title": "¡Prepárese para el calor! IMN prevé altas temperaturas y condiciones secas para inicio de semana",
+      "url": "https://www.monumental.co.cr/2026/12/20/preparese-para-el-calor-imn-preve-altas-temperaturas-y-condiciones-secas-para-inicio-de-semana/"
      }
     ]
+   },
+   {
+    "title": "Costa Rica Banana Layoffs Leave Workers Facing Christmas Without Jobs",
+    "text": "Some will work their last shift on Christmas Eve. Others have no land to move to. Del Monte's closures have cost 3,850 Costa Rican banana jobs this year.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2026/12/20/costa-rica-banana-layoffs-families-christmas",
+    "date": "2026-12-20T21:07+00:00",
+    "topic": "Economy",
+    "others": []
+   },
+   {
+    "title": "Este sería el viaje a Vietnam al que planeaba ir Guobin Tam, según dos fuentes independientes",
+    "text": "Dos fuentes señalaron por separado cuál sería el viaje a Vietnam al que se refería el presunto narcotraficante Guobin Tam Zhang, conocido como Juan Carlos Tam Cheong, en un audio que fue dado a conocer por el diputado Salvador…",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/politica/este-seria-el-viaje-a-vietnam-al-que-planeaba-ir/NKJYQFC5L5G7RBNAWVIFWL6ZYM/story/",
+    "date": "2026-12-20T22:19+00:00",
+    "topic": "Crime and justice",
+    "others": []
+   },
+   {
+    "title": "Turrúcares: Rodrigo Chaves y la pregunta sobre qué entendemos por desarrollo",
+    "text": "La controversia por el relleno sanitario en Turrúcares y la oferta de obras condicionadas abren un debate de fondo: seguir buscando dónde enterrar residuos o construir economía circular junto a las comunidades.",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/turrucares-rodrigo-chaves-y-la-pregunta-sobre-que-entendemos-por-desarrollo",
+    "date": "2026-12-20T19:23+00:00",
+    "topic": "Economy",
+    "others": []
+   },
+   {
+    "title": "Clave Fiscal: Tributación define si las cuotas de afiliación a cámaras empresariales son deducibles del impuesto sobre las utilidades",
+    "text": "Tributación definió si las cuotas de afiliación a cámaras empresariales son deducibles del impuesto sobre las utilidades. Conozca el criterio oficial y sus efectos",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/economia/clave-fiscal-tributacion-define-si-las-cuotas-de/HQWRNQVGEZEKZEH4GZPLZPRH3E/story/",
+    "date": "2026-12-20T21:18+00:00",
+    "topic": "Crime and justice",
+    "others": []
+   },
+   {
+    "title": "El Banco Central frente a su propia ley",
+    "text": "El Banco no solo se apartó del mandato de su ley: incumplió la meta que él mismo se fijó",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/el-banco-central-frente-a-su-propia-ley",
+    "date": "2026-12-20T19:18+00:00",
+    "topic": "Economy",
+    "others": []
+   },
+   {
+    "title": "Ataque armado en Colombia deja ocho muertos, incluidos dos menores de edad",
+    "text": "Ocho personas murieron y otras siete resultaron heridas en un ataque armado en Quinchía, municipio del departamento colombiano de Risaralda.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/el-mundo/ataque-armado-en-colombia-deja-ocho-muertos/BXPZGXGVIJHFNDK6E4ZN4KD7IQ/story/",
+    "date": "2026-12-20T21:00+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "¿Quién defiende la Constitución cuando el poder la desconoce?",
+    "text": "Tan cuestionable resulta preservar una institución para proteger intereses particulares como transformarla para favorecerlos.",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/quien-defiende-la-constitucion-cuando-el-poder-la-desconoce",
+    "date": "2026-12-20T19:27+00:00",
+    "topic": "General",
+    "others": []
+   }
+  ],
+  "briefs": [
+   {
+    "title": "Inspectores de la CCSS podrían consultar directamente información tributaria de patronos y trabajadores",
+    "text": "La CCSS propone que sus inspectores accedan a datos de Tributación para fiscalizar salarios, ingresos y obligaciones de trabajadores asalariados e independientes.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/economia/inspectores-de-la-ccss-podrian-consultar/OSFE6IZOMVDY3GLK6FYDIXAAGU/story/",
+    "date": "2026-12-20T19:43+00:00",
+    "topic": "Health",
+    "others": []
    },
    {
     "title": "The Hunger Games Sunrise on the Reaping: estamos ante una precuela sólida",
@@ -330,85 +398,23 @@
     "others": []
    },
    {
-    "title": "Policía municipal de San José pidió al OIJ investigar cámaras halladas cerca de entrada de la Defensoría de los Habitantes",
-    "text": "La Policía Municipal de San José pidió al OIJ investigar la colocación de dos cámaras de uso corporal en un poste de alumbrado público, cerca de la entrada principal de la Defensoría de los Habitantes.",
+    "title": "Siguiendo el rastro de escarcha de Anayansi, un documental busca recordar las muchas facetas de su vida",
+    "text": "Un documental busca recuperar la historia de uno de los personajes más queridos de Puntarenas y el mundo de fantasía que invitó a la gente a vivir.",
     "outlet": "La Nación",
-    "url": "https://www.nacion.com/politica/policia-municipal-de-san-jose-pidio-al-oij/NSX2FMTALRAM3LF4RPQOPZRZLU/story/",
-    "date": "2026-12-20T17:26+00:00",
-    "topic": "Crime and justice",
-    "others": [],
-    "place": "San José",
-    "lat": 9.93,
-    "lon": -84.08
-   },
-   {
-    "title": "UNICEF alerta de fuerte repunte de homicidios infantiles en Costa Rica",
-    "text": "¿Cómo revertir esta tendencia según los expertos?",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/20/unicef-alerta-de-fuerte-repunte-de-homicidios-infantiles/",
-    "date": "2026-12-20T14:34+00:00",
-    "topic": "Crime and justice",
-    "others": []
-   },
-   {
-    "title": "TEC de Limón no renovará plazas de Psicología Clínica, Asesoría Psicoeducativa y Chofer en 2027",
-    "text": "El director de la sede justificó la no renovación en el riesgo de que no se giren fondos de la Ley 9635 en 2027, pero un acuerdo del Consejo Institucional de noviembre de 2025 consigna la plaza de Psicología Clínica con cargo al…",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/tec-de-limon-no-renovara-plazas-de-psicologia-clinica-asesoria-psicoeducativa-y-chofer-en-2027",
-    "date": "2026-12-20T13:33+00:00",
+    "url": "https://www.nacion.com/ancora/siguiendo-el-rastro-de-escarcha-de-anayansi-un/63LFQVFM2NAUVGRWW3ZOHIT5WA/story/",
+    "date": "2026-12-20T22:19+00:00",
     "topic": "General",
     "others": [],
-    "place": "Limón",
-    "lat": 9.99,
-    "lon": -83.04
+    "place": "Puntarenas",
+    "lat": 9.98,
+    "lon": -84.83
    },
    {
-    "title": "Hezbolá intensifica protestas en Líbano y exige la salida del embajador estadounidense",
-    "text": "Decenas de miles de simpatizantes de Hezbolá marcharon en Beirut. El grupo pidió expulsar al embajador de Estados Unidos, Michel Issa.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/el-mundo/hezbola-intensifica-protestas-en-libano-y-exige-la/J6B6B6QXEVHRXA3KTWRDOPGCHA/story/",
-    "date": "2026-12-20T17:44+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Expertos prevén que Costa Rica cierre el año con cerca de 850 homicidios",
-    "text": "Limón es la provincia con más casos",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/20/expertos-preven-que-costa-rica-cierre-el-ano-con-cerca-de-850/",
-    "date": "2026-12-20T14:33+00:00",
-    "topic": "Crime and justice",
-    "others": [],
-    "place": "Limón",
-    "lat": 9.99,
-    "lon": -83.04
-   },
-   {
-    "title": "Comisión del CFIA aclara rol de ministros en formulación del nuevo Código Sísmico",
-    "text": "Comisión señala que los ministros de Obras Públicas y Transportes y de Vivienda no participaron en la elaboración técnica del documento, pero reconoce su aporte para concretar la aprobación del decreto.",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/comision-del-cfia-aclara-rol-de-ministros-en-formulacion-del-nuevo-codigo-sismico",
-    "date": "2026-12-20T16:57+00:00",
-    "topic": "Politics",
-    "others": []
-   }
-  ],
-  "briefs": [
-   {
-    "title": "Australia eleva a ‘grave’ alerta por ciberataques tras nuevos incidentes contra el Gobierno",
-    "text": "El Gobierno australiano desactivó algunos portales digitales mientras investiga un nuevo incidente cibernético. La amenaza en el país alcanza nivel 'grave'.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/el-mundo/australia-eleva-a-grave-alerta-por-ciberataques/AD4EIFD6NBC6LM4RFB7MR35N4M/story/",
-    "date": "2026-12-20T16:45+00:00",
-    "topic": "Politics",
-    "others": []
-   },
-   {
-    "title": "San José Loses Weekly Flights in Christmas Week as Liberia Gains",
-    "text": "Costa Rica has 50 fewer flights scheduled for Christmas week than last year. San José loses 77 a week while Liberia gains 27.",
+    "title": "San José Closes Roads From 6 a.m. Dec. 26 as the Tope Returns",
+    "text": "The Tope Nacional returns to San José on Dec. 26. Roads close from 6 a.m. to 9 p.m. between Plaza Víquez and La Sabana. Here's how to get around.",
     "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/20/costa-rica-christmas-week-flights-san-jose-liberia-2026",
-    "date": "2026-12-20T15:00+00:00",
+    "url": "https://ticotimes.net/2026/12/20/tope-nacional-2026-san-jose-road-closures",
+    "date": "2026-12-20T20:00+00:00",
     "topic": "General",
     "others": [],
     "place": "San José",
@@ -416,60 +422,42 @@
     "lon": -84.08
    },
    {
-    "title": "¿Aumento en electricidad provocará alzas en otros servicios? Esto dice la ARESEP",
-    "text": "Dependerá de factores internacionales y del consumo interno",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/20/aumento-en-electricidad-provocara-alzas-en-otros-servicios/",
-    "date": "2026-12-20T14:35+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Gatilleros asesinan a joven de 19 años en Zapote",
-    "text": "Agentes del OIJ atendieron un ataque armado en el que falleció un joven de 19 años y otro hombre resultó herido, en La Gloria de Zapote, San José.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/sucesos/gatilleros-asesinan-a-joven-de-19-anos-en-zapote/G7XDD67P2RASJNOHYUA6OOEIOY/story/",
-    "date": "2026-12-20T16:40+00:00",
-    "topic": "Crime and justice",
-    "others": [],
-    "place": "San José",
-    "lat": 9.93,
-    "lon": -84.08
-   },
-   {
-    "title": "Contraloría detecta fallas del Ministerio de Justicia en cárceles: obras por ¢7.000 millones registran cero avance",
-    "text": "Un informe de la Contraloría General de la República sobre el Ministerio de Justicia y Paz halló una serie de deficiencias y desarticulación en la planificación, programación y ejecución de las inversiones en infraestructura…",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/el-pais/contraloria-detecta-fallas-del-ministerio-de/YCC2Y3DDWFAGPAMGT2NL4DTZEE/story/",
-    "date": "2026-12-20T17:13+00:00",
+    "title": "Tam Leaves for the US Without Testifying as Audios Divide Costa Rica",
+    "text": "Audios attributed to Juan Carlos Tam mention a victory party and a Vietnam trip. He left for the US without testifying to Congress.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2026/12/20/juan-carlos-tam-audios-padilla-vietnam-testimony",
+    "date": "2026-12-20T17:00+00:00",
     "topic": "Politics",
     "others": []
    },
    {
-    "title": "Una “Cenicienta de la vida real”: la chica pobre de Gales que se convirtió en una princesa nórdica",
-    "text": "Getty Images“Bertil y Lilian – ¡Por fin, príncipe y princesa!”, fue la leyenda que acompañó esta imagen en 1976, cuando la pareja se casó tras 33 años de relación.",
+    "title": "“¡Qué lugar!”: el tenista Carlos Alcaraz disfruta de Costa Rica y promete volver tras su visita a Península Papagayo",
+    "text": "El tenista españo expresó entusiasmo por su experiencia en Costa Rica, país que eligió para disfrutar de unos días de descanso tras cerrar la temporada 2026.",
     "outlet": "El Observador",
-    "url": "https://observador.cr/una-cenicienta-de-la-vida-real-la-chica-pobre-de-gales-que-se-convirtio-en-una-princesa-nordica/",
-    "date": "2026-12-20T15:00+00:00",
+    "url": "https://observador.cr/que-lugar-el-tenista-carlos-alcaraz-disfruta-de-costa-rica-y-promete-volver-tras-su-visita-a-peninsula-papagayo/",
+    "date": "2026-12-20T19:29+00:00",
+    "topic": "General",
+    "others": [],
+    "place": "Papagayo",
+    "lat": 10.63,
+    "lon": -85.65
+   },
+   {
+    "title": "La mordaza de los ₡23 millones: silenciar el aula para entregar la juventud a los algoritmos",
+    "text": "Quienes impulsan el expediente 25.720 deberían preguntarse qué tipo de ciudadanía desean formar.",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/la-mordaza-de-los-23-millones-silenciar-el-aula-para-entregar-la-juventud-a-los-algoritmos",
+    "date": "2026-12-20T19:25+00:00",
     "topic": "General",
     "others": []
    },
    {
-    "title": "That WhatsApp From Your Hotel About Your Booking Could Be a Scam",
-    "text": "A WhatsApp message quoting your real hotel booking and threatening cancellation may be a scam. Here's how it works and how to protect your card.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/20/booking-com-whatsapp-scam-hotel-reservation",
-    "date": "2026-12-20T13:25+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "“Es un baño de agua helada para todo mundo”, la incertidumbre golpea a miles de trabajadores de Del Monte",
-    "text": "Empleados y comerciantes de la zona indicaron que se enteraron por redes sociales y que la piña es de las pocas opciones de empleo que quedan",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/es-un-bano-de-agua-helada-para-todo-mundo-la-incertidumbre-golpea-a-miles-de-trabajadores-de-del-monte/",
-    "date": "2026-12-20T06:01+00:00",
-    "topic": "Economy",
+    "title": "Alemania, en alerta en las Fiestas: detuvieron a un presunto yihadista por temor a un atentado en un mercado navideño",
+    "text": "Operación de la policía de Berlín",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/20/alemania-en-alerta-en-las-fiestas-detuvieron-a-un-presunto-yihadista-por-temor-a-un-atentado-en-un-mercado-navideno/",
+    "date": "2026-12-20T19:24+00:00",
+    "topic": "Crime and justice",
     "others": []
    }
   ]
