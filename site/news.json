@@ -1,6 +1,6 @@
 {
  "world": {
-  "updated": "2026-12-20T05:00+00:00",
+  "updated": "2026-12-20T12:17+00:00",
   "outlets": [
    "Al Jazeera",
    "BBC News",
@@ -9,45 +9,77 @@
    "NPR",
    "New York Times",
    "Sky News",
-   "The Guardian",
-   "UN News"
+   "The Guardian"
   ],
   "stories": [
    {
-    "title": "Rubio says Somalis without permanent residence can be deported",
-    "text": "Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported.",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
-    "date": "2026-12-19T18:28+00:00",
-    "topic": "Humanitarian",
+    "title": "Australia's department for national security hit by cyber attack",
+    "text": "Australia's Department of Home Affairs says it is responding to a cyber attack, marking the latest incident in a spate of online hacks in the country.",
+    "outlet": "Sky News",
+    "url": "https://news.sky.com/story/australias-department-for-national-security-hit-by-cyber-attack-13625974",
+    "date": "2026-12-20T09:04+00:00",
+    "topic": "Politics",
     "others": [
      {
       "outlet": "BBC News",
-      "title": "US says thousands of Somali refugees could be deported",
-      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
+      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Cyberattack hits Australia’s Home Affairs Department",
+      "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss"
      },
      {
       "outlet": "The Guardian",
-      "title": "Rubio says Somali refugees in US without permanent residence status can be deported",
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department"
+      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
      }
     ],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
+    "place": "Australia",
+    "lat": -25.6,
+    "lon": 134.2
    },
    {
-    "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-    "text": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+    "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+    "text": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
     "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+    "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-20T11:14+00:00",
+    "topic": "Politics",
+    "others": [
+     {
+      "outlet": "NPR",
+      "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+     },
+     {
+      "outlet": "CBS News",
+      "title": "Thousands of anti-government protesters rally in Tel Aviv",
+      "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/"
+     },
+     {
+      "outlet": "New York Times",
+      "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
+      "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html"
+     }
+    ],
+    "place": "Israel",
+    "lat": 31.5,
+    "lon": 35
+   },
+   {
+    "title": "Ukraine charges suspect for car bomb that killed military commander",
+    "text": "The Security Service of Ukraine said in a statement that the suspect planted the car bomb on the orders of Russian intelligence services.",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/ukraine-car-bomb-suspect-charged-russia/",
     "date": "2026-12-19T18:33+00:00",
     "topic": "Conflict",
     "others": [
      {
-      "outlet": "CBS News",
-      "title": "Ukraine charges suspect for car bomb that killed military commander",
-      "url": "https://www.cbsnews.com/news/ukraine-car-bomb-suspect-charged-russia/"
+      "outlet": "BBC News",
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
      },
      {
       "outlet": "The Guardian",
@@ -60,119 +92,88 @@
     "lon": 31.3
    },
    {
-    "title": "3 people rescued after U.S. strike on alleged drug boat near Colombia",
-    "text": "The strike was the latest by the military since the Trump administration began targeting ships allegedly involved in the South American drug trade.",
+    "title": "Rubio says Somalis without permanent residence can be deported",
+    "text": "Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported.",
     "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-near-colombia/",
-    "date": "2026-12-19T22:47+00:00",
-    "topic": "Crime and justice",
-    "others": [
-     {
-      "outlet": "Al Jazeera",
-      "title": "Three survivors rescued after US boat strike in Pacific",
-      "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss"
-     },
-     {
-      "outlet": "The Guardian",
-      "title": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors"
-     }
-    ],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "Dozens of protesters arrested and police officers injured in violent clashes in Israel",
-    "text": "More than 20 people have been arrested after dozens of police officers were injured in anti-government protests in Israel.",
-    "outlet": "Sky News",
-    "url": "https://news.sky.com/story/dozens-of-protesters-arrested-and-police-officers-injured-in-violent-clashes-in-israel-13625972",
-    "date": "2026-12-20T02:13+00:00",
-    "topic": "Crime and justice",
+    "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
+    "date": "2026-12-19T18:28+00:00",
+    "topic": "Humanitarian",
     "others": [
      {
       "outlet": "BBC News",
-      "title": "Police officers injured as Israel anti-government protests turn violent",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "outlet": "Al Jazeera",
-      "title": "Thousands join Israel’s biggest protest yet against new government",
-      "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss"
+      "title": "US says thousands of Somali refugees could be deported",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "place": "Israel",
-    "lat": 31.5,
-    "lon": 35
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
    },
    {
-    "title": "Thousands of anti-government protesters rally in Tel Aviv",
-    "text": "Thousands of right-wing anti-government protesters gathered on Saturday night in central Tel Aviv for their largest rally yet since new Israeli Prime Minister Gadi Eisenkot took office earlier this month.",
+    "title": "Romania accuses Russia of attacking its ships, shoots down drone",
+    "text": "Romania shot down a drone in NATO airspace on Saturday, and accused Russia of carrying out Friday's attacks on 3 of its ships.",
     "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
-    "date": "2026-12-20T01:06+00:00",
-    "topic": "Politics",
+    "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/",
+    "date": "2026-12-20T08:42+00:00",
+    "topic": "Conflict",
     "others": [
      {
-      "outlet": "The Guardian",
-      "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
-      "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government"
+      "outlet": "BBC News",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "place": "Israel",
-    "lat": 31.5,
-    "lon": 35
+    "place": "Romania",
+    "lat": 45.9,
+    "lon": 25
    },
    {
-    "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
-    "text": "Former military chief Valerii Zaluzhnyi shown to be President Zelenskyy’s main political rival last month Valerii Zaluzhnyi, the popular former head of Ukraine’s armed forces, has resigned from his post as Ukrainian ambassador to…",
-    "outlet": "The Guardian",
-    "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
-    "date": "2026-12-19T15:44+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Ukraine",
-    "lat": 49.2,
-    "lon": 31.3
-   },
-   {
-    "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
-    "text": "NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.",
-    "outlet": "NPR",
-    "url": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
-    "date": "2026-12-19T22:27+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Sudan",
-    "lat": 16,
-    "lon": 29.8
-   },
-   {
-    "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
-    "text": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other…",
-    "outlet": "The Guardian",
-    "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
-    "date": "2026-12-20T02:27+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Australia",
-    "lat": -25.6,
-    "lon": 134.2
-   }
-  ],
-  "briefs": [
-   {
-    "title": "Can a US military aircraft sale to Libya unite its rival forces?",
-    "text": "Washington’s proposed $6bn package faces deep political divisions and competing foreign interests.",
+    "title": "Huge storm threatening Christmas travel on US East Coast: What to know",
+    "text": "Severe weather is sweeping across the United States, increasing the risk of travel disruptions over the holiday period.",
     "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
-    "date": "2026-12-20T02:47+00:00",
-    "topic": "Conflict",
+    "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
+    "date": "2026-12-20T10:05+00:00",
+    "topic": "Disaster",
     "others": [],
     "place": "United States",
     "lat": 39.9,
     "lon": -98.7
    },
+   {
+    "title": "Vance calls out hecklers as he's booed at conservative conference",
+    "text": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-20T04:15+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "US Vice President JD Vance jeered at conservative convention",
+      "url": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "title": "Serbia seeks international help in explosives blast probe",
+    "text": "Serbian officials have not ruled out sabotage as a possible explanation for the explosion.",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/",
+    "date": "2026-12-20T06:37+00:00",
+    "topic": "General",
+    "others": [
+     {
+      "outlet": "BBC News",
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "place": "Serbia",
+    "lat": 44.2,
+    "lon": 20.8
+   }
+  ],
+  "briefs": [
    {
     "title": "Waltz: If U.S. intervenes in Cuba, its people \"will be far better\"",
     "text": "Asked how the administration is weighing the prospect of a military operation in Cuba, Waltz said \"it's not just military action,\" pointing to the charges against Raúl Castro.",
@@ -198,17 +199,17 @@
     "lon": -98.7
    },
    {
-    "title": "US Vice President JD Vance jeered at conservative convention",
-    "text": "When Vance takes the stage at the Turning Point event, young men in the crowd chant 'Never Vance' and 'End the war'.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
-    "date": "2026-12-20T03:47+00:00",
-    "topic": "Politics",
+    "title": "3 people rescued after U.S. strike on alleged drug boat near Colombia",
+    "text": "The strike was the latest by the military since the Trump administration began targeting ships allegedly involved in the South American drug trade.",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-near-colombia/",
+    "date": "2026-12-19T22:47+00:00",
+    "topic": "Crime and justice",
     "others": [
      {
       "outlet": "The Guardian",
-      "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention"
+      "title": "US strikes on alleged drug boats kill four people in Caribbean while three survive in Pacific",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors"
      }
     ],
     "place": "United States",
@@ -216,69 +217,69 @@
     "lon": -98.7
    },
    {
-    "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-    "text": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.",
-    "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
-    "date": "2026-12-20T02:00+00:00",
-    "topic": "General",
-    "others": [
-     {
-      "outlet": "BBC News",
-      "title": "Serbia seeks international help to investigate factory explosion",
-      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "Miliband warns US against renewing hostilities against Iran",
-    "text": "UK foreign secretary underlines impact of conflict on cost of living during summit of European and Middle Eastern ministers in Berlin The start of 2027 must bring an end to the Iran conflict through diplomacy and not escalation…",
-    "outlet": "The Guardian",
-    "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
-    "date": "2026-12-18T17:17+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "Sudan war still world's largest humanitarian crisis",
-    "text": "The war in Sudan looks to be no closer to any sort of peace deal. The humanitarian situation continues to devolve as foreign actors extend their damaging roles, backing one side or the other, in the conflict.",
+    "title": "Austrian aid group supports Romania's poorest children",
+    "text": "Romania has largely ended its notorious system of institutional childcare, but poverty and lack of education continue to be a problem for more than a million children. An Austrian aid organization is trying to help.",
     "outlet": "DW",
-    "url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-world-4025-rdf",
-    "date": "2026-12-19T16:49+00:00",
-    "topic": "Conflict",
+    "url": "https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-world-4025-rdf",
+    "date": "2026-12-20T08:07+00:00",
+    "topic": "Humanitarian",
     "others": [],
-    "place": "Sudan",
-    "lat": 16,
-    "lon": 29.8
+    "place": "Romania",
+    "lat": 45.9,
+    "lon": 25
    },
    {
-    "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-    "text": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-20T03:07+00:00",
-    "topic": "Climate and nature",
-    "others": [
-     {
-      "outlet": "The Guardian",
-      "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
-      "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation"
-     }
-    ],
+    "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+    "text": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+    "date": "2026-12-20T02:27+00:00",
+    "topic": "Conflict",
+    "others": [],
     "place": "Australia",
     "lat": -25.6,
     "lon": 134.2
+   },
+   {
+    "title": "India’s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers",
+    "text": "More than 40 people were killed in the explosion this month, and many other missing workers are feared dead. Miners told The New York Times they had warned their bosses for weeks about dangerous conditions.",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
+    "date": "2026-12-20T06:00+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "India",
+    "lat": 22.8,
+    "lon": 79.5
+   },
+   {
+    "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+    "text": "Scientists use Tasmanian pines to reveal 2,000 years of temperatures, but say it could be more than 100,000 years since the country was this warm Get our breaking news email , free app or daily news podcast Some of the trees were…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+    "date": "2026-12-19T23:43+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Australia",
+    "lat": -25.6,
+    "lon": 134.2
+   },
+   {
+    "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
+    "text": "A Times investigation found that Nepal rejected help for days, while China did not respond to a request for information before the flood killed thousands.",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
+    "date": "2026-12-20T10:00+00:00",
+    "topic": "Disaster",
+    "others": [],
+    "place": "Nepal",
+    "lat": 28.2,
+    "lon": 84
    }
   ]
  },
  "costa-rica": {
-  "updated": "2026-12-20T05:00+00:00",
+  "updated": "2026-12-20T12:17+00:00",
   "outlets": [
    "Delfino.cr",
    "El Observador",
@@ -307,24 +308,6 @@
       "url": "https://www.nacion.com/sucesos/guobin-tam-zhang-viaja-en-helicoptero-hasta/A5C6LXEXVFEWXDL45XASUN5CZY/story/"
      }
     ]
-   },
-   {
-    "title": "Costa Rica cierra las extradiciones de 2026 con la entrega de Juan Carlos Tam a Estados Unidos",
-    "text": "El avion que lo traslada a Florida despegó a las 9:10 a.m. del Aeropuerto de Liberia",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/juan-carlos-tam-extraditado-estados-unidos-liberia/",
-    "date": "2026-12-19T17:08+00:00",
-    "topic": "General",
-    "others": [
-     {
-      "outlet": "La Nación",
-      "title": "Avión que lleva a chino-tico Guobin Tam Zhang ya despegó rumbo a Estados Unidos",
-      "url": "https://www.nacion.com/sucesos/avion-que-llevara-a-chino-tico-guobin-tam-zhang-ya/7LMF3LTQVZEHDAMQJGM5VJ7NT4/story/"
-     }
-    ],
-    "place": "Liberia",
-    "lat": 10.63,
-    "lon": -85.44
    },
    {
     "title": "Laura Fernández y Salvador Padilla protagonizan tensa reunión: Mandataria calificó de “charlatanería” las pruebas",
@@ -357,19 +340,40 @@
     ]
    },
    {
-    "title": "¿Va de vacaciones al Pacífico? MIOCIMAR pide precaución por riesgo de inundaciones en las costas la próxima semana",
-    "text": "Mareas alcanzarán hasta 3,05 metros",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/18/va-de-vacaciones-al-pacifico-miocimar-pide-precaucion-por-riesgo-de-inundaciones-en-las-costas-la-proxima-semana/",
-    "date": "2026-12-19T06:02+00:00",
-    "topic": "Disaster",
+    "title": "Costa Rica cierra las extradiciones de 2026 con la entrega de Juan Carlos Tam a Estados Unidos",
+    "text": "El avion que lo traslada a Florida despegó a las 9:10 a.m. del Aeropuerto de Liberia",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/juan-carlos-tam-extraditado-estados-unidos-liberia/",
+    "date": "2026-12-19T17:08+00:00",
+    "topic": "General",
     "others": [
      {
-      "outlet": "El Observador",
-      "title": "Mareas vivas y El Niño: advierten riesgo de inundaciones costeras en el Pacífico durante Navidad",
-      "url": "https://observador.cr/mareas-mas-altas-que-en-octubre-y-noviembre-elevaran-el-riesgo-de-inundaciones-en-el-pacifico-durante-navidad/"
+      "outlet": "La Nación",
+      "title": "Avión que lleva a chino-tico Guobin Tam Zhang ya despegó rumbo a Estados Unidos",
+      "url": "https://www.nacion.com/sucesos/avion-que-llevara-a-chino-tico-guobin-tam-zhang-ya/7LMF3LTQVZEHDAMQJGM5VJ7NT4/story/"
      }
-    ]
+    ],
+    "place": "Liberia",
+    "lat": 10.63,
+    "lon": -85.44
+   },
+   {
+    "title": "Jerarca de Sugef advierte impacto de despidos en zonas francas y alto endeudamiento sobre el sistema financiero",
+    "text": "En entrevista con ‘La Nación’, Hazel Valverde también señaló que su principal preocupación en materia de crédito es el alto endeudamiento de los hogares",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/economia/jerarca-de-sugef-advierte-impacto-de-despidos-en/O3CXYI7ABVHKBL7TNJ5JX4W5OU/story/",
+    "date": "2026-12-20T11:45+00:00",
+    "topic": "Economy",
+    "others": []
+   },
+   {
+    "title": "“Es un baño de agua helada para todo mundo”, la incertidumbre golpea a miles de trabajadores de Del Monte",
+    "text": "Empleados y comerciantes de la zona indicaron que se enteraron por redes sociales y que la piña es de las pocas opciones de empleo que quedan",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/es-un-bano-de-agua-helada-para-todo-mundo-la-incertidumbre-golpea-a-miles-de-trabajadores-de-del-monte/",
+    "date": "2026-12-20T06:01+00:00",
+    "topic": "Economy",
+    "others": []
    },
    {
     "title": "Contraloría advierte a la CCSS contra ejecutar la adjudicación a cooperativas de salud y ve \"abierta contradicción\" en su Dirección Jurídica",
@@ -381,12 +385,41 @@
     "others": []
    },
    {
-    "title": "OIJ confirma que Costa Rica solicitó extradición del exmundialista italiano Fabrizio Poletti",
-    "text": "Una vez que Interpol recibió la orden de captura internacional, inició una serie de investigaciones que permitieron corroborar que Poletti se encontraba en Italia.",
+    "title": "Personaje latinoamericano de GDA 2026: Luiz Inácio Lula Da Silva",
+    "text": "Tras una remontada electoral histórica, el presidente adopta el pragmatismo y prepara su propia sucesión sin perder el control del poder.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/revista-dominical/personaje-latinoamericano-de-gda-2026-luiz-inacio/4GWYJFT7XVEJJBXV6NBKOVGUNM/story/",
+    "date": "2026-12-20T09:03+00:00",
+    "topic": "Politics",
+    "others": []
+   }
+  ],
+  "briefs": [
+   {
+    "title": "Personaje global del año 2026 para GDA: León XIV, la voz de la paz y la calma en un mundo polarizado",
+    "text": "El papa nacido en EE.UU., personaje del año 2026 para los medios que integran el Grupo de Diarios América, consolidó este año su estilo de liderazgo. Lea la semblanza.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/revista-dominical/personaje-global-del-ano-2026-para-gda-leon-xiv-la/27M6TAROBBDT3L3IPDH3Q4OAHQ/story/",
+    "date": "2026-12-20T11:10+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "El secreto detrás del Monumento Nacional de Costa Rica: ¿participó realmente Auguste Rodin en su creación?",
+    "text": "Carlos Francisco Echeverría analiza si un viejo rumor histórico tiene asidero y examina la joya artística por medio de nuevas imágenes tomadas por ‘La Nación’.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/ancora/el-secreto-detras-del-monumento-nacional-de-costa/4Q2TORFSSVG3VEBRZVN55RQMYM/story/",
+    "date": "2026-12-20T11:02+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "Qué es la singularidad de la IA, el momento en el que las máquinas serán más inteligentes que los humanos (y cómo sabremos si hemos llegado a ella)",
+    "text": "Getty ImagesUno de los grandes interrogantes que plantea la singularidad es qué papel desempeñaríamos los seres humanos en un mundo en el que las máquinas fueran más inteligentes que nosotros.",
     "outlet": "El Observador",
-    "url": "https://observador.cr/oij-confirma-que-costa-rica-solicito-extradicion-del-exmundialista-italiano-fabrizio-poletti/",
-    "date": "2026-12-20T01:00+00:00",
-    "topic": "Crime and justice",
+    "url": "https://observador.cr/que-es-la-singularidad-de-la-ia-el-momento-en-el-que-las-maquinas-seran-mas-inteligentes-que-los-humanos-y-como-sabremos-si-hemos-llegado-a-ella/",
+    "date": "2026-12-20T06:48+00:00",
+    "topic": "General",
     "others": []
    },
    {
@@ -397,20 +430,24 @@
     "date": "2026-12-20T02:20+00:00",
     "topic": "General",
     "others": []
-   }
-  ],
-  "briefs": [
+   },
    {
-    "title": "Motociclista fallece tras chocar contra una vaca en Papagayo",
-    "text": "La Cruz Roja confirmó que al llegar a la escena la víctima había fallecido.",
+    "title": "Arrecife Mesoamericano pierde casi la mitad de su coral vivo en dos años, según informe",
+    "text": "Solo 14 de los 310 sitios evaluados están en buen estado y casi todos están en zonas de protección total, según el reporte de Healthy Reefs for Healthy People",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/arrecife-mesoamericano-pierde-casi-la-mitad-de-su-coral-vivo-en-dos-anos-segun-informe/",
+    "date": "2026-12-20T06:02+00:00",
+    "topic": "Health",
+    "others": []
+   },
+   {
+    "title": "Falta de especialistas deja a hospitales de la CCSS sin Radiología, Anestesiología y Ginecología en jornadas extraordinarias de diciembre y enero",
+    "text": "Vacíos en jornadas extraordinarias alcanzan a 22 centros de la CCSS, con Radiología como el área más crítica. Ante la falta de cobertura, institución apuesta por traslados ‘al hospital más cercano’ y pide cautela a la población",
     "outlet": "La Nación",
-    "url": "https://www.nacion.com/sucesos/motociclista-fallece-tras-chocar-contra-una-vaca/FUB3EBEOYRDZ5NPIVGCKDINYTE/story/",
-    "date": "2026-12-20T03:24+00:00",
-    "topic": "General",
-    "others": [],
-    "place": "Papagayo",
-    "lat": 10.63,
-    "lon": -85.65
+    "url": "https://www.nacion.com/el-pais/falta-de-especialistas-deja-a-hospitales-de-la/SPKHLXQSWBCOFIC6BU5OC7IW2U/story/",
+    "date": "2026-12-20T07:00+00:00",
+    "topic": "Health",
+    "others": []
    },
    {
     "title": "Referéndum: ¿participación democrática o termómetro electoral?",
@@ -425,60 +462,12 @@
     "lon": -84.37
    },
    {
-    "title": "Microbioma: ¿cuánto sabemos de las bacterias que viven con nosotros?",
-    "text": "Aunque el microbioma impulsa tratamientos aprobados contra infecciones recurrentes, la evidencia científica todavía avanza más lento que el mercado de suplementos, probióticos y pruebas caseras.",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/microbioma-cuanto-sabemos-de-las-bacterias-que-viven-con-nosotros",
-    "date": "2026-12-20T00:21+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Costa Rica Installs Its First Bioactive Concrete Reefs Off Isla Tortuga",
-    "text": "Costa Rica's first bioactive concrete reef modules are going in off Isla Tortuga, where fish species have risen from 15 to 33.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/19/costa-rica-first-bioactive-concrete-reef-isla-tortuga",
-    "date": "2026-12-20T00:12+00:00",
-    "topic": "Climate and nature",
-    "others": []
-   },
-   {
-    "title": "Tortugas lora protagonizan una nueva arribada en playa Ostional este fin de semana",
-    "text": "Las tortugas lora comenzaron a salir del mar este viernes 18 de diciembre para depositar sus huevos en playa Ostional, en Santa Cruz de Guanacaste, escenario de uno de los fenómenos de reproducción de tortugas marinas más…",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/tortugas-lora-protagonizan-una-nueva-arribada-en-playa-ostional-este-fin-de-semana/",
-    "date": "2026-12-19T23:38+00:00",
-    "topic": "Climate and nature",
-    "others": [],
-    "place": "Santa Cruz",
-    "lat": 10.26,
-    "lon": -85.59
-   },
-   {
-    "title": "CCSS asegura que saturación de Emergencias en el Max Peralta se redujo un 30% tras derivar casos menores a áreas de salud",
-    "text": "La Caja informó que aplica un plan de monitoreo en tiempo real y traslados para reducir el congestionamiento de los servicios de Emergencias.",
-    "outlet": "Semanario Universidad",
-    "url": "https://semanariouniversidad.com/pais/ccss-asegura-que-saturacion-de-emergencias-en-el-max-peralta-se-redujo-un-30-tras-derivar-casos-menores-a-areas-de-salud/",
-    "date": "2026-12-18T23:27+00:00",
-    "topic": "Health",
-    "others": []
-   },
-   {
-    "title": "Exiliados nicaragüenses son atacados y asesinados mientras gobierno carece de soluciones, dice Human Rights Watch",
-    "text": "Human Rights Watch visitó Costa Rica, constató el riesgo que viven los exiliados nicaragüenses y lamentó que los enfrentamientos entre el gobierno, la Fiscalía y el Poder Judicial termine por afectar a los refugiados.",
+    "title": "‘La Constitución no se defiende sola’: Esto dicen los magistrados de la Sala IV sobre lo que sucede en Costa Rica",
+    "text": "Fernando Cruz, Luis Fernando Salazar, Fernando Castillo, Jorge Araya, Ingrid Hess y Anamari Garro analizan las presiones sobre el Poder Judicial",
     "outlet": "La Nación",
-    "url": "https://www.nacion.com/revista-dominical/exiliados-nicaraguenses-son-atacados-y-asesinados/QCUREHQVRVDEZLKF57YBQM65RQ/story/",
-    "date": "2026-12-19T21:52+00:00",
-    "topic": "Politics",
-    "others": []
-   },
-   {
-    "title": "La Presidencia y la Asamblea Legislativa no son escenarios de confrontación",
-    "text": "El reciente cruce de gritos y acusaciones entre la mandataria y un diputado deteriora la investidura y desvía la atención de los mecanismos institucionales para esclarecer denuncias.",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/la-presidencia-y-la-asamblea-legislativa-no-son-escenarios-de-confrontacion",
-    "date": "2026-12-19T16:48+00:00",
-    "topic": "Politics",
+    "url": "https://www.nacion.com/revista-dominical/la-constitucion-no-se-defiende-sola-esto-dicen-los/PYXXLWL56BF4FEWBMHKUMP5YXY/story/",
+    "date": "2026-12-20T09:00+00:00",
+    "topic": "General",
     "others": []
    }
   ]
