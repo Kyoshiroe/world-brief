@@ -1,6 +1,6 @@
 {
  "world": {
-  "updated": "2026-12-19T23:01+00:00",
+  "updated": "2026-12-20T05:00+00:00",
   "outlets": [
    "Al Jazeera",
    "BBC News",
@@ -9,32 +9,10 @@
    "NPR",
    "New York Times",
    "Sky News",
-   "The Guardian"
+   "The Guardian",
+   "UN News"
   ],
   "stories": [
-   {
-    "title": "Three survivors rescued after US boat strike in Pacific",
-    "text": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
-    "date": "2026-12-19T22:47+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "CBS News",
-      "title": "3 people rescued after U.S. strike on alleged drug boat near Colombia",
-      "url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-near-colombia/"
-     },
-     {
-      "outlet": "The Guardian",
-      "title": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors"
-     }
-    ],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
    {
     "title": "Rubio says Somalis without permanent residence can be deported",
     "text": "Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported.",
@@ -82,44 +60,68 @@
     "lon": 31.3
    },
    {
-    "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
-    "text": "Tickets remain on sale for the film’s nationwide release despite the cancellation of advance screenings.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
-    "date": "2026-12-19T18:04+00:00",
-    "topic": "General",
+    "title": "3 people rescued after U.S. strike on alleged drug boat near Colombia",
+    "text": "The strike was the latest by the military since the Trump administration began targeting ships allegedly involved in the South American drug trade.",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-near-colombia/",
+    "date": "2026-12-19T22:47+00:00",
+    "topic": "Crime and justice",
     "others": [
      {
-      "outlet": "BBC News",
-      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "outlet": "CBS News",
-      "title": "\"Dune\" screening cancellations in China linked to Dalai Lama comments",
-      "url": "https://www.cbsnews.com/news/dune-part-three-china-cancelled-dalai-lama/"
+      "outlet": "Al Jazeera",
+      "title": "Three survivors rescued after US boat strike in Pacific",
+      "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss"
      },
      {
       "outlet": "The Guardian",
-      "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
-      "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment"
+      "title": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors"
      }
     ],
-    "place": "China",
-    "lat": 36.7,
-    "lon": 103.4
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
    },
    {
-    "title": "China warns Japan to 'stop crossing the line' on Taiwan",
-    "text": "China and Japan have been trading barbs since November 2025, when Japanese PM Sanae Takaichi warned of the dangers a Chinese attack on Taiwan would pose. A new Japan-Taiwan trade deal is set to ramp up the pressure.",
-    "outlet": "DW",
-    "url": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-world-4025-rdf",
-    "date": "2026-12-18T14:51+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "China",
-    "lat": 36.7,
-    "lon": 103.4
+    "title": "Dozens of protesters arrested and police officers injured in violent clashes in Israel",
+    "text": "More than 20 people have been arrested after dozens of police officers were injured in anti-government protests in Israel.",
+    "outlet": "Sky News",
+    "url": "https://news.sky.com/story/dozens-of-protesters-arrested-and-police-officers-injured-in-violent-clashes-in-israel-13625972",
+    "date": "2026-12-20T02:13+00:00",
+    "topic": "Crime and justice",
+    "others": [
+     {
+      "outlet": "BBC News",
+      "title": "Police officers injured as Israel anti-government protests turn violent",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Thousands join Israel’s biggest protest yet against new government",
+      "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss"
+     }
+    ],
+    "place": "Israel",
+    "lat": 31.5,
+    "lon": 35
+   },
+   {
+    "title": "Thousands of anti-government protesters rally in Tel Aviv",
+    "text": "Thousands of right-wing anti-government protesters gathered on Saturday night in central Tel Aviv for their largest rally yet since new Israeli Prime Minister Gadi Eisenkot took office earlier this month.",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
+    "date": "2026-12-20T01:06+00:00",
+    "topic": "Politics",
+    "others": [
+     {
+      "outlet": "The Guardian",
+      "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
+      "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government"
+     }
+    ],
+    "place": "Israel",
+    "lat": 31.5,
+    "lon": 35
    },
    {
     "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
@@ -146,19 +148,31 @@
     "lon": 29.8
    },
    {
-    "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-    "text": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
-    "date": "2026-12-19T15:45+00:00",
+    "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+    "text": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+    "date": "2026-12-20T02:27+00:00",
     "topic": "Conflict",
     "others": [],
-    "place": "Israel",
-    "lat": 31.5,
-    "lon": 35
+    "place": "Australia",
+    "lat": -25.6,
+    "lon": 134.2
    }
   ],
   "briefs": [
+   {
+    "title": "Can a US military aircraft sale to Libya unite its rival forces?",
+    "text": "Washington’s proposed $6bn package faces deep political divisions and competing foreign interests.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
+    "date": "2026-12-20T02:47+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
    {
     "title": "Waltz: If U.S. intervenes in Cuba, its people \"will be far better\"",
     "text": "Asked how the administration is weighing the prospect of a military operation in Cuba, Waltz said \"it's not just military action,\" pointing to the charges against Raúl Castro.",
@@ -166,41 +180,6 @@
     "url": "https://www.cbsnews.com/news/mike-waltz-cuba-venezuela/",
     "date": "2026-12-19T22:20+00:00",
     "topic": "Conflict",
-    "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "US soldier who bet over $400k on Maduro's capture found guilty of wire fraud",
-    "text": "A US soldier who was on the team that captured Nicolas Maduro has been found guilty of wire fraud after betting on the Venezuelan leader's removal on Polymarket.",
-    "outlet": "Sky News",
-    "url": "https://news.sky.com/story/us-soldier-who-helped-capture-nicolas-maduro-guilty-of-wire-fraud-after-betting-over-400k-on-his-removal-13625528",
-    "date": "2026-12-19T15:11+00:00",
-    "topic": "Crime and justice",
-    "others": [
-     {
-      "outlet": "Al Jazeera",
-      "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
-      "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss"
-     },
-     {
-      "outlet": "BBC News",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "As the US slashes food aid, charities in its capital struggle to keep up",
-    "text": "Across the US, millions of people per month receive aid from the largest food assistance programme in the country.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
-    "date": "2026-12-19T17:52+00:00",
-    "topic": "Humanitarian",
     "others": [],
     "place": "United States",
     "lat": 39.9,
@@ -219,6 +198,42 @@
     "lon": -98.7
    },
    {
+    "title": "US Vice President JD Vance jeered at conservative convention",
+    "text": "When Vance takes the stage at the Turning Point event, young men in the crowd chant 'Never Vance' and 'End the war'.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
+    "date": "2026-12-20T03:47+00:00",
+    "topic": "Politics",
+    "others": [
+     {
+      "outlet": "The Guardian",
+      "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention"
+     }
+    ],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+    "text": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+    "date": "2026-12-20T02:00+00:00",
+    "topic": "General",
+    "others": [
+     {
+      "outlet": "BBC News",
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
     "title": "Miliband warns US against renewing hostilities against Iran",
     "text": "UK foreign secretary underlines impact of conflict on cost of living during summit of European and Middle Eastern ministers in Berlin The start of 2027 must bring an end to the Iran conflict through diplomacy and not escalation…",
     "outlet": "The Guardian",
@@ -231,59 +246,68 @@
     "lon": -98.7
    },
    {
-    "title": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
-    "text": "Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing’s growing military might.",
-    "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
-    "date": "2026-12-18T18:51+00:00",
+    "title": "Sudan war still world's largest humanitarian crisis",
+    "text": "The war in Sudan looks to be no closer to any sort of peace deal. The humanitarian situation continues to devolve as foreign actors extend their damaging roles, backing one side or the other, in the conflict.",
+    "outlet": "DW",
+    "url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-world-4025-rdf",
+    "date": "2026-12-19T16:49+00:00",
     "topic": "Conflict",
     "others": [],
-    "place": "China",
-    "lat": 36.7,
-    "lon": 103.4
+    "place": "Sudan",
+    "lat": 16,
+    "lon": 29.8
    },
    {
-    "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
-    "text": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some…",
-    "outlet": "The Guardian",
-    "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
-    "date": "2026-12-18T11:17+00:00",
-    "topic": "Disaster",
-    "others": [],
-    "place": "China",
-    "lat": 36.7,
-    "lon": 103.4
-   },
-   {
-    "title": "What Sara Duterte's ouster means for Philippine politics",
-    "text": "The impeachment of Philippine Vice President Sara Duterte has upended the nation's 2028 presidential race. But \"Dutertismo,\" the political movement her family has inspired, is far from over. Ana P. Santos reports.",
-    "outlet": "DW",
-    "url": "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-world-4025-rdf",
-    "date": "2026-12-19T07:46+00:00",
-    "topic": "Politics",
+    "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+    "text": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-20T03:07+00:00",
+    "topic": "Climate and nature",
     "others": [
      {
-      "outlet": "New York Times",
-      "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
-      "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html"
+      "outlet": "The Guardian",
+      "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation"
      }
     ],
-    "place": "Philippines",
-    "lat": 15.7,
-    "lon": 121.6
+    "place": "Australia",
+    "lat": -25.6,
+    "lon": 134.2
    }
   ]
  },
  "costa-rica": {
-  "updated": "2026-12-19T23:01+00:00",
+  "updated": "2026-12-20T05:00+00:00",
   "outlets": [
    "Delfino.cr",
    "El Observador",
    "La Nación",
+   "Monumental",
    "Semanario Universidad",
    "The Tico Times"
   ],
   "stories": [
+   {
+    "title": "Costa Rica extradita a Estados Unidos a Guobin Tam Zhang, conocido como Juan Carlos Tam",
+    "text": "El empresario de origen chino y naturalizado costarricense aceptó someterse a una extradición voluntaria; enfrentará siete cargos por narcotráfico internacional y lavado de dinero ante una corte federal en Florida.",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/costa-rica-extradita-a-estados-unidos-a-guobin-tam-zhang-conocido-como-juan-carlos-tam",
+    "date": "2026-12-19T14:22+00:00",
+    "topic": "Crime and justice",
+    "others": [
+     {
+      "outlet": "El Observador",
+      "title": "Juan Carlos Tam será extraditado este sábado a Estados Unidos tras aval del Tribunal Penal",
+      "url": "https://observador.cr/juan-carlos-tam-sera-extraditado-este-sabado-a-estados-unidos-tras-aval-del-tribunal-penal/"
+     },
+     {
+      "outlet": "La Nación",
+      "title": "Guobin Tam Zhang viaja en helicóptero hasta Liberia para ser extraditado a Estados Unidos; fiscal general explica el motivo",
+      "url": "https://www.nacion.com/sucesos/guobin-tam-zhang-viaja-en-helicoptero-hasta/A5C6LXEXVFEWXDL45XASUN5CZY/story/"
+     }
+    ]
+   },
    {
     "title": "Costa Rica cierra las extradiciones de 2026 con la entrega de Juan Carlos Tam a Estados Unidos",
     "text": "El avion que lo traslada a Florida despegó a las 9:10 a.m. del Aeropuerto de Liberia",
@@ -303,22 +327,17 @@
     "lon": -85.44
    },
    {
-    "title": "Juan Carlos Tam será extraditado este sábado a Estados Unidos tras aval del Tribunal Penal",
-    "text": "El fiscal general, Carlo Díaz, participa en el procedimiento, informó la institución. Tam, de nacionalidad china-costarricense, es requerido por presuntos vínculos con el narcotráfico.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/juan-carlos-tam-sera-extraditado-este-sabado-a-estados-unidos-tras-aval-del-tribunal-penal/",
-    "date": "2026-12-19T14:22+00:00",
+    "title": "Laura Fernández y Salvador Padilla protagonizan tensa reunión: Mandataria calificó de “charlatanería” las pruebas",
+    "text": "Ante señalamientos por narcogobierno",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/18/laura-fernandez-y-salvador-padilla-protagonizan-tensa-reunion-mandataria-califico-de-charlataneria-las-pruebas/",
+    "date": "2026-12-19T06:02+00:00",
     "topic": "Crime and justice",
     "others": [
      {
       "outlet": "Delfino.cr",
-      "title": "Costa Rica extradita a Estados Unidos a Guobin Tam Zhang, conocido como Juan Carlos Tam",
-      "url": "https://delfino.cr/2026/12/costa-rica-extradita-a-estados-unidos-a-guobin-tam-zhang-conocido-como-juan-carlos-tam"
-     },
-     {
-      "outlet": "La Nación",
-      "title": "Guobin Tam Zhang viaja en helicóptero hasta Liberia para ser extraditado a Estados Unidos; fiscal general explica el motivo",
-      "url": "https://www.nacion.com/sucesos/guobin-tam-zhang-viaja-en-helicoptero-hasta/A5C6LXEXVFEWXDL45XASUN5CZY/story/"
+      "title": "Cinco ampos y una reunión incómoda con la presidenta Fernández, con Salvador Padilla.",
+      "url": "https://delfino.cr/audio/cinco-ampos-y-una-reunion-incomoda-con-la-presidenta-fernandez-con-salvador-padilla"
      }
     ]
    },
@@ -338,6 +357,21 @@
     ]
    },
    {
+    "title": "¿Va de vacaciones al Pacífico? MIOCIMAR pide precaución por riesgo de inundaciones en las costas la próxima semana",
+    "text": "Mareas alcanzarán hasta 3,05 metros",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/18/va-de-vacaciones-al-pacifico-miocimar-pide-precaucion-por-riesgo-de-inundaciones-en-las-costas-la-proxima-semana/",
+    "date": "2026-12-19T06:02+00:00",
+    "topic": "Disaster",
+    "others": [
+     {
+      "outlet": "El Observador",
+      "title": "Mareas vivas y El Niño: advierten riesgo de inundaciones costeras en el Pacífico durante Navidad",
+      "url": "https://observador.cr/mareas-mas-altas-que-en-octubre-y-noviembre-elevaran-el-riesgo-de-inundaciones-en-el-pacifico-durante-navidad/"
+     }
+    ]
+   },
+   {
     "title": "Contraloría advierte a la CCSS contra ejecutar la adjudicación a cooperativas de salud y ve \"abierta contradicción\" en su Dirección Jurídica",
     "text": "La Contraloría señaló que ejecutar un acto que la CCSS ha calificado como absolutamente nulo y declarado lesivo acarreará responsabilidades administrativas, civiles y penales; Coopesalud dijo haber presentado un recurso contra el…",
     "outlet": "Delfino.cr",
@@ -347,13 +381,36 @@
     "others": []
    },
    {
-    "title": "Exiliados nicaragüenses son atacados y asesinados mientras gobierno carece de soluciones, dice Human Rights Watch",
-    "text": "Human Rights Watch visitó Costa Rica, constató el riesgo que viven los exiliados nicaragüenses y lamentó que los enfrentamientos entre el gobierno, la Fiscalía y el Poder Judicial termine por afectar a los refugiados.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/revista-dominical/exiliados-nicaraguenses-son-atacados-y-asesinados/QCUREHQVRVDEZLKF57YBQM65RQ/story/",
-    "date": "2026-12-19T21:52+00:00",
-    "topic": "Politics",
+    "title": "OIJ confirma que Costa Rica solicitó extradición del exmundialista italiano Fabrizio Poletti",
+    "text": "Una vez que Interpol recibió la orden de captura internacional, inició una serie de investigaciones que permitieron corroborar que Poletti se encontraba en Italia.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/oij-confirma-que-costa-rica-solicito-extradicion-del-exmundialista-italiano-fabrizio-poletti/",
+    "date": "2026-12-20T01:00+00:00",
+    "topic": "Crime and justice",
     "others": []
+   },
+   {
+    "title": "Costa Rica Christmas Tamales, What They Cost and How to Eat Them",
+    "text": "Costa Rica's Christmas tamales cost 1,000 to 2,000 colones a piña this year. Where to buy them, how to eat and store them, and how families make them.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2026/12/19/why-tamales-are-at-the-heart-of-christmas-in-costa-rica",
+    "date": "2026-12-20T02:20+00:00",
+    "topic": "General",
+    "others": []
+   }
+  ],
+  "briefs": [
+   {
+    "title": "Motociclista fallece tras chocar contra una vaca en Papagayo",
+    "text": "La Cruz Roja confirmó que al llegar a la escena la víctima había fallecido.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/sucesos/motociclista-fallece-tras-chocar-contra-una-vaca/FUB3EBEOYRDZ5NPIVGCKDINYTE/story/",
+    "date": "2026-12-20T03:24+00:00",
+    "topic": "General",
+    "others": [],
+    "place": "Papagayo",
+    "lat": 10.63,
+    "lon": -85.65
    },
    {
     "title": "Referéndum: ¿participación democrática o termómetro electoral?",
@@ -368,16 +425,34 @@
     "lon": -84.37
    },
    {
-    "title": "Aparente informe confidencial pide a Laura Fernández apartar a viceministro de investigación sobre presunta infiltración criminal en policía de zona norte",
-    "text": "Laura Fernández dijo que pasaría el documento por la trituradora de papel. Informe confidencial menciona una supuesta estrategia policial para permitir el paso de cianuro y mercurio hacia Crucitas, así como de drogas y armas.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/politica/aparente-informe-confidencial-pide-a-laura/RU6MEF6IFZEFJKSMQ57Q3EDHEA/story/",
-    "date": "2026-12-19T22:07+00:00",
-    "topic": "Crime and justice",
+    "title": "Microbioma: ¿cuánto sabemos de las bacterias que viven con nosotros?",
+    "text": "Aunque el microbioma impulsa tratamientos aprobados contra infecciones recurrentes, la evidencia científica todavía avanza más lento que el mercado de suplementos, probióticos y pruebas caseras.",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/microbioma-cuanto-sabemos-de-las-bacterias-que-viven-con-nosotros",
+    "date": "2026-12-20T00:21+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "Costa Rica Installs Its First Bioactive Concrete Reefs Off Isla Tortuga",
+    "text": "Costa Rica's first bioactive concrete reef modules are going in off Isla Tortuga, where fish species have risen from 15 to 33.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2026/12/19/costa-rica-first-bioactive-concrete-reef-isla-tortuga",
+    "date": "2026-12-20T00:12+00:00",
+    "topic": "Climate and nature",
+    "others": []
+   },
+   {
+    "title": "Tortugas lora protagonizan una nueva arribada en playa Ostional este fin de semana",
+    "text": "Las tortugas lora comenzaron a salir del mar este viernes 18 de diciembre para depositar sus huevos en playa Ostional, en Santa Cruz de Guanacaste, escenario de uno de los fenómenos de reproducción de tortugas marinas más…",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/tortugas-lora-protagonizan-una-nueva-arribada-en-playa-ostional-este-fin-de-semana/",
+    "date": "2026-12-19T23:38+00:00",
+    "topic": "Climate and nature",
     "others": [],
-    "place": "Crucitas",
-    "lat": 10.86,
-    "lon": -84.37
+    "place": "Santa Cruz",
+    "lat": 10.26,
+    "lon": -85.59
    },
    {
     "title": "CCSS asegura que saturación de Emergencias en el Max Peralta se redujo un 30% tras derivar casos menores a áreas de salud",
@@ -387,9 +462,16 @@
     "date": "2026-12-18T23:27+00:00",
     "topic": "Health",
     "others": []
-   }
-  ],
-  "briefs": [
+   },
+   {
+    "title": "Exiliados nicaragüenses son atacados y asesinados mientras gobierno carece de soluciones, dice Human Rights Watch",
+    "text": "Human Rights Watch visitó Costa Rica, constató el riesgo que viven los exiliados nicaragüenses y lamentó que los enfrentamientos entre el gobierno, la Fiscalía y el Poder Judicial termine por afectar a los refugiados.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/revista-dominical/exiliados-nicaraguenses-son-atacados-y-asesinados/QCUREHQVRVDEZLKF57YBQM65RQ/story/",
+    "date": "2026-12-19T21:52+00:00",
+    "topic": "Politics",
+    "others": []
+   },
    {
     "title": "La Presidencia y la Asamblea Legislativa no son escenarios de confrontación",
     "text": "El reciente cruce de gritos y acusaciones entre la mandataria y un diputado deteriora la investidura y desvía la atención de los mecanismos institucionales para esclarecer denuncias.",
@@ -398,75 +480,6 @@
     "date": "2026-12-19T16:48+00:00",
     "topic": "Politics",
     "others": []
-   },
-   {
-    "title": "Costa Rica Lets Foreign Fleets Catch More Yellowfin Tuna in 2027",
-    "text": "Costa Rica raised its 2027 yellowfin tuna quota for foreign purse-seine fleets 8.6% to 16,275 metric tons. Here’s what it means for sharks and turtles.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/19/costa-rica-yellowfin-tuna-quota-foreign-fleets-2027",
-    "date": "2026-12-19T20:00+00:00",
-    "topic": "Climate and nature",
-    "others": []
-   },
-   {
-    "title": "Lo que esperaba de una presidenta",
-    "text": "Frente a denuncias de supuestos vínculos con el narcotráfico, el artículo 295 del Código Procesal Penal protege la reserva de la investigación; la respuesta institucional pasa por dotar de recursos al Ministerio Público, no por…",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/lo-que-esperaba-de-una-presidenta",
-    "date": "2026-12-19T18:42+00:00",
-    "topic": "Politics",
-    "others": []
-   },
-   {
-    "title": "Si el colón está ganando, ¿por qué está perdiendo Costa Rica?",
-    "text": "La fuerte apreciación del colón desde 2022 ha golpeado la rentabilidad exportadora y las finanzas del Banco Central, mientras el deterioro ambiental y de seguridad amenaza la verdadera ventaja competitiva del país.",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/si-el-colon-esta-ganando-por-que-esta-perdiendo-costa-rica",
-    "date": "2026-12-19T21:36+00:00",
-    "topic": "Economy",
-    "others": []
-   },
-   {
-    "title": "Peñas Blancas Border Opens 24 Hours This Weekend for Holiday Travel",
-    "text": "The Costa Rican side of Peñas Blancas is open 24 hours Dec. 19-20. Nicaragua opens at 6 a.m. Full holiday hours through Jan. 4.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/19/penas-blancas-border-24-hours-holiday-hours-2026",
-    "date": "2026-12-19T19:12+00:00",
-    "topic": "General",
-    "others": [],
-    "place": "Peñas Blancas",
-    "lat": 11.21,
-    "lon": -85.61
-   },
-   {
-    "title": "Caso Stella: Compras controladas y rastreos de dinero permitieron capturar a Juan Carlos Tam",
-    "text": "Las diligencias policiales comenzaron en enero de 2026 y fueron desarrolladas por la Policía de Control de Drogas (PCD) y la Administración para el Control de Drogas de Estados Unidos (DEA).",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/caso-stella-compras-controladas-y-rastreos-de-dinero-permitieron-capturar-a-juan-carlos-tam/",
-    "date": "2026-12-19T18:45+00:00",
-    "topic": "Crime and justice",
-    "others": []
-   },
-   {
-    "title": "Aire acondicionado limpio: confort, salud y vida útil del equipo",
-    "text": "El mantenimiento del sistema ayuda a conservar el rendimiento, controlar olores y reducir esfuerzos innecesarios del equipo.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/aire-acondicionado-limpio-confort-salud-y-vida-util-del-equipo/",
-    "date": "2026-12-19T15:20+00:00",
-    "topic": "Health",
-    "others": []
-   },
-   {
-    "title": "Así se vivió una noche de arte, encontrado de casa en casa, en cuatro barrios de San José",
-    "text": "Un recorrido nocturno por la escena de arte emergente en San José, con proyecciones independientes en Barrio Luján, galerías abiertas, moda y teatro en Barrio Escalante y La California.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/ancora/asi-se-vivio-una-noche-de-arte-encontrado-de-casa/ZQOQKWX7D5GQ5I3CYSKMG3MF2U/story/",
-    "date": "2026-12-19T19:52+00:00",
-    "topic": "General",
-    "others": [],
-    "place": "San José",
-    "lat": 9.93,
-    "lon": -84.08
    }
   ]
  }
