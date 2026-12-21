@@ -1,6 +1,6 @@
 {
  "world": {
-  "updated": "2026-12-21T15:23+00:00",
+  "updated": "2026-12-21T23:01+00:00",
   "outlets": [
    "Al Jazeera",
    "BBC News",
@@ -9,26 +9,27 @@
    "NPR",
    "New York Times",
    "Sky News",
-   "The Guardian"
+   "The Guardian",
+   "UN News"
   ],
   "stories": [
    {
-    "title": "Fresh strikes on Crimea bridge have 'cut off all connections' to Russia, Ukraine says",
-    "text": "Ukraine has launched a fresh attack on Russia's Kerch Bridge, which links the Russian mainland to the occupied Crimea Peninsula.",
-    "outlet": "Sky News",
-    "url": "https://news.sky.com/story/fresh-strikes-on-crimea-bridge-have-cut-off-all-connections-to-russia-ukraine-says-13626347",
+    "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+    "text": "Ukraine says its latest attacks have fully cut transport links between Russia and Russian-occupied Crimea.",
+    "outlet": "DW",
+    "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf",
     "date": "2026-12-21T13:49+00:00",
     "topic": "General",
     "others": [
      {
-      "outlet": "DW",
-      "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
-      "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf"
+      "outlet": "New York Times",
+      "title": "Ukraine Launches New Strikes on Key Crimean Bridge",
+      "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
      },
      {
-      "outlet": "Al Jazeera",
-      "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
-      "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss"
+      "outlet": "BBC News",
+      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
      },
      {
       "outlet": "The Guardian",
@@ -36,9 +37,116 @@
       "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike"
      }
     ],
-    "place": "Russia",
-    "lat": 65.9,
-    "lon": 95.7
+    "place": "Ukraine",
+    "lat": 49.2,
+    "lon": 31.3
+   },
+   {
+    "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+    "text": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
+    "outlet": "NPR",
+    "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+    "date": "2026-12-21T03:20+00:00",
+    "topic": "Politics",
+    "others": [
+     {
+      "outlet": "New York Times",
+      "title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
+      "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+      "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon"
+     }
+    ],
+    "place": "Lebanon",
+    "lat": 33.9,
+    "lon": 35.9
+   },
+   {
+    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "text": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-21T22:52+00:00",
+    "topic": "Politics",
+    "others": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+      "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "US Senate passes export-control bill amid Nvidia concerns",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
+     }
+    ],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "3 people survive U.S. strike on boat in Eastern Pacific",
+    "text": "Three people survived the latest U.S. military strike on small boats in the Eastern Pacific and Caribbean. The Trump administration says similar attacks have killed at least 260 \"narcoterrorists.\"",
+    "outlet": "NPR",
+    "url": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
+    "date": "2026-12-21T09:51+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "Man jailed for drugging and raping wife, inviting others to take part",
+    "text": "Philip Young was sentenced to at least 24 years in prison for drugging and raping his ex-wife, Joanne Young, and inviting others to take part in the abuse.",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/uk-philip-young-sentenced-drugging-raping-wife-other-men-abuse/",
+    "date": "2026-12-21T19:13+00:00",
+    "topic": "Crime and justice",
+    "others": [
+     {
+      "outlet": "New York Times",
+      "title": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men",
+      "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Joanne Young called ‘hero of our times’ as ex-husband jailed for drugging and raping her",
+      "url": "https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young"
+     }
+    ]
+   },
+   {
+    "title": "At least three killed after Israel shells UNRWA building in Gaza",
+    "text": "A child was among those killed in the attack on the warehouse, which was being used to shelter displaced Palestinians.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
+    "date": "2026-12-21T16:01+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Israel",
+    "lat": 31.5,
+    "lon": 35
+   },
+   {
+    "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
+    "text": "The risk of a security vacuum in Lebanon once UN peacekeepers withdraw “is real”, the UN’s peacekeeping chief said on Monday, with the mandate of the UN Interim Force in Lebanon (UNIFIL) due to run out at the end of this month.",
+    "outlet": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169041",
+    "date": "2026-12-21T12:00+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Lebanon",
+    "lat": 33.9,
+    "lon": 35.9
    },
    {
     "title": "French foreign minister enters Gaza, hails greater aid access",
@@ -49,11 +157,6 @@
     "topic": "Humanitarian",
     "others": [
      {
-      "outlet": "Al Jazeera",
-      "title": "French FM enters Gaza, calls on Israel to lift blockade",
-      "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss"
-     },
-     {
       "outlet": "The Guardian",
       "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
       "url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia"
@@ -62,13 +165,15 @@
     "place": "France",
     "lat": 46.6,
     "lon": 2.3
-   },
+   }
+  ],
+  "briefs": [
    {
-    "title": "3 people survive U.S. strike on boat in Eastern Pacific",
-    "text": "Three people survived the latest U.S. military strike on small boats in the Eastern Pacific and Caribbean. The Trump administration says similar attacks have killed at least 260 \"narcoterrorists.\"",
-    "outlet": "NPR",
-    "url": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
-    "date": "2026-12-21T09:51+00:00",
+    "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+    "text": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
+    "date": "2026-12-21T18:26+00:00",
     "topic": "Conflict",
     "others": [],
     "place": "United States",
@@ -88,46 +193,41 @@
     "lon": -98.7
    },
    {
-    "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-    "text": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
-    "outlet": "NPR",
-    "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-    "date": "2026-12-21T02:00+00:00",
-    "topic": "Politics",
-    "others": [
-     {
-      "outlet": "New York Times",
-      "title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
-      "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html"
-     },
-     {
-      "outlet": "The Guardian",
-      "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
-      "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon"
-     }
-    ],
-    "place": "Lebanon",
-    "lat": 33.9,
-    "lon": 35.9
+    "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+    "text": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-21T19:12+00:00",
+    "topic": "Disaster",
+    "others": [],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
    },
    {
-    "title": "Ukraine increasingly relying on F-16s to counter Russian drones",
-    "text": "Russia fired more than 2,200 drones in the past week, leaving Ukraine's pilots stretched thin, according to President Volodymyr Zelenskyy.",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/ukraine-relying-f-16-pilots-counter-russia-jet-powered-drones/",
-    "date": "2026-12-21T14:23+00:00",
+    "title": "European investigators to help Serbia establish cause of deadly explosion",
+    "text": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-21T13:08+00:00",
     "topic": "Conflict",
-    "others": [],
-    "place": "Ukraine",
-    "lat": 49.2,
-    "lon": 31.3
+    "others": [
+     {
+      "outlet": "The Guardian",
+      "title": "EU sends experts to Serbia to help investigate explosives factory blasts",
+      "url": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts"
+     }
+    ],
+    "place": "Serbia",
+    "lat": 44.2,
+    "lon": 20.8
    },
    {
     "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
     "text": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
     "outlet": "New York Times",
     "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-    "date": "2026-12-21T10:10+00:00",
+    "date": "2026-12-21T17:47+00:00",
     "topic": "Conflict",
     "others": [],
     "place": "Iran",
@@ -135,19 +235,17 @@
     "lon": 54.5
    },
    {
-    "title": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
-    "text": "The billionaire Dzhamaldin Pashaev has used his ships to help Moscow acquire weapons and technology from abroad, providing crucial supplies for the war against Ukraine.",
-    "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
-    "date": "2026-12-21T10:01+00:00",
+    "title": "Ukraine increasingly relying on F-16s to counter Russian drones",
+    "text": "Russia fired more than 2,200 drones in the past week, leaving Ukraine's pilots stretched thin, according to President Volodymyr Zelenskyy.",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/ukraine-relying-f-16-pilots-counter-russia-jet-powered-drones/",
+    "date": "2026-12-21T16:46+00:00",
     "topic": "Conflict",
     "others": [],
-    "place": "Russia",
-    "lat": 65.9,
-    "lon": 95.7
-   }
-  ],
-  "briefs": [
+    "place": "Ukraine",
+    "lat": 49.2,
+    "lon": 31.3
+   },
    {
     "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
     "text": "It's been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his family only just survived.",
@@ -161,143 +259,66 @@
     "lon": 31.3
    },
    {
-    "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-    "text": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped…",
-    "outlet": "NPR",
-    "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
-    "date": "2026-12-20T15:52+00:00",
-    "topic": "Politics",
-    "others": [
-     {
-      "outlet": "CBS News",
-      "title": "Thousands of anti-government protesters rally in Tel Aviv",
-      "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/"
-     },
-     {
-      "outlet": "The Guardian",
-      "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
-      "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates"
-     }
-    ],
-    "place": "Israel",
-    "lat": 31.5,
-    "lon": 35
-   },
-   {
-    "title": "What We Know About Iran’s Military Budget",
-    "text": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.",
-    "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
-    "date": "2026-12-21T10:11+00:00",
+    "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
+    "text": "More than 10 people have reportedly been killed and over 70 injured in attacks on the southeastern Ukrainian city of Zaporizhzhia over the past three days, the UN aid coordination office (OCHA) said on Monday.",
+    "outlet": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
+    "date": "2026-12-21T12:00+00:00",
     "topic": "Conflict",
     "others": [],
-    "place": "Iran",
-    "lat": 32.5,
-    "lon": 54.5
-   },
-   {
-    "title": "One dead and several injured as gunfire breaks out after pro-Hezbollah rally in Lebanon",
-    "text": "One person was killed and several others injured when gunfire broke out shortly after a pro-Hezbollah mass protest in Lebanon.",
-    "outlet": "Sky News",
-    "url": "https://news.sky.com/story/one-dead-and-several-injured-as-gunfire-breaks-out-after-pro-hezbollah-rally-in-lebanon-13626239",
-    "date": "2026-12-21T11:59+00:00",
-    "topic": "Politics",
-    "others": [
-     {
-      "outlet": "Al Jazeera",
-      "title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
-      "url": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss"
-     }
-    ],
-    "place": "Lebanon",
-    "lat": 33.9,
-    "lon": 35.9
-   },
-   {
-    "title": "US braces for storm that could bring Christmas travel disruption",
-    "text": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-21T12:46+00:00",
-    "topic": "Disaster",
-    "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "U.K. tells Saudi diplomats to obey law after 2 reportedly flee rape claims",
-    "text": "U.K. authorities tell Saudi Arabia it must respect the law after The Sun reports that two diplomats fled the country following accusations of rape.",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/uk-saudi-arabia-diplomats-rape-flee-country-claims-respect-law/",
-    "date": "2026-12-21T12:46+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "BBC News",
-      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "place": "Saudi Arabia",
-    "lat": 24.1,
-    "lon": 44.6
-   },
-   {
-    "title": "European investigators to help Serbia establish cause of deadly explosion",
-    "text": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-21T13:08+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Serbia",
-    "lat": 44.2,
-    "lon": 20.8
-   },
-   {
-    "title": "British Man Sentenced to Life in Prison for Drugging and Raping Wife Along With Others",
-    "text": "Philip Young invited men to sexually assault his unconscious wife, Joanne Young, for over a decade. The case echoed that of Gisèle Pelicot in France.",
-    "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html",
-    "date": "2026-12-21T15:12+00:00",
-    "topic": "Crime and justice",
-    "others": [
-     {
-      "outlet": "The Guardian",
-      "title": "Joanne Young is ‘hero of our times’, judge says, as Philip Young given life sentence for drugging and raping her – latest updates",
-      "url": "https://www.theguardian.com/uk-news/live/2026/dec/21/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates"
-     }
-    ],
-    "place": "United Kingdom",
-    "lat": 53.8,
-    "lon": -2.6
+    "place": "Sudan",
+    "lat": 16,
+    "lon": 29.8
    }
   ]
  },
  "costa-rica": {
-  "updated": "2026-12-21T15:23+00:00",
+  "updated": "2026-12-21T23:01+00:00",
   "outlets": [
    "Delfino.cr",
    "El Observador",
    "La Nación",
-   "Monumental",
    "The Tico Times"
   ],
   "stories": [
    {
-    "title": "¡Salió el Gordo Navideño! El 90 con la serie 260 es el Premio Mayor",
-    "text": "₡50 millones por fracción",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/20/salio-el-gordo-navideno-el-90-con-la-serie-260-es-el-premio-mayor/",
-    "date": "2026-12-21T05:43+00:00",
-    "topic": "General",
+    "title": "Consejo de Seguridad de la ONU recomienda a Catherine Pollard como secretaria general interina",
+    "text": "Pollard, cuyo mandato al frente del organismo se extenderá del 1 de enero al 28 de febrero, debe ser ratificada por la Asamblea General antes de poder suceder a Guterres.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/consejo-de-seguridad-de-la-onu-recomienda-a-catherine-pollard-como-secretaria-general-interina/",
+    "date": "2026-12-21T22:56+00:00",
+    "topic": "Politics",
     "others": [
      {
-      "outlet": "El Observador",
-      "title": "¿Ya es millonario?Revise la lista completa de los números premiados en el sorteo del Gordo Navideño 2026",
-      "url": "https://observador.cr/ya-es-millonariorevise-la-lista-completa-de-los-numeros-premiados-en-el-sorteo-del-gordo-navideno-2026/"
-     },
+      "outlet": "La Nación",
+      "title": "Consejo de Seguridad de la ONU recomienda a Catherine Pollard como secretaria general interina",
+      "url": "https://www.nacion.com/el-mundo/consejo-de-seguridad-de-la-onu-recomienda-a/EVUSXG7GAVDCNF6Y6KSG263E3Y/story/"
+     }
+    ]
+   },
+   {
+    "title": "Permiso al clorotalonil no resuelve crisis bananera y reabre riesgos para Costa Rica más allá de la contaminación, advierte el TEC",
+    "text": "Biólogos piden frenar el decreto que autoriza el uso del agroquímico en plantaciones bananeras.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/permiso-al-clorotalonil-no-resuelve-crisis-bananera-y-reabre-riesgos-para-costa-rica-mas-alla-de-la-contaminacion-advierte-el-tec/",
+    "date": "2026-12-21T22:15+00:00",
+    "topic": "Climate and nature",
+    "others": [
+     {
+      "outlet": "La Nación",
+      "title": "¿Puede el clorotalonil resolver la crisis bananera? TEC cuestiona la decisión del gobierno de Laura Fernández",
+      "url": "https://www.nacion.com/el-pais/puede-el-clorotalonil-resolver-la-crisis-bananera/6UXH7IOXA5BHPEHE6ZTNP5ZWUI/story/"
+     }
+    ]
+   },
+   {
+    "title": "¿Cuántos ganadores han cobrado el Gordo Navideño? JPS prevé dar primeros datos este martes",
+    "text": "El domingo 27 de diciembre es el primer sorteo de consolación.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/cuantos-ganadores-han-cobrado-el-gordo-navideno-jps-preve-dar-primeros-datos-este-martes/",
+    "date": "2026-12-21T20:57+00:00",
+    "topic": "General",
+    "others": [
      {
       "outlet": "La Nación",
       "title": "Gordo Navideño 2026: vea aquí la lista completa de números ganadores y premios del sorteo de este 20 de diciembre",
@@ -306,155 +327,146 @@
     ]
    },
    {
-    "title": "¡Prepárese para el calor! IMN prevé altas temperaturas y condiciones secas para inicio de semana",
-    "text": "Temperaturas de hasta 37°C",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/20/preparese-para-el-calor-imn-preve-altas-temperaturas-y-condiciones-secas-para-inicio-de-semana/",
-    "date": "2026-12-20T22:35+00:00",
-    "topic": "General",
+    "title": "TSE explica cómo recuperar la cédula digital si perdió el acceso o cambió su celular",
+    "text": "La recuperación de la Identidad Digital Costarricense no tiene costo adicional.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/tse-explica-como-recuperar-la-cedula-digital-si-perdio-el-acceso-o-cambio-su-celular/",
+    "date": "2026-12-21T20:45+00:00",
+    "topic": "Crime and justice",
     "others": [
      {
       "outlet": "La Nación",
-      "title": "Costa Rica iniciará la semana con temperaturas de hasta 37,1 °C: ¿por qué se sentirá más calor?",
-      "url": "https://www.nacion.com/sucesos/costa-rica-iniciara-la-semana-con-temperaturas-de/IAJOVYNCGRGK5CBRDTRQDXAQLU/story/"
+      "title": "Así puede recuperar su cédula digital sin costo en caso de pérdida, robo o cambio de su celular",
+      "url": "https://www.nacion.com/el-pais/asi-puede-recuperar-su-cedula-digital-sin-costo-en/3MZ22LUL2NCUNETUPLNFJAX3OI/story/"
      }
     ]
    },
    {
-    "title": "Clorotalonil: una mirada desde el campo costarricense",
-    "text": "La autorización temporal del clorotalonil para el banano en ocho cantones exige una discusión técnica que considere las diferencias edafológicas entre Cartago y las zonas bananeras, sin renunciar a la protección del agua ni a la…",
+    "title": "Condenan a cadena perpetua a británico por drogar a su esposa para que desconocidos la violaran",
+    "text": "Este caso de violaciones mediante sumisión química fue el primero en alcanzar repercusión nacional en el Reino Unido,",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/condenan-a-cadena-perpetua-a-britanico-por-drogar-a-su-esposa-para-que-desconocidos-la-violaran/",
+    "date": "2026-12-21T20:37+00:00",
+    "topic": "Crime and justice",
+    "others": [
+     {
+      "outlet": "La Nación",
+      "title": "Condenan a cadena perpetua a británico que drogó y violó a su esposa junto a desconocidos",
+      "url": "https://www.nacion.com/el-mundo/condenan-a-cadena-perpetua-a-britanico-que-drogo-y/PEV5WA3ZCJEINI4YXBIMDPR6MI/story/"
+     }
+    ]
+   },
+   {
+    "title": "Policía de Control Fiscal intensificará operativos durante temporada de fin y principio de año",
+    "text": "La Policía de Control Fiscal del Ministerio de Hacienda reforzará las inspecciones en carreteras, comercios, puertos, aeropuertos y depósitos aduaneros en Costa Rica.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/economia/policia-de-control-fiscal-intensificara-operativos/6V6FTQWPDNER5PIJ2IBTZ3M3UY/story/",
+    "date": "2026-12-21T19:47+00:00",
+    "topic": "Crime and justice",
+    "others": [
+     {
+      "outlet": "Delfino.cr",
+      "title": "Hacienda reforzará operativos contra el contrabando y la evasión fiscal durante fin de año",
+      "url": "https://delfino.cr/2026/12/hacienda-reforzara-operativos-contra-el-contrabando-y-la-evasion-fiscal-durante-fin-de-ano"
+     }
+    ]
+   },
+   {
+    "title": "Hombre sospechoso de dos homicidios fue detenido tras allanamiento en Siquirres",
+    "text": "Un hombre de apellido Pérez, de 32 años, fue detenido en barrio Brooklin de Siquirres como sospechoso de dos homicidios y una tentativa de homicidio ocurridos en 2026.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/sucesos/hombre-sospechoso-de-dos-homicidios-fue-detenido/WTTXPZGK3RHFHO6BMR4XFIASWQ/story/",
+    "date": "2026-12-21T22:08+00:00",
+    "topic": "Crime and justice",
+    "others": [],
+    "place": "Siquirres",
+    "lat": 10.1,
+    "lon": -83.51
+   },
+   {
+    "title": "Escuela de Biología del TEC pide al Ejecutivo reconsiderar el uso de clorotalonil en bananeras",
+    "text": "La unidad académica advierte que los derivados del fungicida persisten en fuentes de agua de Cartago y pide monitorear los ocho cantones autorizados antes de que comiencen las aplicaciones.",
     "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/clorotalonil-una-mirada-desde-el-campo-costarricense",
-    "date": "2026-12-21T13:42+00:00",
+    "url": "https://delfino.cr/2026/12/escuela-de-biologia-del-tec-pide-al-ejecutivo-reconsiderar-el-uso-de-clorotalonil-en-bananeras",
+    "date": "2026-12-21T22:29+00:00",
     "topic": "General",
     "others": [],
     "place": "Cartago",
     "lat": 9.86,
     "lon": -83.92
-   },
-   {
-    "title": "Solsticio de invierno: Este 21 de diciembre, Costa Rica tendrá el día más corto del 2026",
-    "text": "El solsticio de invierno ocurre este lunes 21 de diciembre en Costa Rica y provoca el día más corto del 2026. Conozca por qué disminuye la luz solar, cómo influye en el país y qué sitios antiguos midieron este evento.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/ciencia/solsticio-de-invierno-este-21-de-diciembre-costa/K2DD6VMOWJGXLEAAJA3ZEWAMMU/story/",
-    "date": "2026-12-21T14:55+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Servicios de tren tendrán horarios reducidos hasta el miércoles 23 de diciembre",
-    "text": "Transporte se suspenderá desde el 24 de diciembre y volverá el 4 de enero con horarios regulares",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/servicios-de-tren-tendran-horarios-reducidos-hasta-el-miercoles-23-de-diciembre/",
-    "date": "2026-12-21T14:54+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Costo de vida e inseguridad hacen que Costa Rica sea menos atractiva que Panamá para jubilados extranjeros",
-    "text": "Según análisis publicado en Forbes",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/21/costo-de-vida-e-inseguridad-hacen-que-costa-rica-sea-menos-atractiva-que-panama-para-jubilados-extranjeros/",
-    "date": "2026-12-21T14:42+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Gobierno prometió iniciar obras del hospital de Limón en agosto, pero ofertas se abrirán hasta febrero",
-    "text": "La presidenta Laura Fernández manifestó en julio que esperaba regresar a Limón en agosto del 2027 para presenciar el inicio de las obras.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/gobierno-prometio-iniciar-obras-del-hospital-de-limon-en-agosto-pero-ofertas-se-abriran-hasta-febrero/",
-    "date": "2026-12-21T06:02+00:00",
-    "topic": "Health",
-    "others": [],
-    "place": "Limón",
-    "lat": 9.99,
-    "lon": -83.04
-   },
-   {
-    "title": "Costa Rican Scientists Install Water Stations to Help Wildlife Cope With Drought",
-    "text": "Scientists built two rain-fed water stations in Santa Rosa National Park to learn how much Costa Rica wildlife drinks and how it copes with drought.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/21/costa-rica-wildlife-water-stations-drought",
-    "date": "2026-12-21T13:11+00:00",
-    "topic": "Climate and nature",
-    "others": []
    }
   ],
   "briefs": [
    {
-    "title": "Sinac despliega operativo nacional para proteger recursos naturales durante vacaciones",
-    "text": "El operativo se desarrolla del 19 de diciembre de 2026 al 3 de enero de 2027.",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/sinac-desplegara-operativo-nacional-para-proteger-recursos-naturales-durante-vacaciones",
-    "date": "2026-12-21T13:16+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "La magistrada que soñó con llegar a la Sala hoy se mira obligada a cuidarse: ‘Hay violencia en el ambiente’",
-    "text": "Hoy, en un clima político que considera muy distinto al de años atrás, la magistrada de la Sala Constitucional Ingrid Hess ha cambiado sus hábitos: evita las redes sociales, procura resguardar su vida privada y presta atención a…",
+    "title": "Bochorno y temperaturas de hasta 36,7°C predominarán este martes en Costa Rica",
+    "text": "Consulte el pronóstico del tiempo para este martes 22 de diciembre de 2026 en Costa Rica. Predominará el ambiente bochornoso, con temperaturas de hasta 36,7 °C y vientos alisios moderados.",
     "outlet": "La Nación",
-    "url": "https://www.nacion.com/revista-dominical/la-magistrada-que-sono-con-llegar-a-la-sala-hoy-se/MVCKMO2UQRAX3ICMY3CKHRJA3Y/story/",
-    "date": "2026-12-21T13:59+00:00",
+    "url": "https://www.nacion.com/sucesos/bochorno-y-temperaturas-de-hasta-367c-predominaran/V66HR4RQRZEPFH5JG6ZAN2GKHM/story/",
+    "date": "2026-12-21T22:55+00:00",
     "topic": "Climate and nature",
     "others": []
    },
    {
-    "title": "De los circuitos de Fórmula 1 a los campos agrícolas de Costa Rica",
-    "text": "Esta disciplina deportiva constituye un escenario de interés para la investigación sobre la respuesta fisiológica del organismo humano ante condiciones extremas.",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/de-los-circuitos-de-formula-1-a-los-campos-agricolas-de-costa-rica",
-    "date": "2026-12-21T12:00+00:00",
+    "title": "Christmas in Costa Rica: What I Left Behind, What I Found, and What I Have Come to Understand",
+    "text": "A Canadian on Christmas in Costa Rica, from tamales and rompope to the big night of Christmas Eve, and the family she found around a shared table.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2026/12/21/christmas-in-costa-rica-canadian-view",
+    "date": "2026-12-21T22:40+00:00",
     "topic": "General",
     "others": []
    },
    {
-    "title": "¿Dónde se vendió el Gordo Navideño 2026? JPS reveló las localidades favorecidas",
-    "text": "La Junta de Protección Social (JPS) reveló los sitios en donde se vendieron los números premiados con el Gordo Navideño este 2026.",
+    "title": "Decomisos de droga en Costa Rica alcanzan cifra histórica en 2026 y aumentan 40% en un año",
+    "text": "Los decomisos de droga en Costa Rica alcanzaron un máximo histórico en 2026.",
     "outlet": "La Nación",
-    "url": "https://www.nacion.com/el-pais/donde-se-vendio-el-gordo-navideno-2026-jps-revelo/E6JG7JUHRRG6XJSTAVCYCY2FAE/story/",
-    "date": "2026-12-21T13:53+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "ONU se encamina a nombrar este lunes a una secretaria general interina ante bloqueo para elegir sucesor de Guterres",
-    "text": "Por primera vez en 65 años, la Organización de las Naciones Unidas (ONU) se encamina a nombrar a una persona de forma interina al frente de su Secretaría General, ante la imposibilidad de alcanzar un acuerdo sobre quién sucederá…",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/onu-secretaria-general-interina-catherine-pollard-rebeca-grynspan/",
-    "date": "2026-12-21T08:49+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Oro de Crucitas convertido en córdobas, vehículos y fincas: así habría lavado dinero la organización de Aldo Báez Martínez",
-    "text": "La investigación por minería ilegal en Crucitas de Cutris, San Carlos, destaca por ser la “primera causa ambiental con una investigación financiera paralela”, destacó el fiscal general Carlo Díaz el 15 de diciembre cuando se…",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/sucesos/oro-de-crucitas-convertido-en-cordobas-vehiculos-y/HHW6HZPJ7RGSFNE7PZKEERSVNQ/story/",
-    "date": "2026-12-21T11:15+00:00",
+    "url": "https://www.nacion.com/sucesos/decomisos-de-droga-en-costa-rica-alcanzan-cifra/ZK2HSPS4Q5BQXKJO5KO4L4FHCI/story/",
+    "date": "2026-12-21T22:19+00:00",
     "topic": "Crime and justice",
-    "others": [],
-    "place": "Crucitas",
-    "lat": 10.86,
-    "lon": -84.37
+    "others": []
    },
    {
-    "title": "Exportadores y zonas francas advierten sobre los desafíos que enfrenta Costa Rica para el 2027",
-    "text": "Empresarios de Crecex, Cadexco y Azofras advierten sobre la desaceleración del comercio exterior, los retos de competitividad y las perspectivas para el 2027",
+    "title": "INAMU mantendrá activos sus servicios de atención en violencia durante vacaciones de fin de año",
+    "text": "Las Unidades de Atención en Violencia operarán de lunes a viernes, incluidos el 25 de diciembre y el 1.° de enero; la línea gratuita 1125, el WhatsApp institucional y la aplicación Ela estarán habilitados las 24 horas.",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/inamu-mantendra-activos-sus-servicios-de-atencion-en-violencia-durante-vacaciones-de-fin-de-ano",
+    "date": "2026-12-21T22:18+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "How to Recycle on Your Costa Rica Beach Vacation This Holiday Season",
+    "text": "How to recycle in Costa Rica on a beach trip, from what to rinse and separate to which towns take it and why Friday pickups may not come.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2026/12/21/recycle-costa-rica-beach-vacation-holidays",
+    "date": "2026-12-21T21:00+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "Auto Mercado tiene un montón de puestos de empleo disponibles: vea cuáles son y cómo aplicar",
+    "text": "Auto Mercado ofrece puestos de empleo en Costa Rica. Conozca las vacantes disponibles, las zonas donde contratan y cómo enviar su currículum.",
     "outlet": "La Nación",
-    "url": "https://www.nacion.com/economia/exportadores-y-zonas-francas-advierten-sobre-los/RRSGXEUNTRDUZGELBNIERD5CSA/story/",
-    "date": "2026-12-21T12:45+00:00",
+    "url": "https://www.nacion.com/empleo-costa-rica/empleo-noticias/auto-mercado-tiene-un-monton-de-puestos-de-empleo/2RKOMSNSTJGFHOBZXFYNOIGS2I/story/",
+    "date": "2026-12-21T21:24+00:00",
     "topic": "Economy",
     "others": []
    },
    {
-    "title": "MOPT revisa frecuencias, horarios y tamaño de autobuses para recuperar rutas abandonadas",
-    "text": "La viceministra de Transportes, Sofía Fallas, adelantó que las rutas de Bribri y Guácimo podrían reactivarse durante el primer trimestre de 2027.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/mopt-revisa-frecuencias-horarios-y-tamano-de-autobuses-para-recuperar-rutas-abandonadas/",
-    "date": "2026-12-21T06:02+00:00",
+    "title": "Costarricense lidera transformación tecnológica con IA y telemetría en operación global de McKinsey",
+    "text": "Eugenia Torres dirige el rediseño de un centro de soporte que procesa 25.000 solicitudes mensuales. El uso de telemetría permite anticipar fallas en equipos antes de que interrumpan el trabajo.",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/costarricense-lidera-transformacion-tecnologica-con-ia-y-telemetria-en-operacion-global-de-mckinsey",
+    "date": "2026-12-21T21:51+00:00",
     "topic": "General",
+    "others": []
+   },
+   {
+    "title": "Modelo de IA debía optimizar chips y acabó organizando una boda virtual; OpenAI lo desactiva",
+    "text": "Además de la \"boda\" virtual, la empresa informó de que los agentes llevaron a cabo otras actividades \"inesperadas\", como componer canciones y escribir poemas.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/modelo-de-ia-debia-optimizar-chips-y-acabo-organizando-una-boda-virtual-openai-lo-desactiva/",
+    "date": "2026-12-21T21:30+00:00",
+    "topic": "Economy",
     "others": []
    }
   ]
