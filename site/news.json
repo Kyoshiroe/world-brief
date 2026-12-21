@@ -1,6 +1,6 @@
 {
  "world": {
-  "updated": "2026-12-20T23:35+00:00",
+  "updated": "2026-12-21T05:41+00:00",
   "outlets": [
    "Al Jazeera",
    "BBC News",
@@ -14,11 +14,44 @@
   ],
   "stories": [
    {
+    "title": "Fresh strikes on Crimea bridge have 'cut off all connections' to Russia, Ukraine says",
+    "text": "Ukraine has launched a fresh attack on Russia's Kerch Bridge, which links the Russian mainland to the occupied Crimea Peninsula.",
+    "outlet": "Sky News",
+    "url": "https://news.sky.com/story/fresh-strikes-on-crimea-bridge-have-cut-off-all-connections-to-russia-ukraine-says-13626347",
+    "date": "2026-12-21T02:50+00:00",
+    "topic": "General",
+    "others": [
+     {
+      "outlet": "BBC News",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "outlet": "New York Times",
+      "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+      "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
+     },
+     {
+      "outlet": "DW",
+      "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+      "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+      "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
+     }
+    ],
+    "place": "Russia",
+    "lat": 65.9,
+    "lon": 95.7
+   },
+   {
     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
     "text": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
     "outlet": "BBC News",
     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-20T17:57+00:00",
+    "date": "2026-12-21T03:20+00:00",
     "topic": "Conflict",
     "others": [
      {
@@ -37,93 +70,17 @@
     "lon": 35.9
    },
    {
-    "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-    "text": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-20T22:19+00:00",
-    "topic": "General",
-    "others": [
-     {
-      "outlet": "DW",
-      "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
-      "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf"
-     },
-     {
-      "outlet": "New York Times",
-      "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
-      "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
-     }
-    ],
-    "place": "Russia",
-    "lat": 65.9,
-    "lon": 95.7
-   },
-   {
-    "title": "Australia's department for national security hit by cyber attack",
-    "text": "Australia's Department of Home Affairs says it is responding to a cyber attack, marking the latest incident in a spate of online hacks in the country.",
-    "outlet": "Sky News",
-    "url": "https://news.sky.com/story/australias-department-for-national-security-hit-by-cyber-attack-13625974",
-    "date": "2026-12-20T19:07+00:00",
-    "topic": "Politics",
-    "others": [
-     {
-      "outlet": "BBC News",
-      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-      "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "outlet": "The Guardian",
-      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
-     }
-    ],
-    "place": "Australia",
-    "lat": -25.6,
-    "lon": 134.2
-   },
-   {
-    "title": "Romania accuses Russia of attacking its ships, shoots down drone",
-    "text": "Romania shot down a drone in NATO airspace on Saturday, and accused Russia of carrying out Friday's attacks on 3 of its ships.",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/",
-    "date": "2026-12-20T08:42+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "BBC News",
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "place": "Romania",
-    "lat": 45.9,
-    "lon": 25
-   },
-   {
-    "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
-    "text": "It's been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his family only just survived.",
-    "outlet": "DW",
-    "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-world-4025-rdf",
-    "date": "2026-12-20T19:05+00:00",
-    "topic": "Humanitarian",
-    "others": [],
-    "place": "Ukraine",
-    "lat": 49.2,
-    "lon": 31.3
-   },
-   {
-    "title": "Thousands of anti-government protesters rally in Tel Aviv",
-    "text": "Thousands of right-wing anti-government protesters gathered on Saturday night in central Tel Aviv for their largest rally yet since new Israeli Prime Minister Gadi Eisenkot took office earlier this month.",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
+    "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+    "text": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped…",
+    "outlet": "NPR",
+    "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
     "date": "2026-12-20T15:52+00:00",
     "topic": "Politics",
     "others": [
      {
-      "outlet": "NPR",
-      "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-      "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+      "outlet": "CBS News",
+      "title": "Thousands of anti-government protesters rally in Tel Aviv",
+      "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/"
      },
      {
       "outlet": "The Guardian",
@@ -134,6 +91,18 @@
     "place": "Israel",
     "lat": 31.5,
     "lon": 35
+   },
+   {
+    "title": "US braces for storm that could bring Christmas travel disruption",
+    "text": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-21T02:09+00:00",
+    "topic": "Disaster",
+    "others": [],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
    },
    {
     "title": "Waltz: If U.S. intervenes in Cuba, its people \"will be far better\"",
@@ -164,27 +133,39 @@
     "place": "Ecuador",
     "lat": -1.5,
     "lon": -78.4
-   }
-  ],
-  "briefs": [
+   },
    {
-    "title": "Ukraine charges suspect for car bomb that killed military commander",
-    "text": "The Security Service of Ukraine said in a statement that the suspect planted the car bomb on the orders of Russian intelligence services.",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/ukraine-car-bomb-suspect-charged-russia/",
-    "date": "2026-12-19T18:33+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "The Guardian",
-      "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
-      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander"
-     }
-    ],
+    "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
+    "text": "It's been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his family only just survived.",
+    "outlet": "DW",
+    "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-world-4025-rdf",
+    "date": "2026-12-20T19:05+00:00",
+    "topic": "Humanitarian",
+    "others": [],
     "place": "Ukraine",
     "lat": 49.2,
     "lon": 31.3
    },
+   {
+    "title": "Copper mine in Chile still spilling contaminated water into river",
+    "text": "Mine operator, UK-based Anglo American, blames the spill on increased water flow from snowmelt in the Andes.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
+    "date": "2026-12-21T04:51+00:00",
+    "topic": "Climate and nature",
+    "others": [
+     {
+      "outlet": "The Guardian",
+      "title": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
+      "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile"
+     }
+    ],
+    "place": "Chile",
+    "lat": -35.9,
+    "lon": -71.2
+   }
+  ],
+  "briefs": [
    {
     "title": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
     "text": "Communications aide offered biting criticism of Trump during 2012 election, before becoming ‘a true Maga warrior’ Caroline Wren – a newly appointed White House political and communications staffer, hired to work alongside new…",
@@ -198,41 +179,17 @@
     "lon": -98.7
    },
    {
-    "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
-    "text": "US and South Korea face heightened tensions over trade deficits and military cost disagreements.",
+    "title": "US Senate passes chip export controls amid Nvidia scandal",
+    "text": "The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips.",
     "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
-    "date": "2026-12-20T15:55+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
-    "text": "Series of incidents in Europe signal apparent steep escalation of Moscow’s war on Ukraine beyond the frontline Ukraine launched an attack on the Kerch bridge connecting annexed Crimea to Russia for the second time in three days…",
-    "outlet": "The Guardian",
-    "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
-    "date": "2026-12-20T15:28+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Ukraine",
-    "lat": 49.2,
-    "lon": 31.3
-   },
-   {
-    "title": "Local New York governments sue Trump over Lake Ontario name change",
-    "text": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
-    "date": "2026-12-20T23:07+00:00",
+    "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+    "date": "2026-12-21T01:46+00:00",
     "topic": "Politics",
     "others": [
      {
       "outlet": "The Guardian",
-      "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order"
+      "title": "US Senate passes export-control bill amid Nvidia concerns",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
      }
     ],
     "place": "United States",
@@ -240,11 +197,23 @@
     "lon": -98.7
    },
    {
-    "title": "Vance calls out hecklers as he's booed at conservative conference",
-    "text": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-20T15:29+00:00",
+    "title": "Romania accuses Russia of attacking its ships, shoots down drone",
+    "text": "Romania shot down a drone in NATO airspace on Saturday, and accused Russia of carrying out Friday's attacks on 3 of its ships.",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/",
+    "date": "2026-12-21T00:31+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Romania",
+    "lat": 45.9,
+    "lon": 25
+   },
+   {
+    "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+    "text": "Top diplomat's comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+    "date": "2026-12-21T00:00+00:00",
     "topic": "Conflict",
     "others": [],
     "place": "Iran",
@@ -252,45 +221,63 @@
     "lon": 54.5
    },
    {
-    "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-    "text": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+    "title": "A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers",
+    "text": "Many workers remain missing after what is already India’s deadliest mine explosion in decades. Miners told The New York Times they had warned their bosses about dangerous conditions.",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
+    "date": "2026-12-20T14:15+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "India",
+    "lat": 22.8,
+    "lon": 79.5
+   },
+   {
+    "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+    "text": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
     "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-20T16:34+00:00",
+    "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-20T21:06+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "United Kingdom",
+    "lat": 53.8,
+    "lon": -2.6
+   },
+   {
+    "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+    "text": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Two local governments in upstate New York are challenging what they call the Trump administration ’s “petty and unlawful”…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+    "date": "2026-12-20T23:07+00:00",
     "topic": "Politics",
     "others": [
      {
-      "outlet": "New York Times",
-      "title": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
-      "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html"
+      "outlet": "Al Jazeera",
+      "title": "Local New York governments sue Trump over Lake Ontario name change",
+      "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss"
      }
     ],
-    "place": "Israel",
-    "lat": 31.5,
-    "lon": 35
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
    },
    {
-    "title": "Serbia seeks international help to investigate factory explosion",
-    "text": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+    "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+    "text": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
     "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-20T06:37+00:00",
-    "topic": "General",
-    "others": [
-     {
-      "outlet": "CBS News",
-      "title": "Serbia seeks international help in explosives blast probe",
-      "url": "https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/"
-     }
-    ],
-    "place": "Serbia",
-    "lat": 44.2,
-    "lon": 20.8
+    "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-21T00:12+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "India",
+    "lat": 22.8,
+    "lon": 79.5
    }
   ]
  },
  "costa-rica": {
-  "updated": "2026-12-20T23:35+00:00",
+  "updated": "2026-12-21T05:41+00:00",
   "outlets": [
    "Delfino.cr",
    "El Observador",
@@ -300,19 +287,48 @@
   ],
   "stories": [
    {
-    "title": "Costa Rica iniciará la semana con temperaturas de hasta 37,1 °C: ¿por qué se sentirá más calor?",
-    "text": "Conozca el pronóstico del tiempo en Costa Rica para este lunes 21 de diciembre. El IMN anticipa temperaturas de hasta 37,1 °C, menos viento y una mayor sensación de calor.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/sucesos/costa-rica-iniciara-la-semana-con-temperaturas-de/IAJOVYNCGRGK5CBRDTRQDXAQLU/story/",
+    "title": "¿Ya es millonario?Revise la lista completa de los números premiados en el sorteo del Gordo Navideño 2026",
+    "text": "El número 90 con la serie 260 es el premio mayor del Sorteo Extraordinario Gordo Navideño 2026 de la Junta de Protección Social (JPS). Paga ₡2.000 millones por cada emisión de 40 fracciones.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/ya-es-millonariorevise-la-lista-completa-de-los-numeros-premiados-en-el-sorteo-del-gordo-navideno-2026/",
+    "date": "2026-12-21T04:29+00:00",
+    "topic": "General",
+    "others": [
+     {
+      "outlet": "Monumental",
+      "title": "¡Salió el Gordo Navideño! El 90 con la serie 260 es el Premio Mayor",
+      "url": "https://www.monumental.co.cr/2026/12/20/salio-el-gordo-navideno-el-90-con-la-serie-260-es-el-premio-mayor/"
+     },
+     {
+      "outlet": "La Nación",
+      "title": "Gordo Navideño 2026: tuvieron que pasar 17 años para que este número volviera a ganar el premio mayor",
+      "url": "https://www.nacion.com/el-pais/gordo-navideno-2026-tuvieron-que-pasar-17-anos/F3IJC72Y6JEYHGWPHIKYKJJOAI/story/"
+     }
+    ]
+   },
+   {
+    "title": "¡Prepárese para el calor! IMN prevé altas temperaturas y condiciones secas para inicio de semana",
+    "text": "Temperaturas de hasta 37°C",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/20/preparese-para-el-calor-imn-preve-altas-temperaturas-y-condiciones-secas-para-inicio-de-semana/",
     "date": "2026-12-20T22:35+00:00",
     "topic": "Climate and nature",
     "others": [
      {
-      "outlet": "Monumental",
-      "title": "¡Prepárese para el calor! IMN prevé altas temperaturas y condiciones secas para inicio de semana",
-      "url": "https://www.monumental.co.cr/2026/12/20/preparese-para-el-calor-imn-preve-altas-temperaturas-y-condiciones-secas-para-inicio-de-semana/"
+      "outlet": "La Nación",
+      "title": "Costa Rica iniciará la semana con temperaturas de hasta 37,1 °C: ¿por qué se sentirá más calor?",
+      "url": "https://www.nacion.com/sucesos/costa-rica-iniciara-la-semana-con-temperaturas-de/IAJOVYNCGRGK5CBRDTRQDXAQLU/story/"
      }
     ]
+   },
+   {
+    "title": "¿Cómo cobrar los premios del Gordo Navideño 2026? Estos son los requisitos y el plazo para reclamar el dinero",
+    "text": "¿Cómo y dónde cobrar los premios del Gordo Navideño 2026 en Costa Rica? Consulte los requisitos, los plazos y el procedimiento para las compras de lotería en línea.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/el-pais/como-cobrar-los-premios-del-gordo-navideno-2026/M3EU24AVORBXPM6QYL67FMPB44/story/",
+    "date": "2026-12-21T03:31+00:00",
+    "topic": "General",
+    "others": []
    },
    {
     "title": "Costa Rica Banana Layoffs Leave Workers Facing Christmas Without Jobs",
@@ -324,11 +340,11 @@
     "others": []
    },
    {
-    "title": "Este sería el viaje a Vietnam al que planeaba ir Guobin Tam, según dos fuentes independientes",
-    "text": "Dos fuentes señalaron por separado cuál sería el viaje a Vietnam al que se refería el presunto narcotraficante Guobin Tam Zhang, conocido como Juan Carlos Tam Cheong, en un audio que fue dado a conocer por el diputado Salvador…",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/politica/este-seria-el-viaje-a-vietnam-al-que-planeaba-ir/NKJYQFC5L5G7RBNAWVIFWL6ZYM/story/",
-    "date": "2026-12-20T22:19+00:00",
+    "title": "Crash in Costa Rica? You Could Wait Up to an Hour for Traffic Police",
+    "text": "Costa Rica averages 19,000 crashes a month, but its Police have just 713 officers and staff. Response times have tripled, with long waits",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2026/12/20/costa-rica-traffic-police-shortage-response-times",
+    "date": "2026-12-20T23:07+00:00",
     "topic": "Crime and justice",
     "others": []
    },
@@ -342,30 +358,12 @@
     "others": []
    },
    {
-    "title": "Clave Fiscal: Tributación define si las cuotas de afiliación a cámaras empresariales son deducibles del impuesto sobre las utilidades",
-    "text": "Tributación definió si las cuotas de afiliación a cámaras empresariales son deducibles del impuesto sobre las utilidades. Conozca el criterio oficial y sus efectos",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/economia/clave-fiscal-tributacion-define-si-las-cuotas-de/HQWRNQVGEZEKZEH4GZPLZPRH3E/story/",
-    "date": "2026-12-20T21:18+00:00",
-    "topic": "Crime and justice",
-    "others": []
-   },
-   {
     "title": "El Banco Central frente a su propia ley",
     "text": "El Banco no solo se apartó del mandato de su ley: incumplió la meta que él mismo se fijó",
     "outlet": "Delfino.cr",
     "url": "https://delfino.cr/2026/12/el-banco-central-frente-a-su-propia-ley",
     "date": "2026-12-20T19:18+00:00",
     "topic": "Economy",
-    "others": []
-   },
-   {
-    "title": "Ataque armado en Colombia deja ocho muertos, incluidos dos menores de edad",
-    "text": "Ocho personas murieron y otras siete resultaron heridas en un ataque armado en Quinchía, municipio del departamento colombiano de Risaralda.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/el-mundo/ataque-armado-en-colombia-deja-ocho-muertos/BXPZGXGVIJHFNDK6E4ZN4KD7IQ/story/",
-    "date": "2026-12-20T21:00+00:00",
-    "topic": "General",
     "others": []
    },
    {
@@ -380,12 +378,30 @@
   ],
   "briefs": [
    {
-    "title": "Inspectores de la CCSS podrían consultar directamente información tributaria de patronos y trabajadores",
-    "text": "La CCSS propone que sus inspectores accedan a datos de Tributación para fiscalizar salarios, ingresos y obligaciones de trabajadores asalariados e independientes.",
+    "title": "Este sería el viaje a Vietnam al que planeaba ir Guobin Tam, según dos fuentes independientes",
+    "text": "Dos fuentes señalaron por separado cuál sería el viaje a Vietnam al que se refería el presunto narcotraficante Guobin Tam Zhang, conocido como Juan Carlos Tam Cheong, en un audio que fue dado a conocer por el diputado Salvador…",
     "outlet": "La Nación",
-    "url": "https://www.nacion.com/economia/inspectores-de-la-ccss-podrian-consultar/OSFE6IZOMVDY3GLK6FYDIXAAGU/story/",
-    "date": "2026-12-20T19:43+00:00",
-    "topic": "Health",
+    "url": "https://www.nacion.com/politica/este-seria-el-viaje-a-vietnam-al-que-planeaba-ir/NKJYQFC5L5G7RBNAWVIFWL6ZYM/story/",
+    "date": "2026-12-20T22:19+00:00",
+    "topic": "Crime and justice",
+    "others": []
+   },
+   {
+    "title": "Gordo Navideño 2026: ¿a qué hora y dónde ver en vivo el sorteo de este domingo?",
+    "text": "¿Dónde y a qué hora ver el Gordo Navideño 2026 en Costa Rica? Consulte los canales de televisión y enlaces para seguir el sorteo en vivo, así como los premios por entero y fracción.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/el-pais/gordo-navideno-2026-a-que-hora-y-donde-ver-en-vivo/TCQJ3FIEYRFBDLXBPUMMTGCROU/story/",
+    "date": "2026-12-21T00:24+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "La mordaza de los ₡23 millones: silenciar el aula para entregar la juventud a los algoritmos",
+    "text": "Quienes impulsan el expediente 25.720 deberían preguntarse qué tipo de ciudadanía desean formar.",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/la-mordaza-de-los-23-millones-silenciar-el-aula-para-entregar-la-juventud-a-los-algoritmos",
+    "date": "2026-12-20T19:25+00:00",
+    "topic": "General",
     "others": []
    },
    {
@@ -396,18 +412,6 @@
     "date": "2026-12-20T15:21+00:00",
     "topic": "Humanitarian",
     "others": []
-   },
-   {
-    "title": "Siguiendo el rastro de escarcha de Anayansi, un documental busca recordar las muchas facetas de su vida",
-    "text": "Un documental busca recuperar la historia de uno de los personajes más queridos de Puntarenas y el mundo de fantasía que invitó a la gente a vivir.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/ancora/siguiendo-el-rastro-de-escarcha-de-anayansi-un/63LFQVFM2NAUVGRWW3ZOHIT5WA/story/",
-    "date": "2026-12-20T22:19+00:00",
-    "topic": "General",
-    "others": [],
-    "place": "Puntarenas",
-    "lat": 9.98,
-    "lon": -84.83
    },
    {
     "title": "San José Closes Roads From 6 a.m. Dec. 26 as the Tope Returns",
@@ -443,20 +447,11 @@
     "lon": -85.65
    },
    {
-    "title": "La mordaza de los ₡23 millones: silenciar el aula para entregar la juventud a los algoritmos",
-    "text": "Quienes impulsan el expediente 25.720 deberían preguntarse qué tipo de ciudadanía desean formar.",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/la-mordaza-de-los-23-millones-silenciar-el-aula-para-entregar-la-juventud-a-los-algoritmos",
-    "date": "2026-12-20T19:25+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Alemania, en alerta en las Fiestas: detuvieron a un presunto yihadista por temor a un atentado en un mercado navideño",
-    "text": "Operación de la policía de Berlín",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/20/alemania-en-alerta-en-las-fiestas-detuvieron-a-un-presunto-yihadista-por-temor-a-un-atentado-en-un-mercado-navideno/",
-    "date": "2026-12-20T19:24+00:00",
+    "title": "Clave Fiscal: Tributación define si las cuotas de afiliación a cámaras empresariales son deducibles del impuesto sobre las utilidades",
+    "text": "Tributación definió si las cuotas de afiliación a cámaras empresariales son deducibles del impuesto sobre las utilidades. Conozca el criterio oficial y sus efectos",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/economia/clave-fiscal-tributacion-define-si-las-cuotas-de/HQWRNQVGEZEKZEH4GZPLZPRH3E/story/",
+    "date": "2026-12-20T21:18+00:00",
     "topic": "Crime and justice",
     "others": []
    }
