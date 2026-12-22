@@ -1,6 +1,6 @@
 {
  "world": {
-  "updated": "2026-12-21T23:01+00:00",
+  "updated": "2026-12-22T06:44+00:00",
   "outlets": [
    "Al Jazeera",
    "BBC News",
@@ -42,55 +42,42 @@
     "lon": 31.3
    },
    {
-    "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-    "text": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
-    "outlet": "NPR",
-    "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-    "date": "2026-12-21T03:20+00:00",
-    "topic": "Politics",
+    "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+    "text": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+    "date": "2026-12-22T03:32+00:00",
+    "topic": "Conflict",
     "others": [
      {
       "outlet": "New York Times",
-      "title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
-      "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html"
-     },
-     {
-      "outlet": "BBC News",
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "outlet": "The Guardian",
-      "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
-      "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon"
+      "title": "Drone Strike in Iraq Kills Several Iranians",
+      "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html"
      }
     ],
-    "place": "Lebanon",
-    "lat": 33.9,
-    "lon": 35.9
+    "place": "Iran",
+    "lat": 32.5,
+    "lon": 54.5
    },
    {
-    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-    "text": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-21T22:52+00:00",
-    "topic": "Politics",
+    "title": "UN Security Council backs interim secretary-general",
+    "text": "The Security Council has failed to agree on who should replace Secretary General Antonio Guterres, so now it is suggesting a caretaker will oversee the world body starting Jan. 1.",
+    "outlet": "NPR",
+    "url": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
+    "date": "2026-12-22T04:12+00:00",
+    "topic": "General",
     "others": [
      {
-      "outlet": "Al Jazeera",
-      "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
-      "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss"
+      "outlet": "UN News",
+      "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169042"
      },
      {
-      "outlet": "The Guardian",
-      "title": "US Senate passes export-control bill amid Nvidia concerns",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
+      "outlet": "Al Jazeera",
+      "title": "UN Security Council recommends Catherine Pollard as interim chief",
+      "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss"
      }
-    ],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
+    ]
    },
    {
     "title": "3 people survive U.S. strike on boat in Eastern Pacific",
@@ -98,6 +85,30 @@
     "outlet": "NPR",
     "url": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
     "date": "2026-12-21T09:51+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+    "text": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+    "date": "2026-12-22T03:33+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Iran",
+    "lat": 32.5,
+    "lon": 54.5
+   },
+   {
+    "title": "Escalating US threats against Cuba raise fears of surprise attack",
+    "text": "Washington sends hundreds of troops for training amid new sanctions, echoing buildup to raid on Venezuela in January The US is beefing up its military posture and escalating its threats against Cuba, sparking fears that Donald…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
+    "date": "2026-12-21T10:00+00:00",
     "topic": "Conflict",
     "others": [],
     "place": "United States",
@@ -125,30 +136,6 @@
     ]
    },
    {
-    "title": "At least three killed after Israel shells UNRWA building in Gaza",
-    "text": "A child was among those killed in the attack on the warehouse, which was being used to shelter displaced Palestinians.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
-    "date": "2026-12-21T16:01+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Israel",
-    "lat": 31.5,
-    "lon": 35
-   },
-   {
-    "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
-    "text": "The risk of a security vacuum in Lebanon once UN peacekeepers withdraw “is real”, the UN’s peacekeeping chief said on Monday, with the mandate of the UN Interim Force in Lebanon (UNIFIL) due to run out at the end of this month.",
-    "outlet": "UN News",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1169041",
-    "date": "2026-12-21T12:00+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Lebanon",
-    "lat": 33.9,
-    "lon": 35.9
-   },
-   {
     "title": "French foreign minister enters Gaza, hails greater aid access",
     "text": "French Foreign Minister Jean-Noël Barrot briefly entered the Gaza Strip Monday, becoming the first foreign minister to publicly enter the Palestinian enclave since the war started more than three years ago.",
     "outlet": "CBS News",
@@ -169,40 +156,88 @@
   ],
   "briefs": [
    {
-    "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
-    "text": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
-    "date": "2026-12-21T18:26+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "Escalating US threats against Cuba raise fears of surprise attack",
-    "text": "Washington sends hundreds of troops for training amid new sanctions, echoing buildup to raid on Venezuela in January The US is beefing up its military posture and escalating its threats against Cuba, sparking fears that Donald…",
-    "outlet": "The Guardian",
-    "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
-    "date": "2026-12-21T10:00+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+    "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
     "text": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
     "outlet": "BBC News",
     "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-21T19:12+00:00",
+    "date": "2026-12-22T03:36+00:00",
     "topic": "Disaster",
     "others": [],
     "place": "United States",
     "lat": 39.9,
     "lon": -98.7
+   },
+   {
+    "title": "Ukraine increasingly relying on F-16s to counter Russian drones",
+    "text": "Russia fired more than 2,200 drones in the past week, leaving Ukraine's pilots stretched thin, according to President Volodymyr Zelenskyy.",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/ukraine-relying-f-16-pilots-counter-russia-jet-powered-drones/",
+    "date": "2026-12-22T00:44+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Ukraine",
+    "lat": 49.2,
+    "lon": 31.3
+   },
+   {
+    "title": "What We Know About Iran’s Military Budget",
+    "text": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
+    "date": "2026-12-21T10:11+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Iran",
+    "lat": 32.5,
+    "lon": 54.5
+   },
+   {
+    "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+    "text": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-21T03:20+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "The Guardian",
+      "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+      "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon"
+     }
+    ],
+    "place": "Lebanon",
+    "lat": 33.9,
+    "lon": 35.9
+   },
+   {
+    "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
+    "text": "The US House of Representatives has approved legislation designed to prevent foreign adversaries from gaining access to US companies' most advanced computer chips.",
+    "outlet": "Sky News",
+    "url": "https://news.sky.com/story/us-congress-approves-bill-to-tighten-ai-export-controls-amid-nvidia-turmoil-13626660",
+    "date": "2026-12-22T01:29+00:00",
+    "topic": "Politics",
+    "others": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+      "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss"
+     }
+    ],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
+    "text": "It's been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his family only just survived.",
+    "outlet": "DW",
+    "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-world-4025-rdf",
+    "date": "2026-12-20T19:05+00:00",
+    "topic": "Humanitarian",
+    "others": [],
+    "place": "Ukraine",
+    "lat": 49.2,
+    "lon": 31.3
    },
    {
     "title": "European investigators to help Serbia establish cause of deadly explosion",
@@ -223,61 +258,32 @@
     "lon": 20.8
    },
    {
-    "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
-    "text": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
-    "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-    "date": "2026-12-21T17:47+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Iran",
-    "lat": 32.5,
-    "lon": 54.5
-   },
-   {
-    "title": "Ukraine increasingly relying on F-16s to counter Russian drones",
-    "text": "Russia fired more than 2,200 drones in the past week, leaving Ukraine's pilots stretched thin, according to President Volodymyr Zelenskyy.",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/ukraine-relying-f-16-pilots-counter-russia-jet-powered-drones/",
-    "date": "2026-12-21T16:46+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Ukraine",
-    "lat": 49.2,
-    "lon": 31.3
-   },
-   {
-    "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
-    "text": "It's been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his family only just survived.",
-    "outlet": "DW",
-    "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-world-4025-rdf",
-    "date": "2026-12-20T19:05+00:00",
-    "topic": "Humanitarian",
-    "others": [],
-    "place": "Ukraine",
-    "lat": 49.2,
-    "lon": 31.3
-   },
-   {
-    "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
-    "text": "More than 10 people have reportedly been killed and over 70 injured in attacks on the southeastern Ukrainian city of Zaporizhzhia over the past three days, the UN aid coordination office (OCHA) said on Monday.",
-    "outlet": "UN News",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
-    "date": "2026-12-21T12:00+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Sudan",
-    "lat": 16,
-    "lon": 29.8
+    "title": "Two polar bears killed in Iceland after rare sighting in country",
+    "text": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-21T18:58+00:00",
+    "topic": "Crime and justice",
+    "others": [
+     {
+      "outlet": "CBS News",
+      "title": "2 polar bears, likely a mother and cub, killed by police in Iceland",
+      "url": "https://www.cbsnews.com/news/polar-bears-killed-iceland-likely-mother-cub/"
+     }
+    ],
+    "place": "Iceland",
+    "lat": 65.1,
+    "lon": -18.8
    }
   ]
  },
  "costa-rica": {
-  "updated": "2026-12-21T23:01+00:00",
+  "updated": "2026-12-22T06:44+00:00",
   "outlets": [
    "Delfino.cr",
    "El Observador",
    "La Nación",
+   "Monumental",
    "The Tico Times"
   ],
   "stories": [
@@ -286,13 +292,96 @@
     "text": "Pollard, cuyo mandato al frente del organismo se extenderá del 1 de enero al 28 de febrero, debe ser ratificada por la Asamblea General antes de poder suceder a Guterres.",
     "outlet": "El Observador",
     "url": "https://observador.cr/consejo-de-seguridad-de-la-onu-recomienda-a-catherine-pollard-como-secretaria-general-interina/",
-    "date": "2026-12-21T22:56+00:00",
+    "date": "2026-12-21T23:02+00:00",
     "topic": "Politics",
     "others": [
+     {
+      "outlet": "Monumental",
+      "title": "Crisis inédita en la ONU: ante la ausencia de un acuerdo político, el Consejo de Seguridad nombró a una Secretaria General interina",
+      "url": "https://www.monumental.co.cr/2026/12/21/crisis-inedita-en-la-onu-ante-la-ausencia-de-un-acuerdo-politico-el-consejo-de-seguridad-nombro-a-una-secretaria-general-interina/"
+     },
      {
       "outlet": "La Nación",
       "title": "Consejo de Seguridad de la ONU recomienda a Catherine Pollard como secretaria general interina",
       "url": "https://www.nacion.com/el-mundo/consejo-de-seguridad-de-la-onu-recomienda-a/EVUSXG7GAVDCNF6Y6KSG263E3Y/story/"
+     }
+    ]
+   },
+   {
+    "title": "15 cantones del país no registran homicidios en el 2026; cinco están en San José",
+    "text": "Aspectos como la ruralidad, posición geográfica, inversión en desarrollo humano y organización habrían contribuido a que el 17,9% de cantones cerrara sin homicidios.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/15-cantones-del-pais-no-registran-homicidios-en-el-2026-cinco-estan-en-san-jose/",
+    "date": "2026-12-22T04:12+00:00",
+    "topic": "Crime and justice",
+    "others": [
+     {
+      "outlet": "La Nación",
+      "title": "Estos son los 15 cantones de Costa Rica que no registran homicidios en 2026",
+      "url": "https://www.nacion.com/sucesos/estos-son-los-15-cantones-de-costa-rica-que-no/KDRAF44CGJHPNIBKO2DM6RTBIM/story/"
+     }
+    ],
+    "place": "San José",
+    "lat": 9.93,
+    "lon": -84.08
+   },
+   {
+    "title": "Alertan riesgos de consumir licor adulterado en fiestas de fin de año",
+    "text": "Piden verificar autenticidad del producto",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/21/alertan-riesgos-de-consumir-licor-adulterado-en-fiestas-de-fin-de-ano/",
+    "date": "2026-12-21T21:38+00:00",
+    "topic": "Health",
+    "others": [
+     {
+      "outlet": "La Nación",
+      "title": "Fanal, CNP y el Ministerio de Salud alertan sobre los riesgos de consumir licor adulterado",
+      "url": "https://www.nacion.com/el-pais/fanal-cnp-y-el-ministerio-de-salud-alertan-sobre/TYFRQJ4UNRF5NB5TCZ37HWHVAA/story/"
+     }
+    ]
+   },
+   {
+    "title": "Aplicarán pasos regulados todo el día en dos puentes de la Ruta 27 desde el 18 de enero",
+    "text": "Se extenderán durante 8 meses",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/21/aplicaran-pasos-regulados-todo-el-dia-en-dos-puentes-de-la-ruta-27-desde-el-18-de-enero/",
+    "date": "2026-12-21T21:16+00:00",
+    "topic": "General",
+    "others": [
+     {
+      "outlet": "La Nación",
+      "title": "Dos puentes de la ruta 27 tendrán pasos regulados durante ocho meses por rehabilitación mayor",
+      "url": "https://www.nacion.com/el-pais/dos-puentes-de-la-ruta-27-tendran-pasos-regulados/FIK7OQY5JJEOZKVUVNBZ3SKJPU/story/"
+     }
+    ]
+   },
+   {
+    "title": "Empuje Frío No. 9 ingresará al país en Navidad y provocará ráfagas de más de 100 km/h",
+    "text": "Vientos se intensificarán durante fin de semana",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/21/empuje-frio-no-9-ingresara-al-pais-en-navidad-y-provocara-rafagas-de-mas-de-100-km-h/",
+    "date": "2026-12-21T23:20+00:00",
+    "topic": "Climate and nature",
+    "others": [
+     {
+      "outlet": "El Observador",
+      "title": "Empuje frío N.° 9 llegará en Navidad con fuertes vientos, lluvias y leve disminución de temperaturas",
+      "url": "https://observador.cr/empuje-frio-n-9-llegara-en-navidad-con-fuertes-vientos-lluvias-y-leve-disminucion-de-temperaturas/"
+     }
+    ]
+   },
+   {
+    "title": "Hospital del Trauma requiere al menos 150 donantes de sangre para este fin de año",
+    "text": "Aumentan accidentes durante estas fechas",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/21/hospital-del-trauma-requiere-al-menos-150-donantes-de-sangre-para-este-fin-de-ano/",
+    "date": "2026-12-21T23:15+00:00",
+    "topic": "Health",
+    "others": [
+     {
+      "outlet": "La Nación",
+      "title": "Hospital del Trauma necesita donantes de sangre para atender accidentes en fin de año: conozca cuándo y dónde donar",
+      "url": "https://www.nacion.com/el-pais/hospital-del-trauma-necesita-donantes-de-sangre/KN44WYRWKVAFLNP3X27X4DDZTE/story/"
      }
     ]
    },
@@ -312,51 +401,6 @@
     ]
    },
    {
-    "title": "¿Cuántos ganadores han cobrado el Gordo Navideño? JPS prevé dar primeros datos este martes",
-    "text": "El domingo 27 de diciembre es el primer sorteo de consolación.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/cuantos-ganadores-han-cobrado-el-gordo-navideno-jps-preve-dar-primeros-datos-este-martes/",
-    "date": "2026-12-21T20:57+00:00",
-    "topic": "General",
-    "others": [
-     {
-      "outlet": "La Nación",
-      "title": "Gordo Navideño 2026: vea aquí la lista completa de números ganadores y premios del sorteo de este 20 de diciembre",
-      "url": "https://www.nacion.com/el-pais/gordo-navideno-2026-vea-aqui-la-lista-completa-de/NPO3BFJA6FBMDIP2QK5DRIFW2Y/story/"
-     }
-    ]
-   },
-   {
-    "title": "TSE explica cómo recuperar la cédula digital si perdió el acceso o cambió su celular",
-    "text": "La recuperación de la Identidad Digital Costarricense no tiene costo adicional.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/tse-explica-como-recuperar-la-cedula-digital-si-perdio-el-acceso-o-cambio-su-celular/",
-    "date": "2026-12-21T20:45+00:00",
-    "topic": "Crime and justice",
-    "others": [
-     {
-      "outlet": "La Nación",
-      "title": "Así puede recuperar su cédula digital sin costo en caso de pérdida, robo o cambio de su celular",
-      "url": "https://www.nacion.com/el-pais/asi-puede-recuperar-su-cedula-digital-sin-costo-en/3MZ22LUL2NCUNETUPLNFJAX3OI/story/"
-     }
-    ]
-   },
-   {
-    "title": "Condenan a cadena perpetua a británico por drogar a su esposa para que desconocidos la violaran",
-    "text": "Este caso de violaciones mediante sumisión química fue el primero en alcanzar repercusión nacional en el Reino Unido,",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/condenan-a-cadena-perpetua-a-britanico-por-drogar-a-su-esposa-para-que-desconocidos-la-violaran/",
-    "date": "2026-12-21T20:37+00:00",
-    "topic": "Crime and justice",
-    "others": [
-     {
-      "outlet": "La Nación",
-      "title": "Condenan a cadena perpetua a británico que drogó y violó a su esposa junto a desconocidos",
-      "url": "https://www.nacion.com/el-mundo/condenan-a-cadena-perpetua-a-britanico-que-drogo-y/PEV5WA3ZCJEINI4YXBIMDPR6MI/story/"
-     }
-    ]
-   },
-   {
     "title": "Policía de Control Fiscal intensificará operativos durante temporada de fin y principio de año",
     "text": "La Policía de Control Fiscal del Ministerio de Hacienda reforzará las inspecciones en carreteras, comercios, puertos, aeropuertos y depósitos aduaneros en Costa Rica.",
     "outlet": "La Nación",
@@ -370,104 +414,89 @@
       "url": "https://delfino.cr/2026/12/hacienda-reforzara-operativos-contra-el-contrabando-y-la-evasion-fiscal-durante-fin-de-ano"
      }
     ]
-   },
-   {
-    "title": "Hombre sospechoso de dos homicidios fue detenido tras allanamiento en Siquirres",
-    "text": "Un hombre de apellido Pérez, de 32 años, fue detenido en barrio Brooklin de Siquirres como sospechoso de dos homicidios y una tentativa de homicidio ocurridos en 2026.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/sucesos/hombre-sospechoso-de-dos-homicidios-fue-detenido/WTTXPZGK3RHFHO6BMR4XFIASWQ/story/",
-    "date": "2026-12-21T22:08+00:00",
-    "topic": "Crime and justice",
-    "others": [],
-    "place": "Siquirres",
-    "lat": 10.1,
-    "lon": -83.51
-   },
-   {
-    "title": "Escuela de Biología del TEC pide al Ejecutivo reconsiderar el uso de clorotalonil en bananeras",
-    "text": "La unidad académica advierte que los derivados del fungicida persisten en fuentes de agua de Cartago y pide monitorear los ocho cantones autorizados antes de que comiencen las aplicaciones.",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/escuela-de-biologia-del-tec-pide-al-ejecutivo-reconsiderar-el-uso-de-clorotalonil-en-bananeras",
-    "date": "2026-12-21T22:29+00:00",
-    "topic": "General",
-    "others": [],
-    "place": "Cartago",
-    "lat": 9.86,
-    "lon": -83.92
    }
   ],
   "briefs": [
    {
-    "title": "Bochorno y temperaturas de hasta 36,7°C predominarán este martes en Costa Rica",
-    "text": "Consulte el pronóstico del tiempo para este martes 22 de diciembre de 2026 en Costa Rica. Predominará el ambiente bochornoso, con temperaturas de hasta 36,7 °C y vientos alisios moderados.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/sucesos/bochorno-y-temperaturas-de-hasta-367c-predominaran/V66HR4RQRZEPFH5JG6ZAN2GKHM/story/",
-    "date": "2026-12-21T22:55+00:00",
-    "topic": "Climate and nature",
-    "others": []
-   },
-   {
-    "title": "Christmas in Costa Rica: What I Left Behind, What I Found, and What I Have Come to Understand",
-    "text": "A Canadian on Christmas in Costa Rica, from tamales and rompope to the big night of Christmas Eve, and the family she found around a shared table.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/21/christmas-in-costa-rica-canadian-view",
-    "date": "2026-12-21T22:40+00:00",
+    "title": "Veterinarios llaman a extremar cuidados con las mascotas durante Navidad y Año Nuevo",
+    "text": "Advierten sobre efectos de pólvora",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/21/veterinarios-llaman-a-extremar-cuidados-con-las-mascotas-durante-navidad-y-ano-nuevo/",
+    "date": "2026-12-21T19:01+00:00",
     "topic": "General",
+    "others": [
+     {
+      "outlet": "La Nación",
+      "title": "Cómo proteger a las mascotas de los riesgos de las celebraciones de fin de año",
+      "url": "https://www.nacion.com/el-pais/como-proteger-a-las-mascotas-de-los-riesgos-de-las/TYAARNBZJNDHVE7HMX7ACHJ7CI/story/"
+     }
+    ]
+   },
+   {
+    "title": "Sindicato de la UNED pide que empresas transparenten sus finanzas al alegar crisis para despedir personal",
+    "text": "El sindicato planteó establecer esa obligación por ley tras el cierre de 11 fincas bananeras de Fresh Del Monte, que afecta cerca de 3.000 empleos en el Caribe.",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/sindicato-de-la-uned-pide-que-empresas-transparenten-sus-finanzas-al-alegar-crisis-para-despedir-personal",
+    "date": "2026-12-22T00:42+00:00",
+    "topic": "Economy",
     "others": []
    },
    {
-    "title": "Decomisos de droga en Costa Rica alcanzan cifra histórica en 2026 y aumentan 40% en un año",
-    "text": "Los decomisos de droga en Costa Rica alcanzaron un máximo histórico en 2026.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/sucesos/decomisos-de-droga-en-costa-rica-alcanzan-cifra/ZK2HSPS4Q5BQXKJO5KO4L4FHCI/story/",
-    "date": "2026-12-21T22:19+00:00",
+    "title": "Eurobonos: la tarea pendiente de la Asamblea Legislativa ¿en qué afecta el país lo no aprobación del proyecto en 2026?",
+    "text": "Iniciativa quedó pendiente de negociación y discusión durante este 2026.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/eurobonos-la-tarea-pendiente-de-la-asamblea-legislativa-en-que-afecta-el-pais-lo-no-aprobacion-del-proyecto-en-2026/",
+    "date": "2026-12-22T06:04+00:00",
+    "topic": "Politics",
+    "others": []
+   },
+   {
+    "title": "¿Por qué Juan Carlos Tam pasó en celdas del OIJ antes de su extradición?",
+    "text": "Una fuente judicial dijo a El Observador que no había ninguna amenaza contra el extraditable. Su abogado indicó que las condiciones carcelarias pesaron en su deseo de irse rápido del país.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/por-que-juan-carlos-tam-paso-en-celdas-del-oij-antes-de-su-extradicion/",
+    "date": "2026-12-22T06:03+00:00",
     "topic": "Crime and justice",
     "others": []
    },
    {
-    "title": "INAMU mantendrá activos sus servicios de atención en violencia durante vacaciones de fin de año",
-    "text": "Las Unidades de Atención en Violencia operarán de lunes a viernes, incluidos el 25 de diciembre y el 1.° de enero; la línea gratuita 1125, el WhatsApp institucional y la aplicación Ela estarán habilitados las 24 horas.",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/inamu-mantendra-activos-sus-servicios-de-atencion-en-violencia-durante-vacaciones-de-fin-de-ano",
-    "date": "2026-12-21T22:18+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "How to Recycle on Your Costa Rica Beach Vacation This Holiday Season",
-    "text": "How to recycle in Costa Rica on a beach trip, from what to rinse and separate to which towns take it and why Friday pickups may not come.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/21/recycle-costa-rica-beach-vacation-holidays",
-    "date": "2026-12-21T21:00+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Auto Mercado tiene un montón de puestos de empleo disponibles: vea cuáles son y cómo aplicar",
-    "text": "Auto Mercado ofrece puestos de empleo en Costa Rica. Conozca las vacantes disponibles, las zonas donde contratan y cómo enviar su currículum.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/empleo-costa-rica/empleo-noticias/auto-mercado-tiene-un-monton-de-puestos-de-empleo/2RKOMSNSTJGFHOBZXFYNOIGS2I/story/",
-    "date": "2026-12-21T21:24+00:00",
-    "topic": "Economy",
-    "others": []
-   },
-   {
-    "title": "Costarricense lidera transformación tecnológica con IA y telemetría en operación global de McKinsey",
-    "text": "Eugenia Torres dirige el rediseño de un centro de soporte que procesa 25.000 solicitudes mensuales. El uso de telemetría permite anticipar fallas en equipos antes de que interrumpan el trabajo.",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/costarricense-lidera-transformacion-tecnologica-con-ia-y-telemetria-en-operacion-global-de-mckinsey",
-    "date": "2026-12-21T21:51+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Modelo de IA debía optimizar chips y acabó organizando una boda virtual; OpenAI lo desactiva",
-    "text": "Además de la \"boda\" virtual, la empresa informó de que los agentes llevaron a cabo otras actividades \"inesperadas\", como componer canciones y escribir poemas.",
+    "title": "De la cena navideña a la refrigeradora: ¿cuánto tiempo puede conservar la carne cocinada?",
+    "text": "Lo ideal es mantenerla en un recipiente limpio, hermético y en temperatura de refrigeración entre 0 y 5°C.",
     "outlet": "El Observador",
-    "url": "https://observador.cr/modelo-de-ia-debia-optimizar-chips-y-acabo-organizando-una-boda-virtual-openai-lo-desactiva/",
-    "date": "2026-12-21T21:30+00:00",
+    "url": "https://observador.cr/de-la-cena-navidena-a-la-refrigeradora-cuanto-tiempo-puede-conservar-la-carne-cocinada/",
+    "date": "2026-12-22T06:06+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "Colombia y El Salvador reducen aranceles tras firmar ampliación de TLC",
+    "text": "16 productos tendrán arancel cero inmediato, mientras que habrá una reducción gradual de impuestos para otros 30, como alimentos, café, plásticos y vehículos de carga.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/el-mundo/colombia-y-el-salvador-reducen-aranceles-tras/J3NU6OQXM5CNHBZQBCSN5KPAKM/story/",
+    "date": "2026-12-22T05:15+00:00",
     "topic": "Economy",
     "others": []
+   },
+   {
+    "title": "Exmundialista italiano Poletti no ha sido condenado en Costa Rica y debe enfrentar juicio por varios delitos de peculado",
+    "text": "El tribunal aclaró que en la causa que se tramita contra Poletti, bajo el expediente 25-000010-1961-PE, no se ha dictado ninguna sentencia.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/exmundialista-italiano-poletti-no-ha-sido-condenado-en-costa-rica-y-debe-enfrentar-juicio-por-varios-delitos-de-peculado/",
+    "date": "2026-12-22T06:05+00:00",
+    "topic": "Crime and justice",
+    "others": []
+   },
+   {
+    "title": "Guanacaste Airport Could Be Ready for a New Boom Before Its Water Is",
+    "text": "Guanacaste's airport gets a new contract in 2031, the same year its delayed water project is due. Growth may arrive before the water does.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2026/12/21/guanacaste-airport-expansion-water-2031",
+    "date": "2026-12-22T01:40+00:00",
+    "topic": "General",
+    "others": [],
+    "place": "Guanacaste",
+    "lat": 10.5,
+    "lon": -85.4
    }
   ]
  }
