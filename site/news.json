@@ -1,6 +1,6 @@
 {
  "world": {
-  "updated": "2026-12-23T11:29+00:00",
+  "updated": "2026-12-23T18:59+00:00",
   "outlets": [
    "Al Jazeera",
    "BBC News",
@@ -14,11 +14,34 @@
   ],
   "stories": [
    {
+    "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+    "text": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-23T18:43+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "CBS News",
+      "title": "Russian missiles slam Ukraine hours before Christmas ceasefire",
+      "url": "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+     }
+    ],
+    "place": "Russia",
+    "lat": 65.9,
+    "lon": 95.7
+   },
+   {
     "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
     "text": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
     "outlet": "NPR",
     "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-    "date": "2026-12-23T10:59+00:00",
+    "date": "2026-12-23T15:26+00:00",
     "topic": "Conflict",
     "others": [
      {
@@ -27,14 +50,9 @@
       "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
      },
      {
-      "outlet": "Al Jazeera",
-      "title": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
-      "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss"
-     },
-     {
       "outlet": "The Guardian",
-      "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
-      "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
+      "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+      "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran"
      }
     ],
     "place": "United States",
@@ -46,23 +64,13 @@
     "text": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
     "outlet": "DW",
     "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
-    "date": "2026-12-23T10:59+00:00",
+    "date": "2026-12-23T18:28+00:00",
     "topic": "Conflict",
     "others": [
-     {
-      "outlet": "BBC News",
-      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
-     },
      {
       "outlet": "New York Times",
       "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
       "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html"
-     },
-     {
-      "outlet": "The Guardian",
-      "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
-      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
      }
     ],
     "place": "Russia",
@@ -70,82 +78,87 @@
     "lon": 95.7
    },
    {
-    "title": "Eisenkot holds first face-to-face meeting with Trump",
-    "text": "In a joint news briefing, President Trump indicated that both Eisenkot and his predecessor, former Israeli Prime Minister Benjamin Netanyahu, understood that the U.S. was halting military aid to Israel.",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/",
-    "date": "2026-12-23T10:50+00:00",
+    "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+    "text": "Prime Minister Gadi Eisenkot’s first face-to-face talks with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+    "date": "2026-12-23T16:14+00:00",
     "topic": "Conflict",
     "others": [
      {
-      "outlet": "New York Times",
-      "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
-      "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html"
-     },
-     {
-      "outlet": "BBC News",
-      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+      "outlet": "CBS News",
+      "title": "Eisenkot holds first face-to-face meeting with Trump",
+      "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
      }
     ],
+    "place": "Israel",
+    "lat": 31.5,
+    "lon": 35
+   },
+   {
+    "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+    "text": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
+    "outlet": "NPR",
+    "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+    "date": "2026-12-23T12:14+00:00",
+    "topic": "Conflict",
+    "others": [],
     "place": "United States",
     "lat": 39.9,
     "lon": -98.7
    },
    {
-    "title": "Iran warns of \"painful revenge\" after attacks in Iraq and Tehran",
-    "text": "Iran's top security official has vowed \"painful revenge\" on Tehran's \"enemies\" after attacks in Iraq and Tehran killed several Iranians.",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/iran-iraq-tehran-security-chief-painful-revenge-hasty-assassinations/",
-    "date": "2026-12-22T13:27+00:00",
-    "topic": "Conflict",
+    "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
+    "text": "The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.",
+    "outlet": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
+    "date": "2026-12-23T15:52+00:00",
+    "topic": "Health",
     "others": [
      {
-      "outlet": "The Guardian",
-      "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
-      "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq"
+      "outlet": "Al Jazeera",
+      "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
+      "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "place": "Iran",
-    "lat": 32.5,
-    "lon": 54.5
+    "place": "Kenya",
+    "lat": 0.6,
+    "lon": 37.8
    },
    {
-    "title": "Iran blames US for deadly drone strike in Iraq",
-    "text": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-22T12:47+00:00",
-    "topic": "Conflict",
+    "title": "Outcry as Mexican vampire author charged with inciting real-life murder",
+    "text": "President questions arrest of Sergio-Jesús Rodríguez over allegations one of his books inspired a reader to kill Mexican prosecutors have arrested and charged a horror author after alleging that a vampire novel he published more…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico",
+    "date": "2026-12-23T17:57+00:00",
+    "topic": "Crime and justice",
     "others": [
+     {
+      "outlet": "CBS News",
+      "title": "Vampire novelist accused of inspiring woman's murder is arrested",
+      "url": "https://www.cbsnews.com/news/vampire-novelist-accused-inspiring-woman-murder-arrested-mexico/"
+     },
      {
       "outlet": "New York Times",
-      "title": "Drone Strike in Iraq Kills Several Iranians",
-      "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html"
+      "title": "Prosecutors Drop Charges Against Author Whose Vampire Novel They Say Inspired a Murder",
+      "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html"
      }
     ],
-    "place": "Iran",
-    "lat": 32.5,
-    "lon": 54.5
+    "place": "Mexico",
+    "lat": 23.9,
+    "lon": -102.2
    },
    {
-    "title": "Russian Intelligence Troops Creep Toward a City in the Kremlin’s Sights",
-    "text": "The capture of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.",
-    "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
-    "date": "2026-12-23T11:21+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Russia",
-    "lat": 65.9,
-    "lon": 95.7
-   },
-   {
-    "title": "Hezbollah supporters step up protests, block many roads in Lebanon’s Beirut",
-    "text": "Coordinated roadblocks lead to near-total paralysis of traffic in the capital, shutting bridges and highways.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
-    "date": "2026-12-23T10:27+00:00",
+    "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+    "text": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-23T18:41+00:00",
     "topic": "Conflict",
     "others": [
      {
@@ -157,46 +170,51 @@
     "place": "Lebanon",
     "lat": 33.9,
     "lon": 35.9
-   },
-   {
-    "title": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
-    "text": "Holy Family Church offers refuge and traditions for Gaza Christians facing war's devastation this Christmas season.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss",
-    "date": "2026-12-23T08:33+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Palestine",
-    "lat": 31.9,
-    "lon": 35.3
    }
   ],
   "briefs": [
+   {
+    "title": "UK calls for release of Jimmy Lai after pro-democracy activist 'taken to hospital in Hong Kong'",
+    "text": "Pro-democracy activist Jimmy Lai, who is serving a 20-year prison sentence in Hong Kong, has been taken to hospital, according to the Financial Times.",
+    "outlet": "Sky News",
+    "url": "https://news.sky.com/story/uk-calls-for-release-of-jimmy-lai-after-pro-democracy-activist-taken-to-hospital-in-hong-kong-13626962",
+    "date": "2026-12-23T14:35+00:00",
+    "topic": "Health",
+    "others": [
+     {
+      "outlet": "The Guardian",
+      "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+      "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital"
+     },
+     {
+      "outlet": "New York Times",
+      "title": "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
+      "url": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html"
+     }
+    ],
+    "place": "United Kingdom",
+    "lat": 53.8,
+    "lon": -2.6
+   },
+   {
+    "title": "Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin’s Sights",
+    "text": "The presence of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
+    "date": "2026-12-23T14:32+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Russia",
+    "lat": 65.9,
+    "lon": 95.7
+   },
    {
     "title": "US homeland security orders Somali refugees to leave country or be deported",
     "text": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave The Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation.",
     "outlet": "The Guardian",
     "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
-    "date": "2026-12-23T04:54+00:00",
+    "date": "2026-12-23T00:55+00:00",
     "topic": "Humanitarian",
-    "others": [
-     {
-      "outlet": "Al Jazeera",
-      "title": "US says all Somali refugees must leave by February 15 or face deportation",
-      "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss"
-     }
-    ],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "Are the US and Israel shifting strategy in the war on Iran?",
-    "text": "Analysts say sanctions, assassinations and sabotage could become central to efforts to weaken Iran.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
-    "date": "2026-12-23T10:07+00:00",
-    "topic": "Conflict",
     "others": [],
     "place": "United States",
     "lat": 39.9,
@@ -215,6 +233,48 @@
     "lon": -98.7
    },
    {
+    "title": "Iran: Repression intensifies a year after protest crackdown",
+    "text": "Nearly a year after Iran’s brutal crackdown on nationwide protests over economic hardship, a UN Independent International Fact-Finding Mission warned on Wednesday that the violent repression has continued and intensified.",
+    "outlet": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169062",
+    "date": "2026-12-23T12:00+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Iran",
+    "lat": 32.5,
+    "lon": 54.5
+   },
+   {
+    "title": "Different type of mpox on the rise in US, warns CDC",
+    "text": "CDC says risk posed by new strain is low for most people in US, but for men who have sex with men it’s low to moderate Health authorities have warned that a different type of mpox, formerly known as monkeypox, is spreading in the…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/23/new-mpox-strain-spreading-cdc",
+    "date": "2026-12-23T14:43+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "2 killed in strike on alleged drug trafficking boat, Pentagon says",
+    "text": "Tuesday's strike is the fourth time the U.S. military says it struck an alleged drug boat in the Caribbean.",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/us-caribbean-drug-boat-strike-military/",
+    "date": "2026-12-23T13:35+00:00",
+    "topic": "Crime and justice",
+    "others": [
+     {
+      "outlet": "The Guardian",
+      "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon"
+     }
+    ],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
     "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
     "text": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
     "outlet": "New York Times",
@@ -225,71 +285,11 @@
     "place": "United States",
     "lat": 39.9,
     "lon": -98.7
-   },
-   {
-    "title": "Sen. Jack Reed summons Hegseth to testify about Iran war on Jan. 12",
-    "text": "Defense Secretary Pete Hegseth has not appeared publicly before Congress since July.",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/hegseth-senate-armed-services-january-12-2027/",
-    "date": "2026-12-22T19:23+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Iran",
-    "lat": 32.5,
-    "lon": 54.5
-   },
-   {
-    "title": "2 killed in strike on alleged drug trafficking boat, Pentagon says",
-    "text": "Tuesday's strike is the fourth time the U.S. military says it struck an alleged drug boat in the Caribbean.",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/us-caribbean-drug-boat-strike-military/",
-    "date": "2026-12-23T09:38+00:00",
-    "topic": "Crime and justice",
-    "others": [
-     {
-      "outlet": "Al Jazeera",
-      "title": "US military kills two people in strike on alleged drug boat in Caribbean",
-      "url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss"
-     }
-    ],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
-    "text": "The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert.",
-    "outlet": "UN News",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
-    "date": "2026-12-23T12:00+00:00",
-    "topic": "Health",
-    "others": [
-     {
-      "outlet": "BBC News",
-      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "place": "Kenya",
-    "lat": 0.6,
-    "lon": 37.8
-   },
-   {
-    "title": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
-    "text": "Donald Trump's 20-point ceasefire plan outlines a path forward for Gaza, but its implementation faces major security and governance obstacles.",
-    "outlet": "DW",
-    "url": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-world-4025-rdf",
-    "date": "2026-12-22T20:41+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Palestine",
-    "lat": 31.9,
-    "lon": 35.3
    }
   ]
  },
  "costa-rica": {
-  "updated": "2026-12-23T11:29+00:00",
+  "updated": "2026-12-23T18:59+00:00",
   "outlets": [
    "Delfino.cr",
    "El Observador",
@@ -299,38 +299,31 @@
   ],
   "stories": [
    {
-    "title": "Fernández delega en el embajador Douglas Soto la asistencia a reunión del Escudo de las Américas el 29 de diciembre",
-    "text": "El diplomático representará a Costa Rica el 29 de diciembre en el encuentro que se realizará en Florida. La mandataria estará fuera del país por vacaciones.",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/fernandez-delega-en-el-embajador-douglas-soto-la-asistencia-a-renunion-del-escudo-de-las-americas-el-29-de-diciembre",
-    "date": "2026-12-23T00:06+00:00",
-    "topic": "Politics",
+    "title": "OIJ investiga muerte de bebé que ingresó al Hospital de Niños con signos del síndrome del niño agredido",
+    "text": "La menor aparentemente procedía de Bribrí de Talamanca, en Limón.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/oij-investiga-muerte-de-bebe-que-ingreso-al-hospital-de-ninos-con-signos-del-sindrome-del-nino-agredido/",
+    "date": "2026-12-23T16:21+00:00",
+    "topic": "Health",
     "others": [
      {
       "outlet": "La Nación",
-      "title": "Laura Fernández no irá a cena del Escudo de las Américas por vacaciones: este será su representante",
-      "url": "https://www.nacion.com/politica/laura-fernandez-no-ira-a-cena-del-escudo-de-las/QMYEYSYGQJCR7G3JU5PF6YSTPM/story/"
-     },
-     {
-      "outlet": "El Observador",
-      "title": "Presidenta declina invitación a cena del Escudo de las Américas por vacaciones familiares en el extranjero",
-      "url": "https://observador.cr/presidenta-declina-invitacion-a-cena-del-escudo-de-las-americas-por-vacaciones-familiares-en-el-extranjero/"
+      "title": "Bebé de un año muere un día después de ingresar al Hospital Nacional de Niños; OIJ investiga presunto maltrato",
+      "url": "https://www.nacion.com/sucesos/bebe-de-un-ano-muere-un-dia-despues-de-ingresar-al/JCGAGFUIBZBRJPXNCBMX4QIUQ4/story/"
      }
-    ]
+    ],
+    "place": "Talamanca",
+    "lat": 9.62,
+    "lon": -82.85
    },
    {
-    "title": "Un agüizote y una fecha especial: Las historias de dos ganadores de ¢150 millones con el Gordo Navideño",
-    "text": "Compartirán premios con sus familias",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/22/un-aguizote-y-una-fecha-especial-las-historias-de-dos-ganadores-de-%c2%a2150-millones-con-el-gordo-navideno/",
-    "date": "2026-12-22T21:30+00:00",
+    "title": "Solo 68 de las 180 fracciones del premio mayor del Gordo Navideño se han cobrado",
+    "text": "El número 90 con la serie 260 resultó favorecido el domingo 20 de diciembre con un premio de ¢50 millones por cada fracción.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/solo-68-de-las-180-fracciones-del-premio-mayor-del-gordo-navideno-se-han-cobrado/",
+    "date": "2026-12-23T15:55+00:00",
     "topic": "General",
     "others": [
-     {
-      "outlet": "El Observador",
-      "title": "¡Millonarios antes de Navidad! Tres personas ganan ¢150 millones cada una con el Gordo Navideño",
-      "url": "https://observador.cr/millonarios-antes-de-navidad-tres-personas-ganan-150-millones-cada-una-con-el-gordo-navideno/"
-     },
      {
       "outlet": "La Nación",
       "title": "Tres ganadores del Gordo navideño cobraron ¢150 millones cada uno, dos de ellos viajaron desde lejos para reclamar el premio",
@@ -339,34 +332,105 @@
     ]
    },
    {
-    "title": "Morosidad en tarjetas de crédito: suben los atrasos mayores a 90 días, advierte el MEIC",
-    "text": "La deuda con tarjetas de crédito con más de 90 días de atraso aumentó un 11,1% en colones, según el MEIC. Conozca cómo se comportó el mercado de tarjetas en el primer semestre del 2026.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/economia/morosidad-en-tarjetas-de-credito-suben-los-atrasos/XRGVS2Q6FFBT3KV2RFWKF6ABLY/story/",
-    "date": "2026-12-23T09:00+00:00",
+    "title": "¿Procede un referéndum sobre temas ambientales?",
+    "text": "El día lunes 14 de diciembre la Asamblea Legislativa aprobó la solicitud de referéndum sobre el proyecto de ley 24.717 que pretende solucionar la problemática ambiental, económica y social derivada de la explotación ilegal de oro…",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/procede-un-referendum-sobre-temas-ambientales",
+    "date": "2026-12-23T17:47+00:00",
+    "topic": "Climate and nature",
+    "others": []
+   },
+   {
+    "title": "Fernández delega en el embajador Douglas Soto la asistencia a reunión del Escudo de las Américas el 29 de diciembre",
+    "text": "El diplomático representará a Costa Rica el 29 de diciembre en el encuentro que se realizará en Florida. La mandataria estará fuera del país por vacaciones.",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/fernandez-delega-en-el-embajador-douglas-soto-la-asistencia-a-renunion-del-escudo-de-las-americas-el-29-de-diciembre",
+    "date": "2026-12-23T00:06+00:00",
     "topic": "General",
     "others": [
      {
-      "outlet": "Monumental",
-      "title": "Intereses de tarjetas de crédito rozan el máximo permitido mientras aumenta la deuda con atrasos",
-      "url": "https://www.monumental.co.cr/2026/12/22/intereses-de-tarjetas-de-credito-rozan-el-maximo-permitido-mientras-aumenta-la-deuda-con-atrasos/"
+      "outlet": "La Nación",
+      "title": "Laura Fernández no irá a cena del Escudo de las Américas por vacaciones: este será su representante",
+      "url": "https://www.nacion.com/politica/laura-fernandez-no-ira-a-cena-del-escudo-de-las/QMYEYSYGQJCR7G3JU5PF6YSTPM/story/"
      }
     ]
    },
    {
-    "title": "Clint Eastwood, gigante de Hollywood, muere a los 96 años",
-    "text": "Eastwood contaba con más de 100 películas en su haber, algunas obtuvieron los máximos galardones.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/clint-eastwood-gigante-de-hollywood-muere-a-los-96-anos/",
-    "date": "2026-12-23T02:21+00:00",
+    "title": "Carbones y confites. Cómo el crimen se come al país",
+    "text": "¡Felices fiestas a todos! Dios sabe que necesitamos un descanso.",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/carbones-y-confites-como-el-crimen-se-come-al-pais",
+    "date": "2026-12-23T18:22+00:00",
     "topic": "General",
-    "others": [
-     {
-      "outlet": "Monumental",
-      "title": "Murió Clint Eastwood a los 96 años: el actor y director de Hollywood que marcó seis décadas de cine",
-      "url": "https://www.monumental.co.cr/2026/12/22/murio-clint-eastwood-a-los-96-anos-el-actor-y-director-de-hollywood-que-marco-seis-decadas-de-cine/"
-     }
-    ]
+    "others": []
+   },
+   {
+    "title": "Incendio en lote baldío moviliza a Bomberos hacia San Josecito de Alajuelita",
+    "text": "Un incendio en charral se registra este 23 de diciembre de 2026 en un lote baldío de San Josecito de Alajuelita, en San José.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/sucesos/incendio-en-lote-baldio-moviliza-a-bomberos-hacia/B7OD6ZL7ZRDLVDBXLGIG2HMKSE/story/",
+    "date": "2026-12-23T17:56+00:00",
+    "topic": "General",
+    "others": [],
+    "place": "San José",
+    "lat": 9.93,
+    "lon": -84.08
+   },
+   {
+    "title": "IMN prevé mucho calor y elevados índices de radiación UV este miércoles en Costa Rica",
+    "text": "En el Pacífico Norte y el Valle Central se esperan los valores más elevados.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/imn-preve-mucho-calor-y-elevados-indices-de-radiacion-uv-este-miercoles-en-costa-rica/",
+    "date": "2026-12-23T17:08+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "Route 27 Drops to One Lane at Two Bridges for Eight Months",
+    "text": "Route 27 bridge closures start Jan. 18, with one lane open for about eight months and some full night closures. Here is how to plan your drive.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2026/12/23/route-27-bridge-closures-january-2027",
+    "date": "2026-12-23T17:06+00:00",
+    "topic": "General",
+    "others": []
+   }
+  ],
+  "briefs": [
+   {
+    "title": "Balance de la CNE al cierre de año: 2026 dejó más de 7 mil incidentes por inundaciones",
+    "text": "CNE emitió 42 alertas",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/23/balance-de-la-cne-al-cierre-de-ano-2026-dejo-mas-de-7-mil-incidentes-por-inundaciones/",
+    "date": "2026-12-23T15:51+00:00",
+    "topic": "Disaster",
+    "others": []
+   },
+   {
+    "title": "La IA no puede quedar solo en manos de los grandes",
+    "text": "Las decisiones sobre el futuro de la IA no pueden ser exclusivas de las grandes potencias y las corporaciones tecnológicas.",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/la-ia-no-puede-quedar-solo-en-manos-de-los-grandes",
+    "date": "2026-12-23T18:22+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "¿Compras de última hora sin presas? Operativos de tránsito se trasladan a centros comerciales en la víspera de la Navidad",
+    "text": "La próxima semana las principales acciones de la Policía de Tránsito se trasladan a las rutas que van hacia las playas y destinos turísticos",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/el-pais/compras-de-ultima-hora-sin-presas-operativos-de/MIKPZEURHRBCLFIMJMPCZ2MNWI/story/",
+    "date": "2026-12-23T17:31+00:00",
+    "topic": "Crime and justice",
+    "others": []
+   },
+   {
+    "title": "Imágenes de la extraordinaria vida de Clint Eastwood dentro y fuera de la pantalla",
+    "text": "Eastwood comenzó su carrera con pequeños papeles en televisión y cine en la década de 1950.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/imagenes-de-la-extraordinaria-vida-de-clint-eastwood-dentro-y-fuera-de-la-pantalla/",
+    "date": "2026-12-23T16:38+00:00",
+    "topic": "General",
+    "others": []
    },
    {
     "title": "OIJ: Costa Rica está a una víctima de registrar cifra récord de muertes colaterales",
@@ -378,114 +442,37 @@
     "others": []
    },
    {
-    "title": "Isabella y Mateo fueron los nombres más inscritos en Costa Rica durante el último año",
-    "text": "El TSE registró 228 niñas con el nombre Isabella y 207 niños llamados Mateo entre el 30 de noviembre de 2025 y el 30 de noviembre de 2026.",
+    "title": "Ponies, Pepsi Cards y otros austeros quehaceres del amor",
+    "text": "Dedico estas palabras a los niños de todas las edades. A los papás, las mamás, los abuelitos y las tías que nos daban regalitos de Navidad con amor, muchas veces a costa de sus propias necesidades y deseos.",
     "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/isabella-y-mateo-fueron-los-nombres-mas-inscritos-en-costa-rica-durante-el-ultimo-ano",
-    "date": "2026-12-22T15:43+00:00",
+    "url": "https://delfino.cr/2026/12/ponies-pepsi-cards-y-otros-austeros-quehaceres-del-amor",
+    "date": "2026-12-23T18:20+00:00",
     "topic": "General",
-    "others": [
-     {
-      "outlet": "La Nación",
-      "title": "¿Cuáles fueron los nombres de niño más populares en Costa Rica en el 2026? Esto reveló el TSE",
-      "url": "https://www.nacion.com/el-pais/cuales-fueron-los-nombres-de-nino-mas-populares-en/BJ5YXZFWWRHCZPK7HQ2YYPWZFU/story/"
-     }
-    ]
-   },
-   {
-    "title": "¿Qué hay detrás de los ataques del gobierno de Laura Fernández y el oficialismo que califican de ‘comunista’ al bloque democrático?",
-    "text": "La ofensiva oficialista apunta a abrir diferencias entre las bancadas opositoras, especialmente entre el PLN y el Frente Amplio, en momentos en que el PPSO requiere votos de otras fuerzas para alcanzar mayorías calificadas.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/politica/que-hay-detras-de-los-ataques-del-gobierno-de/2PDA6BKE2JEOVHP6YYS7SA3EVQ/story/",
-    "date": "2026-12-23T11:00+00:00",
-    "topic": "Politics",
     "others": []
    },
    {
-    "title": "OIJ desarticuló un grupo delictivo de alto perfil por semana este 2026",
-    "text": "El Organismo de Investigación Judicial (OIJ) desarticuló, en promedio, una organización criminal de alto perfil por semana durante este 2026.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/sucesos/oij-desarticulo-un-grupo-delictivo-de-alto-perfil/FN6VSJDA2VHDJOW52PALDNOKGY/story/",
-    "date": "2026-12-23T08:00+00:00",
-    "topic": "Crime and justice",
-    "others": []
-   }
-  ],
-  "briefs": [
-   {
-    "title": "Cáncer de piel: CCSS reconoce faltante de equipo básico y desconoce tiempos de espera ante sospechas de melanoma",
-    "text": "11 de los 22 establecimientos carecen de un dermatoscopio manual que ayuda a decidir si hace falta una biopsia.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/cancer-de-piel-ccss-reconoce-faltante-de-equipo-basico-y-desconoce-tiempos-de-espera-ante-sospechas-de-melanoma/",
-    "date": "2026-12-23T06:01+00:00",
-    "topic": "Health",
-    "others": []
-   },
-   {
-    "title": "Bomberos sorprenden a Samuel, niño con discapacidad visual, en San Pablo de Heredia",
-    "text": "Dos unidades llegaron a San Pablo de Heredia con Jack, la mascota oficial de Bomberos, un títere y varios regalos. Los funcionarios también realizaron un aporte económico a la campaña del niño.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/bomberos-sorprenden-a-samuel-nino-con-discapacidad-visual-en-san-pablo-de-heredia/",
-    "date": "2026-12-23T06:05+00:00",
+    "title": "Conciertos, Día del Caballista y expresiones artísticas: Así se celebrará la Navidad en San José",
+    "text": "Actividades gratuitas para familias",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/23/conciertos-dia-del-caballista-y-expresiones-artisticas-asi-se-celebrara-la-navidad-en-san-jose/",
+    "date": "2026-12-23T16:07+00:00",
     "topic": "General",
     "others": [],
-    "place": "Heredia",
-    "lat": 10.0,
-    "lon": -84.12
+    "place": "San José",
+    "lat": 9.93,
+    "lon": -84.08
    },
    {
-    "title": "Clint Eastwood Dies at 96, Leaving a Film Legacy With Deep Ties to Mexico",
-    "text": "Clint Eastwood has died at 96 at his California ranch. A look at his career and the Latin American talent behind some of his best-known films.",
+    "title": "85 Forest Firefighters Cut Firebreaks at Diriá National Park Before Peak Dry Season",
+    "text": "Forest firefighters cleared firebreaks in Diriá National Park, the Guanacaste forest that burned in 2026 and helps supply water to Santa Cruz.",
     "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/22/clint-eastwood-dies-96-latin-america-legacy",
-    "date": "2026-12-23T03:54+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "El océano frente a California alcanza temperaturas récord y eleva el riesgo de tormentas, inundaciones y fuertes vientos",
-    "text": "Mar cálido intensificaría temporales invernales",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/22/el-oceano-frente-a-california-alcanza-temperaturas-record-y-eleva-el-riesgo-de-tormentas-inundaciones-y-fuertes-vientos/",
-    "date": "2026-12-22T22:35+00:00",
-    "topic": "Disaster",
-    "others": []
-   },
-   {
-    "title": "Sharon Herrera rebaja casi cinco minutos su récord nacional de 21 km marcha",
-    "text": "La marchista costarricense mejoró su plusmarca en casi cinco minutos y consiguió el tercer lugar de la categoría sub-23 en Irlanda.",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/sharon-herrera-rebaja-casi-cinco-minutos-su-record-nacional-de-media-maraton-marcha",
-    "date": "2026-12-23T02:34+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Nueva York llega a 501 casos de sarampión mientras el brote nacional cobra su peor nivel en tres décadas",
-    "text": "Brote deja dos muertes estatales",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/22/nueva-york-llega-a-501-casos-de-sarampion-mientras-el-brote-nacional-cobra-su-peor-nivel-en-tres-decadas/",
-    "date": "2026-12-22T22:33+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Deuda estatal de ¢53.913 millones con Jupema pone en riesgo acceso a pensión de docentes que buscan jubilarse",
-    "text": "El incumplimiento en las cuotas patronales y estatales afecta a un régimen de pensiones con 114.192 afiliados y pueden afectar tanto el acceso oportuno a la jubilación como la gestión financiera de Jupema",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/economia/deuda-estatal-de-53913-millones-con-jupema-pone-en/ANTKAHBOSFEHHNDDXJA6BKIPRM/story/",
-    "date": "2026-12-23T07:00+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Al menos 48 muertos por dos deslizamientos de tierra en menos de una semana tras fuertes lluvias en Perú",
-    "text": "Ambos deslizamientos de tierra ocurrieron tras fuertes lluvias en la zona.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/al-menos-48-muertos-por-dos-deslizamientos-de-tierra-en-menos-de-una-semana-tras-fuertes-lluvias-en-peru/",
-    "date": "2026-12-23T01:35+00:00",
-    "topic": "Disaster",
-    "others": []
+    "url": "https://ticotimes.net/2026/12/23/diria-national-park-firebreaks-forest-firefighters",
+    "date": "2026-12-23T16:07+00:00",
+    "topic": "Climate and nature",
+    "others": [],
+    "place": "Guanacaste",
+    "lat": 10.5,
+    "lon": -85.4
    }
   ]
  }
