@@ -1,6 +1,6 @@
 {
  "world": {
-  "updated": "2026-12-22T21:28+00:00",
+  "updated": "2026-12-23T02:21+00:00",
   "outlets": [
    "Al Jazeera",
    "BBC News",
@@ -13,23 +13,54 @@
   ],
   "stories": [
    {
-    "title": "Iran warns of \"painful revenge\" after attacks in Iraq and Tehran",
-    "text": "Iran's top security official has vowed \"painful revenge\" on Tehran's \"enemies\" after attacks in Iraq and Tehran killed several Iranians.",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/iran-iraq-tehran-security-chief-painful-revenge-hasty-assassinations/",
-    "date": "2026-12-22T16:35+00:00",
+    "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+    "text": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-23T00:18+00:00",
     "topic": "Conflict",
     "others": [
      {
       "outlet": "Al Jazeera",
-      "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
-      "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss"
+      "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+      "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss"
      },
      {
-      "outlet": "New York Times",
-      "title": "Drone Strike in Iraq Kills Several Iranians",
-      "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html"
-     },
+      "outlet": "The Guardian",
+      "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+     }
+    ],
+    "place": "Russia",
+    "lat": 65.9,
+    "lon": 95.7
+   },
+   {
+    "title": "'No immediate plan' for new military action against Iran, Trump says after Eisenkot meeting",
+    "text": "Donald Trump has said he and Israeli Prime Minister Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
+    "outlet": "Sky News",
+    "url": "https://news.sky.com/story/no-immediate-plan-to-take-new-military-action-against-iran-trump-says-alongside-eisenkot-13626693",
+    "date": "2026-12-23T00:59+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "The Guardian",
+      "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+      "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
+     }
+    ],
+    "place": "Iran",
+    "lat": 32.5,
+    "lon": 54.5
+   },
+   {
+    "title": "Iran warns of \"painful revenge\" after attacks in Iraq and Tehran",
+    "text": "Iran's top security official has vowed \"painful revenge\" on Tehran's \"enemies\" after attacks in Iraq and Tehran killed several Iranians.",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/iran-iraq-tehran-security-chief-painful-revenge-hasty-assassinations/",
+    "date": "2026-12-22T13:27+00:00",
+    "topic": "Conflict",
+    "others": [
      {
       "outlet": "The Guardian",
       "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
@@ -41,27 +72,58 @@
     "lon": 54.5
    },
    {
-    "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-    "text": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-22T21:08+00:00",
+    "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+    "text": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
+    "outlet": "DW",
+    "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
+    "date": "2026-12-22T20:38+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Russia",
+    "lat": 65.9,
+    "lon": 95.7
+   },
+   {
+    "title": "US homeland security orders Somali refugees to leave country or be deported",
+    "text": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave The Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+    "date": "2026-12-23T00:55+00:00",
     "topic": "Humanitarian",
-    "others": [
-     {
-      "outlet": "Al Jazeera",
-      "title": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
-      "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss"
-     },
-     {
-      "outlet": "The Guardian",
-      "title": "‘Shameless self-dealing’: Democratic senators slam Trump’s move to take over Red Cross headquarters",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates"
-     }
-    ],
+    "others": [],
     "place": "United States",
     "lat": 39.9,
     "lon": -98.7
+   },
+   {
+    "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+    "text": "The State Department said the proposed sale would advance US foreign policy and national security goals.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
+    "date": "2026-12-22T22:36+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion",
+    "text": "The decision, years after an explosion that killed over 200 people, came despite sustained political pressure that has threatened to delay the investigation.",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
+    "date": "2026-12-22T13:26+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "BBC News",
+      "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
+      "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "place": "Lebanon",
+    "lat": 33.9,
+    "lon": 35.9
    },
    {
     "title": "Ukraine uses its own ballistic missile on Russia, Zelenskyy says",
@@ -70,16 +132,42 @@
     "url": "https://www.cbsnews.com/news/ukraine-russia-domestically-produced-ballistic-missile-strike-first-time/",
     "date": "2026-12-22T17:59+00:00",
     "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "BBC News",
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
-     }
-    ],
+    "others": [],
     "place": "Ukraine",
     "lat": 49.2,
     "lon": 31.3
+   }
+  ],
+  "briefs": [
+   {
+    "title": "Iran blames US for deadly drone strike in Iraq",
+    "text": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-22T12:47+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "New York Times",
+      "title": "Drone Strike in Iraq Kills Several Iranians",
+      "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html"
+     }
+    ],
+    "place": "Iran",
+    "lat": 32.5,
+    "lon": 54.5
+   },
+   {
+    "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+    "text": "Iran's IRGC says four Iranians have been killed in an attack in Iraq and warns the US will receive a 'harsh response'.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+    "date": "2026-12-23T00:00+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Iran",
+    "lat": 32.5,
+    "lon": 54.5
    },
    {
     "title": "Sen. Jack Reed summons Hegseth to testify about Iran war on Jan. 12",
@@ -106,50 +194,6 @@
     "lon": -98.7
    },
    {
-    "title": "Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion",
-    "text": "The decision, years after an explosion that killed over 200 people, came despite sustained political pressure that has threatened to delay the investigation.",
-    "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
-    "date": "2026-12-22T13:26+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "BBC News",
-      "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
-      "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "place": "Lebanon",
-    "lat": 33.9,
-    "lon": 35.9
-   },
-   {
-    "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-    "text": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
-    "outlet": "DW",
-    "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
-    "date": "2026-12-22T20:38+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Russia",
-    "lat": 65.9,
-    "lon": 95.7
-   },
-   {
-    "title": "Israel has not lifted Gaza aid blockade, says UN, as fifth child dies of hypothermia",
-    "text": "New government had appeared to soften Israel’s stance on supplies but top humanitarian envoy says nothing has changed The cold has killed a 12-day-old boy in Gaza, the fifth child to die from hypothermia there this winter, as a…",
-    "outlet": "The Guardian",
-    "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
-    "date": "2026-12-22T18:01+00:00",
-    "topic": "Humanitarian",
-    "others": [],
-    "place": "Israel",
-    "lat": 31.5,
-    "lon": 35
-   }
-  ],
-  "briefs": [
-   {
     "title": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
     "text": "Incoming armed services committee chair calls on Pentagon chief to testify on shifting war rationales, civilian harm.",
     "outlet": "Al Jazeera",
@@ -160,42 +204,6 @@
     "place": "Iran",
     "lat": 32.5,
     "lon": 54.5
-   },
-   {
-    "title": "Eisenkot to pivot from Iran regime change in meeting with Trump, official says",
-    "text": "Eisenkot will also ask Trump not to end U.S. military assistance to Israel, and extend it by five more years, an official from Eisenkot's office said.",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/",
-    "date": "2026-12-22T15:30+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Iran",
-    "lat": 32.5,
-    "lon": 54.5
-   },
-   {
-    "title": "Iran blames US for deadly drone strike in Iraq",
-    "text": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-22T12:47+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Iran",
-    "lat": 32.5,
-    "lon": 54.5
-   },
-   {
-    "title": "Millions of people in the US under risk of severe weather amid Christmas travel",
-    "text": "Inclement weather expected to continue moving east from Seattle, bringing snow, thunderstorms and flash flooding Hundreds of thousands of people in and around Seattle remained without power on Tuesday, a day after heavy rain and…",
-    "outlet": "The Guardian",
-    "url": "https://www.theguardian.com/us-news/2026/dec/22/christmas-travel-weather-storms",
-    "date": "2026-12-22T18:43+00:00",
-    "topic": "Disaster",
-    "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
    },
    {
     "title": "U.S. ramps up military activity near Cuba amid tensions with Havana",
@@ -222,33 +230,21 @@
     "lon": 54.5
    },
    {
-    "title": "What We Know About Iran’s Military Budget",
-    "text": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.",
+    "title": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
+    "text": "Dzhamaldin Pashaev has used his ships to help Moscow acquire weapons and technology from abroad, providing crucial supplies for the war against Ukraine.",
     "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
-    "date": "2026-12-22T08:46+00:00",
+    "url": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
+    "date": "2026-12-22T14:13+00:00",
     "topic": "Conflict",
     "others": [],
-    "place": "Iran",
-    "lat": 32.5,
-    "lon": 54.5
-   },
-   {
-    "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
-    "text": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
-    "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-    "date": "2026-12-22T08:46+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Iran",
-    "lat": 32.5,
-    "lon": 54.5
+    "place": "Russia",
+    "lat": 65.9,
+    "lon": 95.7
    }
   ]
  },
  "costa-rica": {
-  "updated": "2026-12-22T21:28+00:00",
+  "updated": "2026-12-23T02:21+00:00",
   "outlets": [
    "Delfino.cr",
    "El Observador",
@@ -258,50 +254,72 @@
   ],
   "stories": [
    {
-    "title": "Video | OIJ busca a dos motociclistas sospechosos de cometer dos homicidios en Alajuela",
-    "text": "La policía judicial no descarta que ambos crímenes estén relacionas con rencillas por asuntos de narcotráfico y disputas territoriales en barrios donde residían las víctimas.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/video-oij-busca-a-dos-motociclistas-sospechosos-de-cometer-dos-homicidios-en-alajuela/",
-    "date": "2026-12-22T18:14+00:00",
-    "topic": "Crime and justice",
+    "title": "Laura Fernández no irá a cena del Escudo de las Américas por vacaciones: este será su representante",
+    "text": "Laura Fernández no asistirá a la cena del Escudo de las Américas en Miami, prevista para el 29 de diciembre. Conozca quién representará al país.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/politica/laura-fernandez-no-ira-a-cena-del-escudo-de-las/QMYEYSYGQJCR7G3JU5PF6YSTPM/story/",
+    "date": "2026-12-23T00:06+00:00",
+    "topic": "Politics",
     "others": [
      {
-      "outlet": "La Nación",
-      "title": "Hombre sospechoso de dos homicidios fue detenido tras allanamiento en Siquirres",
-      "url": "https://www.nacion.com/sucesos/hombre-sospechoso-de-dos-homicidios-fue-detenido/WTTXPZGK3RHFHO6BMR4XFIASWQ/story/"
-     }
-    ],
-    "place": "Alajuela",
-    "lat": 10.02,
-    "lon": -84.21
-   },
-   {
-    "title": "Un agüizote y una fecha especial: Las historias de dos ganadores de ¢150 millones con el Gordo Navideño",
-    "text": "Compartirán premios con sus familias",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/22/un-aguizote-y-una-fecha-especial-las-historias-de-dos-ganadores-de-%c2%a2150-millones-con-el-gordo-navideno/",
-    "date": "2026-12-22T21:14+00:00",
-    "topic": "General",
-    "others": [
+      "outlet": "Delfino.cr",
+      "title": "Fernández delega en el embajador Douglas Soto la asistencia a reunión del Escudo de las Américas el 29 de diciembre",
+      "url": "https://delfino.cr/2026/12/fernandez-delega-en-el-embajador-douglas-soto-la-asistencia-a-renunion-del-escudo-de-las-americas-el-29-de-diciembre"
+     },
      {
       "outlet": "El Observador",
-      "title": "¡Millonarios antes de Navidad! Tres personas ganan ¢150 millones cada una con el Gordo Navideño",
-      "url": "https://observador.cr/millonarios-antes-de-navidad-tres-personas-ganan-150-millones-cada-una-con-el-gordo-navideno/"
+      "title": "Presidenta declina invitación a cena del Escudo de las Américas por vacaciones familiares en el extranjero",
+      "url": "https://observador.cr/presidenta-declina-invitacion-a-cena-del-escudo-de-las-americas-por-vacaciones-familiares-en-el-extranjero/"
      }
     ]
    },
    {
-    "title": "Colegio de Microbiólogos llama a donar sangre durante las fiestas de fin de año",
-    "text": "El ente gremial recordó que la demanda hospitalaria de sangre se mantiene durante todo el año y advirtió que el aumento de accidentes en esta época podría elevar la necesidad de unidades.",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/colegio-de-microbiologos-llama-a-donar-sangre-durante-las-fiestas-de-fin-de-ano",
-    "date": "2026-12-22T16:27+00:00",
-    "topic": "Health",
+    "title": "¡Millonarios antes de Navidad! Tres personas ganan ¢150 millones cada una con el Gordo Navideño",
+    "text": "Se trata de dos mujeres y un hombre, de entre 55 y 60 años.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/millonarios-antes-de-navidad-tres-personas-ganan-150-millones-cada-una-con-el-gordo-navideno/",
+    "date": "2026-12-22T21:30+00:00",
+    "topic": "General",
     "others": [
      {
+      "outlet": "Monumental",
+      "title": "Un agüizote y una fecha especial: Las historias de dos ganadores de ¢150 millones con el Gordo Navideño",
+      "url": "https://www.monumental.co.cr/2026/12/22/un-aguizote-y-una-fecha-especial-las-historias-de-dos-ganadores-de-%c2%a2150-millones-con-el-gordo-navideno/"
+     },
+     {
       "outlet": "La Nación",
-      "title": "Hospital del Trauma necesita donantes de sangre para atender accidentes en fin de año: conozca cuándo y dónde donar",
-      "url": "https://www.nacion.com/el-pais/hospital-del-trauma-necesita-donantes-de-sangre/KN44WYRWKVAFLNP3X27X4DDZTE/story/"
+      "title": "Tres ganadores del Gordo navideño cobraron ¢150 millones cada uno, dos de ellos viajaron desde lejos para reclamar el premio",
+      "url": "https://www.nacion.com/el-pais/tres-ganadores-del-gordo-navideno-cobraron-150/5BIWZRP6NRHYRIVLVXHSK5XXZU/story/"
+     }
+    ]
+   },
+   {
+    "title": "Clint Eastwood, gigante de Hollywood, muere a los 96 años",
+    "text": "Eastwood contaba con más de 100 películas en su haber, algunas obtuvieron los máximos galardones.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/clint-eastwood-gigante-de-hollywood-muere-a-los-96-anos/",
+    "date": "2026-12-23T02:21+00:00",
+    "topic": "General",
+    "others": [
+     {
+      "outlet": "Monumental",
+      "title": "Murió Clint Eastwood a los 96 años: el actor y director de Hollywood que marcó seis décadas de cine",
+      "url": "https://www.monumental.co.cr/2026/12/22/murio-clint-eastwood-a-los-96-anos-el-actor-y-director-de-hollywood-que-marco-seis-decadas-de-cine/"
+     }
+    ]
+   },
+   {
+    "title": "Celso Gamboa pide por tercera vez aplazar su juicio en Texas",
+    "text": "El abogado del exmagistrado alega que investigar en Costa Rica resultó más difícil de lo previsto; la Fiscalía estadounidense no se opone y el juez deberá decidir si mantiene el juicio para el 8 de febrero",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/celso-gamboa-pide-por-tercera-vez-aplazar-su-juicio-en-texas",
+    "date": "2026-12-22T22:26+00:00",
+    "topic": "Crime and justice",
+    "others": [
+     {
+      "outlet": "Monumental",
+      "title": "Defensa de Celso Gamboa solicita por tercera vez aplazar juicio por narcotráfico en Estados Unidos",
+      "url": "https://www.monumental.co.cr/2026/12/22/defensa-de-celso-gamboa-solicita-por-tercera-vez-aplazar-juicio-por-narcotrafico-en-estados-unidos/"
      }
     ]
    },
@@ -321,120 +339,111 @@
     ]
    },
    {
-    "title": "Celso Gamboa pide por tercera vez aplazar su juicio en Texas",
-    "text": "El abogado del exmagistrado alega que investigar en Costa Rica resultó más difícil de lo previsto; la Fiscalía estadounidense no se opone y el juez deberá decidir si mantiene el juicio para el 8 de febrero",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/celso-gamboa-pide-por-tercera-vez-aplazar-su-juicio-en-texas",
-    "date": "2026-12-22T18:37+00:00",
-    "topic": "Crime and justice",
-    "others": []
-   },
-   {
-    "title": "Fernández delega en el embajador Douglas Soto la asistencia a renunión del Escudo de las Américas el 29 de diciembre",
-    "text": "El diplomático representará a Costa Rica el 29 de diciembre en el encuentro que se realizará en Florida. La mandataria estará fuera del país por vacaciones.",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/fernandez-delega-en-el-embajador-douglas-soto-la-asistencia-a-renunion-del-escudo-de-las-americas-el-29-de-diciembre",
-    "date": "2026-12-22T21:13+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "¿Dónde acudir si necesita atención médica durante Navidad y Año Nuevo? Estas son las medidas de la CCSS",
-    "text": "Las fiestas de fin de año son las fechas de mayor presión para los servicios de salud.",
+    "title": "Al menos 48 muertos por dos deslizamientos de tierra en menos de una semana tras fuertes lluvias en Perú",
+    "text": "Ambos deslizamientos de tierra ocurrieron tras fuertes lluvias en la zona.",
     "outlet": "El Observador",
-    "url": "https://observador.cr/donde-acudir-si-necesita-atencion-medica-durante-navidad-y-ano-nuevo-estas-son-las-medidas-de-la-ccss/",
-    "date": "2026-12-22T17:13+00:00",
-    "topic": "Health",
+    "url": "https://observador.cr/al-menos-48-muertos-por-dos-deslizamientos-de-tierra-en-menos-de-una-semana-tras-fuertes-lluvias-en-peru/",
+    "date": "2026-12-23T01:35+00:00",
+    "topic": "Disaster",
     "others": []
    },
    {
-    "title": "Air Conditioning Is for Wimps in Costa Rica’s December Heat",
-    "text": "Costa Rica’s December heat feels like March this year. One longtime resident takes it on with a single fan and no air conditioning.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/22/costa-rica-december-heat-fan-no-air-conditioning",
-    "date": "2026-12-22T20:04+00:00",
-    "topic": "General",
+    "title": "El océano frente a California alcanza temperaturas récord y eleva el riesgo de tormentas, inundaciones y fuertes vientos",
+    "text": "Mar cálido intensificaría temporales invernales",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/22/el-oceano-frente-a-california-alcanza-temperaturas-record-y-eleva-el-riesgo-de-tormentas-inundaciones-y-fuertes-vientos/",
+    "date": "2026-12-22T22:35+00:00",
+    "topic": "Disaster",
+    "others": []
+   },
+   {
+    "title": "‘The New York Times’ diagnostica deterioro democrático de Costa Rica a manos de líderes de derecha",
+    "text": "Reconocido medio estadounidense reseña que la ‘sensación de distinción’ que históricamente rodeó a Costa Rica parece ‘estar disolviéndose progresivamente’, mientras líderes de derecha han intentado debilitar a jueces, fiscales y…",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/el-pais/ny-times-diagnostica-deterioro-democratico-de/KKMYVL5H4JBYHF3G76WD6VHTXQ/story/",
+    "date": "2026-12-22T23:55+00:00",
+    "topic": "Crime and justice",
     "others": []
    }
   ],
   "briefs": [
    {
-    "title": "Juan Diego González, alcalde de San Carlos, veta respaldo a regidora insultada por Chaves: ocho regidores se le enfrentan",
-    "text": "El alcalde de Alajuela, Juan Diego González, exliberacionista adherido al PPSO, vetó el acuerdo de respaldo a la regidora Patricia Guillén, a quien Rodrigo Chaves increpó por manifestar su oposición a un nuevo relleno sanitario.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/politica/juan-diego-gonzalez-alcalde-de-san-carlos-veta/RUQLSCMKYRH5ZDEPX4SD4WADLY/story/",
-    "date": "2026-12-22T19:56+00:00",
+    "title": "Nueva York llega a 501 casos de sarampión mientras el brote nacional cobra su peor nivel en tres décadas",
+    "text": "Brote deja dos muertes estatales",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/22/nueva-york-llega-a-501-casos-de-sarampion-mientras-el-brote-nacional-cobra-su-peor-nivel-en-tres-decadas/",
+    "date": "2026-12-22T22:33+00:00",
     "topic": "General",
-    "others": [],
-    "place": "San Carlos",
-    "lat": 10.33,
-    "lon": -84.43
+    "others": []
    },
    {
-    "title": "Dirección Financiera de la Municipalidad de San José recomienda no asumir préstamo de $25 millones del BID",
-    "text": "El préstamo busca revitalizar el centro histórico de San José con mejoras en aceras, parques y otros espacios públicos. La Dirección Financiera proyecta déficits en 12 de 15 años incluso en el escenario más favorable.",
+    "title": "Toucan Rescue Ranch supera los 720 ingresos de fauna silvestre en 2026 y llama a la prevención",
+    "text": "El centro de rescate registró más casos que en todo 2025 antes de cerrar el año, en un contexto marcado por colisiones, tenencia ilegal y pérdida de hábitat.",
     "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/direccion-financiera-de-la-municipalidad-de-san-jose-recomienda-no-asumir-prestamo-de-25-millones-del-bid",
-    "date": "2026-12-22T20:47+00:00",
+    "url": "https://delfino.cr/2026/12/toucan-rescue-ranch-supera-los-720-ingresos-de-fauna-silvestre-en-2026-y-llama-a-la-prevencion",
+    "date": "2026-12-23T01:16+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "Pandora regresa a Costa Rica junto a Grupo Luxury Distribution, su nuevo franquiciado oficial",
+    "text": "Con un portafolio más amplio, las colecciones más recientes y un concepto de tienda renovado, la marca abrirá tres boutiques en diciembre de 2026 como el primer paso de su plan de crecimiento en el país.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/revista-perfil/pandora-regresa-a-costa-rica-junto-a-grupo-luxury/TS6PKGN25FGLTLJKXPVJVPVSNU/story/",
+    "date": "2026-12-23T00:36+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "Costa Rica Deported 137 People on Charter Flights in 2026",
+    "text": "Costa Rica deported 13 Colombians and Ecuadorians on its sixth and last charter flight of 2026, bringing the year's total to 137, migration police say.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2026/12/22/costa-rica-deportation-charter-flights-2026-total",
+    "date": "2026-12-23T00:31+00:00",
+    "topic": "Crime and justice",
+    "others": []
+   },
+   {
+    "title": "Fiestas de Zapote: conozca los detalles de fechas, horarios y todo lo que podrá encontrar",
+    "text": "Alexandra Vargas, presidenta de la Comisión de Festejos Populares afirmó que ya cuentan con todos los permisos sanitarios para dar inicio a la tradicionales fiestas",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/el-pais/fiestas-de-zapote-conozca-los-detalles-de-fechas/YIOUCERGKNHPBP4Y7D6QKEKMCQ/story/",
+    "date": "2026-12-22T23:39+00:00",
+    "topic": "Politics",
+    "others": []
+   },
+   {
+    "title": "Lionel Messi estará en Costa Rica el 16 de febrero ¿en qué estadio se jugará el partido?",
+    "text": "Concacaf dio a conocer las fechas de los partidos de la Liga de Campeones",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/lionel-messi-estara-en-costa-rica-el-16-de-febrero-en-que-estadio-se-jugara-el-partido/",
+    "date": "2026-12-22T22:37+00:00",
+    "topic": "Politics",
+    "others": []
+   },
+   {
+    "title": "Video | OIJ busca a dos motociclistas sospechosos de cometer dos homicidios en Alajuela",
+    "text": "La policía judicial no descarta que ambos crímenes estén relacionas con rencillas por asuntos de narcotráfico y disputas territoriales en barrios donde residían las víctimas.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/video-oij-busca-a-dos-motociclistas-sospechosos-de-cometer-dos-homicidios-en-alajuela/",
+    "date": "2026-12-22T18:14+00:00",
+    "topic": "Crime and justice",
+    "others": [],
+    "place": "Alajuela",
+    "lat": 10.02,
+    "lon": -84.21
+   },
+   {
+    "title": "San José to Host Free Christmas Day Concerts at La Sabana",
+    "text": "Free Christmas Day concerts at La Sabana start at 2:30 p.m. on December 25 in San José. See the lineup, parade times and full weekend schedule.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2026/12/22/free-christmas-day-concerts-la-sabana-2026",
+    "date": "2026-12-22T21:15+00:00",
     "topic": "General",
     "others": [],
     "place": "San José",
     "lat": 9.93,
     "lon": -84.08
-   },
-   {
-    "title": "Cinco feriados del 2027 caen sábado y domingo: ¿sabe cuáles son los de pago obligatorio?",
-    "text": "Costa Rica tiene 12 conmemoraciones durante el año; 9 feriados son de pago obligatorio",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/cinco-feriados-del-2027-caen-sabado-y-domingo-sabe-cuales-son-los-de-pago-obligatorio/",
-    "date": "2026-12-22T20:25+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Christmas Tides Could Flood Costa Rica’s Pacific Coast",
-    "text": "Pacific tides in Costa Rica could reach 3.45 meters from Dec. 24 to 28, peaking around 4 a.m. Dec. 26. Here is where flooding is most likely.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/22/costa-rica-pacific-high-tides-christmas-2026",
-    "date": "2026-12-22T14:23+00:00",
-    "topic": "Disaster",
-    "others": []
-   },
-   {
-    "title": "Así fue como la célebre actriz chilena Paulina García abordó la película costarricense ‘Amor es el monstruo’",
-    "text": "La distopía llena de suspenso de Neto Villalobos sigue en salas de cine con su historia filmada en el sur del país y sus personajes llenos de dudas. Esto dice su protagonista.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/ancora/asi-fue-como-la-celebre-actriz-chilena-paulina/FSS2IC2JFNAA7P6SECXUH6NY7E/story/",
-    "date": "2026-12-22T19:50+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Costa Rica’s Democracy Faces a Stress Test – New York Times Reports",
-    "text": "The New York Times says Costa Rica democracy is under strain. Here is what is behind the clash over courts, press and power.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/22/costa-rica-democracy-stress-test-new-york-times",
-    "date": "2026-12-22T18:05+00:00",
-    "topic": "Crime and justice",
-    "others": []
-   },
-   {
-    "title": "Temblor en Costa Rica este 22 de diciembre: hora, magnitud y epicentro",
-    "text": "Un temblor de magnitud preliminar de 3,9 se registró este martes 22 de diciembre en Costa Rica. Conozca la hora, la profundidad y la ubicación del epicentro.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/sucesos/temblor-en-costa-rica-este-22-de-diciembre-hora/ERLU4ZXRYZBQRICBEPCORBQTEU/story/",
-    "date": "2026-12-22T19:39+00:00",
-    "topic": "Disaster",
-    "others": []
-   },
-   {
-    "title": "Intereses de tarjetas de crédito rozan el máximo permitido mientras aumenta la deuda con atrasos",
-    "text": "Circulan 3,3 millones de tarjetas",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/22/intereses-de-tarjetas-de-credito-rozan-el-maximo-permitido-mientras-aumenta-la-deuda-con-atrasos/",
-    "date": "2026-12-22T19:37+00:00",
-    "topic": "General",
-    "others": []
    }
   ]
  }
