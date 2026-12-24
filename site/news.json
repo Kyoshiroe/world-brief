@@ -1,6 +1,6 @@
 {
  "world": {
-  "updated": "2026-12-24T08:52+00:00",
+  "updated": "2026-12-24T17:16+00:00",
   "outlets": [
    "Al Jazeera",
    "BBC News",
@@ -9,32 +9,26 @@
    "NPR",
    "New York Times",
    "Sky News",
-   "The Guardian",
-   "UN News"
+   "The Guardian"
   ],
   "stories": [
    {
-    "title": "SpaceX offers new details on why it restricted Starlink in Ukraine",
-    "text": "Elon Musk's company's statement is the latest in a series of contradictory explanations from SpaceX and the Trump administration about why Ukraine lost full access to the vital communications network.",
+    "title": "Ukraine and Russia accuse each other of violating holiday truce",
+    "text": "Russia and Ukraine agreed to a U.S.-brokered series of three 48-hour ceasefires over the Catholic and Orthodox Christmas and New Year period.",
     "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/",
-    "date": "2026-12-24T05:02+00:00",
+    "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
+    "date": "2026-12-24T15:27+00:00",
     "topic": "Conflict",
     "others": [
      {
-      "outlet": "BBC News",
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "outlet": "Al Jazeera",
-      "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-      "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss"
+      "outlet": "NPR",
+      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
      },
      {
       "outlet": "The Guardian",
-      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-      "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
+      "title": "Zelenskyy and European leaders call for ceasefire extension as Ukraine and Russia accuse each other of violations",
+      "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
      }
     ],
     "place": "Ukraine",
@@ -42,22 +36,40 @@
     "lon": 31.3
    },
    {
-    "title": "Two-day Ukraine-Russia ceasefire begins - as both sides warn they will 'respond' to violations",
-    "text": "A two-day ceasefire between Russia and Ukraine has begun, with both sides warning they would \"respond\" if the other side violated the terms.",
-    "outlet": "Sky News",
-    "url": "https://news.sky.com/story/two-day-ukraine-russia-ceasefire-begins-as-both-sides-warn-they-will-respond-to-violations-13627170",
-    "date": "2026-12-24T05:45+00:00",
+    "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+    "text": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-24T15:31+00:00",
     "topic": "Conflict",
     "others": [
      {
-      "outlet": "DW",
-      "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-      "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf"
+      "outlet": "NPR",
+      "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+      "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
      },
      {
-      "outlet": "Al Jazeera",
-      "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss"
+      "outlet": "New York Times",
+      "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
+      "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html"
+     }
+    ],
+    "place": "Pakistan",
+    "lat": 29.9,
+    "lon": 69.2
+   },
+   {
+    "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+    "text": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-24T12:52+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "CBS News",
+      "title": "SpaceX offers new details on why it restricted Starlink in Ukraine",
+      "url": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/"
      }
     ],
     "place": "Ukraine",
@@ -65,27 +77,22 @@
     "lon": 31.3
    },
    {
-    "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-    "text": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
-    "outlet": "NPR",
-    "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-    "date": "2026-12-23T15:26+00:00",
+    "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+    "text": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
+    "outlet": "DW",
+    "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
+    "date": "2026-12-23T22:56+00:00",
     "topic": "Conflict",
     "others": [
      {
-      "outlet": "BBC News",
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "outlet": "The Guardian",
-      "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-      "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran"
+      "outlet": "Sky News",
+      "title": "Two-day Ukraine-Russia ceasefire begins - as both sides warn they will 'respond' to violations",
+      "url": "https://news.sky.com/story/two-day-ukraine-russia-ceasefire-begins-as-both-sides-warn-they-will-respond-to-violations-13627170"
      }
     ],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
+    "place": "Russia",
+    "lat": 65.9,
+    "lon": 95.7
    },
    {
     "title": "Russian missiles slam Ukraine before Christmas ceasefire",
@@ -94,165 +101,66 @@
     "url": "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/",
     "date": "2026-12-24T01:21+00:00",
     "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "The Guardian",
-      "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
-      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
-     }
-    ],
-    "place": "Russia",
-    "lat": 65.9,
-    "lon": 95.7
-   },
-   {
-    "title": "U.S. and China agree to extend their trade truce for 6 months until July",
-    "text": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter…",
-    "outlet": "NPR",
-    "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-    "date": "2026-12-24T06:33+00:00",
-    "topic": "Economy",
-    "others": [
-     {
-      "outlet": "BBC News",
-      "title": "US and China agree to extend trade truce by six months",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "outlet": "Al Jazeera",
-      "title": "US and China extend trade truce by 6 months",
-      "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss"
-     },
-     {
-      "outlet": "The Guardian",
-      "title": "US and China agree to extend trade truce for another six months",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce"
-     }
-    ],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "UK calls for release of Jimmy Lai after pro-democracy activist 'taken to hospital in Hong Kong'",
-    "text": "Pro-democracy activist Jimmy Lai, who is serving a 20-year prison sentence in Hong Kong, has been taken to hospital, according to the Financial Times.",
-    "outlet": "Sky News",
-    "url": "https://news.sky.com/story/uk-calls-for-release-of-jimmy-lai-after-pro-democracy-activist-taken-to-hospital-in-hong-kong-13626962",
-    "date": "2026-12-23T14:35+00:00",
-    "topic": "Health",
-    "others": [
-     {
-      "outlet": "The Guardian",
-      "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
-      "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital"
-     },
-     {
-      "outlet": "New York Times",
-      "title": "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
-      "url": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html"
-     },
-     {
-      "outlet": "BBC News",
-      "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "place": "United Kingdom",
-    "lat": 53.8,
-    "lon": -2.6
-   },
-   {
-    "title": "Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin’s Sights",
-    "text": "The presence of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.",
-    "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
-    "date": "2026-12-23T14:32+00:00",
-    "topic": "Conflict",
     "others": [],
     "place": "Russia",
     "lat": 65.9,
     "lon": 95.7
    },
    {
-    "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
-    "text": "Prime Minister Gadi Eisenkot’s first face-to-face talks with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.",
+    "title": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
+    "text": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland.",
     "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
-    "date": "2026-12-24T02:24+00:00",
-    "topic": "Conflict",
+    "url": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
+    "date": "2026-12-24T13:11+00:00",
+    "topic": "Politics",
     "others": [
      {
-      "outlet": "CBS News",
-      "title": "Eisenkot holds first face-to-face meeting with Trump",
-      "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
+      "outlet": "BBC News",
+      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
+      "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home"
      }
     ],
-    "place": "Israel",
-    "lat": 31.5,
-    "lon": 35
-   }
-  ],
-  "briefs": [
+    "place": "Bangladesh",
+    "lat": 23.8,
+    "lon": 90.3
+   },
    {
     "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
     "text": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali immigrants…",
     "outlet": "The Guardian",
     "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-    "date": "2026-12-24T01:12+00:00",
+    "date": "2026-12-23T20:55+00:00",
     "topic": "Humanitarian",
-    "others": [
-     {
-      "outlet": "Al Jazeera",
-      "title": "US judge halts Trump administration’s bid to expel Somali refugees",
-      "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss"
-     }
-    ],
+    "others": [],
     "place": "United States",
     "lat": 39.9,
     "lon": -98.7
    },
    {
-    "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-    "text": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-24T08:44+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Ukraine",
-    "lat": 49.2,
-    "lon": 31.3
-   },
-   {
-    "title": "What’s an FP-7, Ukraine’s first indigenously produced ballistic missile?",
-    "text": "President Zelenskyy lauds Ukraine's FP-7 missile success as a pivotal advancement in the nation's defence capabilities.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
-    "date": "2026-12-24T08:25+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Ukraine",
-    "lat": 49.2,
-    "lon": 31.3
-   },
-   {
-    "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-    "text": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-24T01:46+00:00",
+    "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
+    "text": "Tens of thousands of flights delayed amid heavy rain in north-east and blizzard-like conditions in midwest Holiday travelers in the central and eastern US woke up to a stormy Christmas Eve a day after flight delays piled up…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
+    "date": "2026-12-24T16:56+00:00",
     "topic": "Disaster",
     "others": [],
     "place": "United States",
     "lat": 39.9,
     "lon": -98.7
-   },
+   }
+  ],
+  "briefs": [
    {
-    "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
-    "text": "At least 20 civilians were reportedly killed and more than 70 injured across Ukraine over the past day, as large-scale attacks hit the cities of Kyiv and Zaporizhzhia and hostilities continued in front-line areas, the UN aid…",
-    "outlet": "UN News",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1169066",
-    "date": "2026-12-23T12:00+00:00",
+    "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+    "text": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-24T17:14+00:00",
     "topic": "Conflict",
     "others": [],
     "place": "Ukraine",
@@ -260,36 +168,84 @@
     "lon": 31.3
    },
    {
-    "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
-    "text": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
+    "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+    "text": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
     "outlet": "NPR",
-    "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
-    "date": "2026-12-23T12:14+00:00",
+    "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+    "date": "2026-12-24T11:30+00:00",
     "topic": "Conflict",
     "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
+    "place": "Ukraine",
+    "lat": 49.2,
+    "lon": 31.3
    },
    {
-    "title": "American, Cuban exiles held in Havana amid U.S.-Cuba tension",
-    "text": "An American citizen and five legal U.S. residents attempted to land a speedboat on the coast of Cuba in February, Cuban authorities said. They have been detained since.",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/cuba-american-exiles-detained-havana-prison/",
-    "date": "2026-12-23T22:09+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "US homeland security orders Somali refugees to leave country or be deported",
-    "text": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave The Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation.",
+    "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
+    "text": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from drones Zelenskyy calls for two-week Christmas ceasefire Ukraine received the bodies of 251 slain…",
     "outlet": "The Guardian",
-    "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
-    "date": "2026-12-23T00:55+00:00",
-    "topic": "Humanitarian",
+    "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+    "date": "2026-12-24T14:06+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Russia",
+    "lat": 65.9,
+    "lon": 95.7
+   },
+   {
+    "title": "Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war",
+    "text": "NPR's Leila Fadel speaks with Nobel Peace Prize laureate Oleksandra Matviichuk about how Ukrainians are marking another Christmas under Russia's full-scale invasion.",
+    "outlet": "NPR",
+    "url": "https://www.npr.org/2026/12/24/nx-s1-6089999/nobel-peace-prize-laureate-discusses-christmas-in-ukraine-amid-ongoing-war",
+    "date": "2026-12-24T09:46+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Ukraine",
+    "lat": 49.2,
+    "lon": 31.3
+   },
+   {
+    "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+    "text": "The 48-hour Christmas pause began hours after Russian attacks killed at least 20 people across Ukraine.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
+    "date": "2026-12-24T10:34+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Russia",
+    "lat": 65.9,
+    "lon": 95.7
+   },
+   {
+    "title": "Turkiye begins transfer of Russian S-400 missile systems",
+    "text": "Ankara says the process of lifting US sanctions can take place once the transfer is completed.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
+    "date": "2026-12-24T11:43+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Russia",
+    "lat": 65.9,
+    "lon": 95.7
+   },
+   {
+    "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+    "text": "SpaceX defends Starlink limits in Ukraine, saying its use for military drone operations are against peaceful use policy.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
+    "date": "2026-12-24T14:36+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Ukraine",
+    "lat": 49.2,
+    "lon": 31.3
+   },
+   {
+    "title": "The American Executive Behind Crave, Canada’s ‘Heated Rivalry’ Streamer",
+    "text": "Sean Cohan, a Brooklyn-born media executive, is betting that bold productions and Canadian pride can carry Crave through trade and streaming wars.",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/2026/12/24/world/canada/canada-tv-streaming-crave-heated-rivalry.html",
+    "date": "2026-12-24T10:00+00:00",
+    "topic": "Conflict",
     "others": [],
     "place": "United States",
     "lat": 39.9,
@@ -298,173 +254,166 @@
   ]
  },
  "costa-rica": {
-  "updated": "2026-12-24T08:52+00:00",
+  "updated": "2026-12-24T17:16+00:00",
   "outlets": [
    "Delfino.cr",
-   "El Observador",
    "La Nación",
    "Monumental",
    "The Tico Times"
   ],
   "stories": [
    {
-    "title": "Tres presidentes ya confirmaron asistencia a cena del Escudo de las Américas a la que no irá Laura Fernández",
-    "text": "La Casa Blanca invitó a 14 Jefes de Estado; Donald Trump estará presente en el evento",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/que-se-sabe-de-la-cena-del-escudo-de-las-americas-a-la-que-declino-asistir-laura-fernandez/",
-    "date": "2026-12-24T00:25+00:00",
+    "title": "El presidente de la Autoridad Palestina prometió a Macron que habrá elecciones en 2027 y abrió la puerta a adelantarlas",
+    "text": "Abbas promete elecciones para 2027",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/24/el-presidente-de-la-autoridad-palestina-prometio-a-macron-que-habra-elecciones-en-2027-y-abrio-la-puerta-a-adelantarlas/",
+    "date": "2026-12-24T14:57+00:00",
     "topic": "Politics",
-    "others": [
-     {
-      "outlet": "Delfino.cr",
-      "title": "Fernández delega en el embajador Douglas Soto la asistencia a reunión del Escudo de las Américas el 29 de diciembre",
-      "url": "https://delfino.cr/2026/12/fernandez-delega-en-el-embajador-douglas-soto-la-asistencia-a-renunion-del-escudo-de-las-americas-el-29-de-diciembre"
-     }
-    ]
-   },
-   {
-    "title": "Superluna ilumina el cielo de Costa Rica este miércoles: estará a 356.740 kilómetros de la Tierra",
-    "text": "La Luna alcanzará su fase llena a las 7:28 p. m. de este miércoles",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/superluna-ilumina-el-cielo-de-costa-rica-este-miercoles-estara-a-356-740-kilometros-de-la-tierra/",
-    "date": "2026-12-24T01:06+00:00",
-    "topic": "General",
-    "others": [
-     {
-      "outlet": "La Nación",
-      "title": "La superluna más cercana a la Tierra del año ocurrirá entre este miércoles y la madrugada del jueves",
-      "url": "https://www.nacion.com/ciencia/la-superluna-mas-cercana-a-la-tierra-del-ano/WCI3N5Z6QBF4DH6FKFMOYL4QS4/story/"
-     }
-    ]
-   },
-   {
-    "title": "\"Pecho de Rata\" pide otra prórroga en Texas para negociar un acuerdo de culpabilidad",
-    "text": "El abogado de Edwin López Vega solicitó 90 días más para revisar y discutir con su cliente la propuesta de la Fiscalía estadounidense, que no se opone al aplazamiento; la moción se presentó cinco días después de vencido el plazo",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/pecho-de-rata-pide-otra-prorroga-en-texas-para-negociar-un-acuerdo-de-culpabilidad",
-    "date": "2026-12-24T01:01+00:00",
-    "topic": "Crime and justice",
     "others": []
    },
    {
-    "title": "OIJ pide colaboración para identificar a sospechosos de dos homicidios en Alajuela",
-    "text": "La Delegación Regional de Alajuela del OIJ solicita la colaboración de la ciudadanía para identificar a los sospechosos de dos homicidios ocurridos en la provincia: uno en mayo y otro en octubre.",
+    "title": "CONAFLU rechaza reautorización del clorotalonil y advierte sobre vigilancia del agua potable",
+    "text": "La confederación de acueductos comunales pidió dejar sin efecto el decreto que permite el uso temporal del plaguicida en ocho cantones bananeros.",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/conaflu-rechaza-reautorizacion-del-clorotalonil-y-advierte-sobre-vigilancia-del-agua-potable",
+    "date": "2026-12-24T16:30+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "Hallan a dos hombres asesinados a balazos en dos distintos puntos de Puntarenas: uno tenía heridas en el rostro",
+    "text": "El OIJ investiga el hallazgo de dos hombres asesinados a balazos en Quepos y Puntarenas. Ninguna de las víctimas ha sido identificada.",
     "outlet": "La Nación",
-    "url": "https://www.nacion.com/sucesos/oij-pide-colaboracion-para-identificar-a/27GUWGCG2FGHRASMDH47CDFPKU/story/",
-    "date": "2026-12-23T20:38+00:00",
+    "url": "https://www.nacion.com/sucesos/hallan-a-dos-hombres-asesinados-a-balazos-en-dos/KR5MSLZVTNHOXBC2IQYK3HYXJI/story/",
+    "date": "2026-12-24T15:27+00:00",
     "topic": "Crime and justice",
     "others": [],
-    "place": "Alajuela",
-    "lat": 10.02,
-    "lon": -84.21
+    "place": "Puntarenas",
+    "lat": 9.98,
+    "lon": -84.83
    },
    {
-    "title": "¿Cómo afectan los excesos navideños los riñones? Especialista advierte sobre consumo de carnes y embutidos",
-    "text": "Cuando existe un consumo excesivo de proteínas durante un período prolongado, los riñones deben realizar un mayor esfuerzo.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/como-afectan-los-excesos-navidenos-los-rinones-especialista-advierte-sobre-consumo-de-carnes-y-embutidos-2/",
-    "date": "2026-12-24T06:06+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Dengue golpea a los niños: hospitalizaciones de menores de 15 años ya superan las de todo el 2025",
-    "text": "De los 122 egresos hospitalarios por dengue, más de la mitad correspondió a niños y adolescentes de entre cinco y 14 años.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/dengue-golpea-a-los-ninos-hospitalizaciones-de-menores-de-15-anos-ya-superan-las-de-todo-el-2025/",
-    "date": "2026-12-24T06:01+00:00",
+    "title": "Murió a los 40 años Paola Guillén, la paciente con anemia aplásica que consiguió mejorar la atención en el Hospital San Juan de Dios",
+    "text": "Paola Guillén murió a los 40 años. Su lucha por mejorar la atención de pacientes que necesitan transfusiones consiguió cambios en el San Juan de Dios.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/el-pais/murio-a-los-40-anos-paola-guillen-la-paciente-con/C3JGW4PGBNHAPBLBGGPW6QC7DE/story/",
+    "date": "2026-12-24T17:05+00:00",
     "topic": "Health",
     "others": []
    },
    {
-    "title": "Costa Rica Sets 2027 Luxury Home Tax Limit and Payment Is Due Jan. 15",
-    "text": "Costa Rica's luxury home tax 2027 limit is 144 million colones. See who owes it, how it is calculated and what to do by January 15.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/23/costa-rica-luxury-home-tax-2027-brackets",
-    "date": "2026-12-24T03:00+00:00",
+    "title": "MEIC inicia inspecciones en farmacias de todo el país para verificar reducción en precios de medicamentos",
+    "text": "Consumidores pueden denunciar incumplimientos",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/24/meic-inicia-inspecciones-en-farmacias-de-todo-el-pais-para-verificar-reduccion-en-precios-de-medicamentos/",
+    "date": "2026-12-24T16:04+00:00",
+    "topic": "Economy",
+    "others": []
+   },
+   {
+    "title": "Una sola salud y resistencia antimicrobiana",
+    "text": "Cuando Firulais se sube a la cama, ¿qué más compartimos?",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/una-sola-salud-y-resistencia-antimicrobiana",
+    "date": "2026-12-24T13:02+00:00",
+    "topic": "Health",
+    "others": []
+   },
+   {
+    "title": "¡Todo listo para los Toros del 6! Una temporada llena de humor y entretenimiento que viene con premios millonarios",
+    "text": "Premios para los televidentes",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/24/todo-listo-para-los-toros-del-6-una-temporada-llena-de-humor-y-entretenimiento-que-viene-con-premios-millonarios/",
+    "date": "2026-12-24T15:37+00:00",
     "topic": "General",
     "others": []
    },
    {
-    "title": "Lo que debe saber para Navidad y Año Nuevo: pago de pensiones, multas, horarios y otros cambios",
-    "text": "Navidad y Año Nuevo traerán cambios en pagos, multas, trenes, citas médicas y horarios comerciales. Consulte las fechas y medidas para fin de año.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/el-pais/lo-que-debe-saber-para-navidad-y-ano-nuevo-pago-de/KTCBJWCOWZCJLEJWQR7MGCJJCY/story/",
-    "date": "2026-12-24T02:49+00:00",
-    "topic": "General",
+    "title": "Costa Rican Beans Show Promise in Early Colorectal Cancer Research",
+    "text": "Costa Rican beans encouraged helpful gut bacteria in rats, a UCR study found. What it means for colorectal cancer research and what it does not prove.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2026/12/24/costa-rican-beans-colorectal-cancer-ucr-study",
+    "date": "2026-12-24T12:40+00:00",
+    "topic": "Health",
     "others": []
    }
   ],
   "briefs": [
    {
-    "title": "Abogado Randall Chuken enfrenta denuncia por presunto lavado de dinero en Panamá, según medios locales",
-    "text": "El abogado rechazó los señalamientos y aseguró que nunca ha enfrentado un proceso penal en Costa Rica.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/abogado-randall-chuken-enfrenta-denuncia-por-presunto-lavado-de-dinero-en-panama-segun-medios-locales/",
-    "date": "2026-12-24T04:50+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Cruz Roja reforzará atención de emergencias a partir del sábado con más unidades y personal",
-    "text": "",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/23/cruz-roja-reforzara-atencion-de-emergencias-a-partir-del-sabado-con-mas-unidades-y-personal/",
-    "date": "2026-12-23T20:23+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Pandora Reopens in Costa Rica After Three-Month Absence",
-    "text": "Pandora is back in Costa Rica with a new franchise operator. See which stores have reopened, which is next and what is still unknown.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/23/pandora-reopens-costa-rica-stores",
-    "date": "2026-12-24T01:00+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "El Gobierno francés adelantó la fecha de las elecciones presidenciales de 2027",
-    "text": "Francia modifica su calendario electoral",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/23/el-gobierno-frances-adelanto-la-fecha-de-las-elecciones-presidenciales-de-2027/",
-    "date": "2026-12-23T19:21+00:00",
-    "topic": "Politics",
-    "others": []
-   },
-   {
-    "title": "IMN pronostica un jueves 24 de diciembre caluroso y seco: conozca dónde hará más calor",
-    "text": "Consulte el pronóstico del tiempo del IMN para este jueves 24 de diciembre de 2026 en Costa Rica. Conozca las temperaturas máximas y mínimas, así como las condiciones atmosféricas previstas en cada región del país.",
+    "title": "Belén celebra la Navidad con la esperanza de días mejores tras años de guerra",
+    "text": "La ciudad de Belén celebra este jueves la Navidad con la esperanza de un futuro mejor, después de años de guerra en Oriente Medio que disuadieron a los visitantes de viajar al lugar donde los cristianos celebran el nacimiento de…",
     "outlet": "La Nación",
-    "url": "https://www.nacion.com/sucesos/imn-pronostica-un-24-de-diciembre-caluroso-y-seco/SDVWYFABPRFANEVZXSWFOLPF3Q/story/",
-    "date": "2026-12-23T23:05+00:00",
-    "topic": "General",
+    "url": "https://www.nacion.com/el-mundo/belen-celebra-la-navidad-con-la-esperanza-de-dias/GJ6LTYB7DREGZDNHJ5ZOWRVE5U/story/",
+    "date": "2026-12-24T15:13+00:00",
+    "topic": "Conflict",
     "others": []
    },
    {
-    "title": "Catherine Pollard es ratificada como secretaria general interina de la ONU: ¿qué pasará con Rebeca Grynspan?",
-    "text": "Catherine Pollard asumirá la jefatura interina de la ONU por dos meses, mientras continúa el proceso para elegir al sucesor de António Guterres.",
+    "title": "Ciclista de 36 años murió tras ser atropellado por vehículo en Corredores",
+    "text": "Un ciclista de 36 años murió tras ser impactado por detrás por un vehículo en el sector de La Cuesta, en Corredores, Puntarenas.",
     "outlet": "La Nación",
-    "url": "https://www.nacion.com/el-mundo/catherine-pollard-asume-como-secretaria-general/6JG3TBKIPNCFDAAQKCRN36KO4M/story/",
-    "date": "2026-12-24T00:07+00:00",
+    "url": "https://www.nacion.com/sucesos/ciclista-de-36-anos-murio-tras-ser-atropellado-por/YEVNEAD56RAL7DYQGWIKSCY47Q/story/",
+    "date": "2026-12-24T15:38+00:00",
+    "topic": "General",
+    "others": [],
+    "place": "Corredores",
+    "lat": 8.53,
+    "lon": -82.94
+   },
+   {
+    "title": "Envejecer no significa perder el derecho a ser humano",
+    "text": "¿En qué momento de la vida una persona deja de ser escuchada y otros comienzan a decidir por ella?",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/envejecer-no-significa-perder-el-derecho-a-ser-humano",
+    "date": "2026-12-24T15:28+00:00",
     "topic": "General",
     "others": []
    },
    {
-    "title": "¿Procede un referéndum sobre temas ambientales?",
-    "text": "El día lunes 14 de diciembre la Asamblea Legislativa aprobó la solicitud de referéndum sobre el proyecto de ley 24.717 que pretende solucionar la problemática ambiental, económica y social derivada de la explotación ilegal de oro…",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/procede-un-referendum-sobre-temas-ambientales",
-    "date": "2026-12-23T17:47+00:00",
-    "topic": "Climate and nature",
+    "title": "¿Probará suerte de nuevo? JPS reporta colocación del 84% para sorteo de consolación de este domingo",
+    "text": "Fracción cuesta ¢2000",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/24/probara-suerte-de-nuevo-jps-reporta-colocacion-del-84-para-sorteo-de-consolacion-de-este-domingo/",
+    "date": "2026-12-24T15:27+00:00",
+    "topic": "General",
     "others": []
    },
    {
-    "title": "Cross Fade Records publica Pura Vida Blend, compilado con 22 artistas de la escena electrónica nacional",
-    "text": "El álbum recorre subgéneros como el house, deep tech y minimal, y cuenta con portada de Edo Brenes.",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/cross-fade-records-publica-pura-vida-blend-compilado-con-22-artistas-de-la-escena-electronica-nacional",
-    "date": "2026-12-23T23:06+00:00",
+    "title": "Motociclista de 26 años murió tras chocar contra vehículo de carga frente al Banco Popular, en el centro de San José",
+    "text": "Un motociclista de 26 años murió tras chocar contra un vehículo de carga liviana frente al Banco Popular, en el centro de San José.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/sucesos/motociclista-de-26-anos-murio-tras-chocar-contra/TIAIQNV3JZC7BJMHWW5FUE3QOI/story/",
+    "date": "2026-12-24T15:15+00:00",
+    "topic": "Economy",
+    "others": [],
+    "place": "San José",
+    "lat": 9.93,
+    "lon": -84.08
+   },
+   {
+    "title": "Los estadounidenses gastaron más en Navidad: las compras por internet fueron las que más crecieron",
+    "text": "Compras digitales aumentaron un 9,8%",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/24/los-estadounidenses-gastaron-mas-en-navidad-las-compras-por-internet-fueron-las-que-mas-crecieron/",
+    "date": "2026-12-24T14:57+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "Grupo que fabricaba armas con impresoras 3D estaría detrás de la mayoría de homicidios en 2026, sospecha OIJ",
+    "text": "De acuerdo con el OIJ, una organización dedicada a la fabricación y el ensamblaje de armas mediante impresoras 3D, sería indirectamente responsable de la mayoría de los homicidios este año.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/sucesos/grupo-que-fabricaba-armas-con-impresoras-3d/BOGE5TKXTBEFPGW3DJ7DFDFTTU/story/",
+    "date": "2026-12-24T12:30+00:00",
+    "topic": "Crime and justice",
+    "others": []
+   },
+   {
+    "title": "Google, TikTok y Meta demandaron a California por prohibir el feed personalizado a menores de 16 años",
+    "text": "Tecnológicas cuestionan restricciones para menores",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/24/google-tiktok-y-meta-demandaron-a-california-por-prohibir-el-feed-personalizado-a-menores-de-16-anos/",
+    "date": "2026-12-24T14:56+00:00",
     "topic": "General",
     "others": []
    }
