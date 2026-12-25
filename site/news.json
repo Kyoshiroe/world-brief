@@ -1,6 +1,6 @@
 {
  "world": {
-  "updated": "2026-12-24T22:55+00:00",
+  "updated": "2026-12-25T06:00+00:00",
   "outlets": [
    "Al Jazeera",
    "BBC News",
@@ -9,8 +9,7 @@
    "NPR",
    "New York Times",
    "Sky News",
-   "The Guardian",
-   "UN News"
+   "The Guardian"
   ],
   "stories": [
    {
@@ -18,7 +17,7 @@
     "text": "Thousands of flights have been delayed or grounded at one of the busiest times of the year for air travel.",
     "outlet": "DW",
     "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-rdf",
-    "date": "2026-12-24T21:31+00:00",
+    "date": "2026-12-25T01:21+00:00",
     "topic": "Disaster",
     "others": [
      {
@@ -35,6 +34,47 @@
     "place": "United States",
     "lat": 39.9,
     "lon": -98.7
+   },
+   {
+    "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+    "text": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
+    "outlet": "NPR",
+    "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+    "date": "2026-12-25T02:59+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "CBS News",
+      "title": "Ukraine and Russia accuse each other of violating holiday truce",
+      "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+      "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+     }
+    ],
+    "place": "Russia",
+    "lat": 65.9,
+    "lon": 95.7
+   },
+   {
+    "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+    "text": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-25T05:56+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "New York Times",
+      "title": "Pope Calls for Peace During Christmas Eve Mass",
+      "url": "https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html"
+     }
+    ],
+    "place": "Ukraine",
+    "lat": 49.2,
+    "lon": 31.3
    },
    {
     "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
@@ -60,60 +100,6 @@
     "lon": 69.2
    },
    {
-    "title": "Putin says ceasefire between Russia and Ukraine 'generally being observed'",
-    "text": "A Christmas ceasefire between Russia and Ukraine remains in place, despite accusations from both sides of violations.",
-    "outlet": "Sky News",
-    "url": "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326",
-    "date": "2026-12-24T18:25+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "DW",
-      "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-      "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf"
-     }
-    ],
-    "place": "Russia",
-    "lat": 65.9,
-    "lon": 95.7
-   },
-   {
-    "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-    "text": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
-    "outlet": "NPR",
-    "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-    "date": "2026-12-24T17:54+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "CBS News",
-      "title": "Ukraine and Russia accuse each other of violating holiday truce",
-      "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
-     }
-    ],
-    "place": "Russia",
-    "lat": 65.9,
-    "lon": 95.7
-   },
-   {
-    "title": "SpaceX offers new details on why it restricted Starlink in Ukraine",
-    "text": "Elon Musk's company's statement is the latest in a series of contradictory explanations from SpaceX and the Trump administration about why Ukraine lost full access to the vital communications network.",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/",
-    "date": "2026-12-24T14:36+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "Al Jazeera",
-      "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
-      "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss"
-     }
-    ],
-    "place": "Ukraine",
-    "lat": 49.2,
-    "lon": 31.3
-   },
-   {
     "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
     "text": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
     "outlet": "BBC News",
@@ -126,65 +112,39 @@
     "lon": 31.3
    },
    {
-    "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
-    "text": "Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
-    "date": "2026-12-24T20:24+00:00",
-    "topic": "Disaster",
+    "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+    "text": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+    "date": "2026-12-25T00:33+00:00",
+    "topic": "Conflict",
     "others": [],
     "place": "United States",
     "lat": 39.9,
     "lon": -98.7
    },
    {
-    "title": "Sale of Meta smart glasses banned in Netherlands",
-    "text": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-24T17:00+00:00",
-    "topic": "Crime and justice",
+    "title": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
+    "text": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland.",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
+    "date": "2026-12-25T00:22+00:00",
+    "topic": "Politics",
     "others": [
      {
-      "outlet": "Al Jazeera",
-      "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
-      "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss"
+      "outlet": "BBC News",
+      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
      },
      {
       "outlet": "The Guardian",
-      "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
-      "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
+      "title": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
+      "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home"
      }
     ],
-    "place": "Netherlands",
-    "lat": 52.3,
-    "lon": 5.5
-   }
-  ],
-  "briefs": [
-   {
-    "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
-    "text": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.",
-    "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
-    "date": "2026-12-24T18:10+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Ukraine",
-    "lat": 49.2,
-    "lon": 31.3
-   },
-   {
-    "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
-    "text": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from drones Zelenskyy calls for two-week Christmas ceasefire Ukraine received the bodies of 251 slain…",
-    "outlet": "The Guardian",
-    "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
-    "date": "2026-12-24T14:06+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Russia",
-    "lat": 65.9,
-    "lon": 95.7
+    "place": "Bangladesh",
+    "lat": 23.8,
+    "lon": 90.3
    },
    {
     "title": "Russian missiles slam Ukraine before Christmas ceasefire",
@@ -197,30 +157,32 @@
     "place": "Russia",
     "lat": 65.9,
     "lon": 95.7
-   },
+   }
+  ],
+  "briefs": [
    {
-    "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-    "text": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip…",
-    "outlet": "The Guardian",
-    "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-    "date": "2026-12-24T21:41+00:00",
+    "title": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
+    "text": "A 48-hour Christmas ceasefire between Russia and Ukraine has so far held, despite accusations from both sides of violations on the frontline.",
+    "outlet": "Sky News",
+    "url": "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326",
+    "date": "2026-12-24T18:25+00:00",
     "topic": "Conflict",
     "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
+    "place": "Ukraine",
+    "lat": 49.2,
+    "lon": 31.3
    },
    {
-    "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
-    "text": "UN human rights chief Volker Türk said on Thursday he was “appalled” by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan.",
-    "outlet": "UN News",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1169073",
-    "date": "2026-12-24T12:00+00:00",
-    "topic": "Humanitarian",
+    "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
+    "text": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+    "date": "2026-12-24T18:10+00:00",
+    "topic": "Conflict",
     "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
+    "place": "Ukraine",
+    "lat": 49.2,
+    "lon": 31.3
    },
    {
     "title": "Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war",
@@ -235,6 +197,18 @@
     "lon": 31.3
    },
    {
+    "title": "Hegseth reportedly approves Pentagon support for ICE deportation flights",
+    "text": "Internal memo said military brass had approved 800 flight mission hours for support for next year Pete Hegseth , the US defense secretary, has approved Pentagon support of US Immigration and Customs Enforcement ( ICE )…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights",
+    "date": "2026-12-24T22:56+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
     "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
     "text": "Tens of thousands of flights delayed amid heavy rain in north-east and blizzard-like conditions in midwest Holiday travelers in the central and eastern US saw their plans snarled by a stormy Christmas Eve that delayed thousands…",
     "outlet": "The Guardian",
@@ -247,32 +221,45 @@
     "lon": -98.7
    },
    {
-    "title": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
-    "text": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland.",
-    "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
-    "date": "2026-12-24T13:11+00:00",
-    "topic": "Politics",
-    "others": [
-     {
-      "outlet": "BBC News",
-      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "outlet": "The Guardian",
-      "title": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
-      "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home"
-     }
-    ],
-    "place": "Bangladesh",
-    "lat": 23.8,
-    "lon": 90.3
+    "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+    "text": "Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
+    "date": "2026-12-24T20:24+00:00",
+    "topic": "Disaster",
+    "others": [],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
+    "text": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from drones Zelenskyy calls for two-week Christmas ceasefire Ukraine received the bodies of 251 slain…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+    "date": "2026-12-24T14:06+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Russia",
+    "lat": 65.9,
+    "lon": 95.7
+   },
+   {
+    "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+    "text": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali immigrants…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+    "date": "2026-12-23T20:55+00:00",
+    "topic": "Humanitarian",
+    "others": [],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
    }
   ]
  },
  "costa-rica": {
-  "updated": "2026-12-24T22:55+00:00",
+  "updated": "2026-12-25T06:00+00:00",
   "outlets": [
    "Delfino.cr",
    "El Observador",
@@ -281,6 +268,21 @@
    "The Tico Times"
   ],
   "stories": [
+   {
+    "title": "¿Cuánto puede ganar con una fracción del primer sorteo de consolación del Gordo Navideño?",
+    "text": "El sorteo se realizará este domingo 27 de diciembre.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/cuanto-puede-ganar-con-una-fraccion-del-primer-sorteo-de-consolacion-del-gordo-navideno/",
+    "date": "2026-12-25T01:26+00:00",
+    "topic": "General",
+    "others": [
+     {
+      "outlet": "Monumental",
+      "title": "¿Probará suerte de nuevo? JPS reporta colocación del 84% para sorteo de consolación de este domingo",
+      "url": "https://www.monumental.co.cr/2026/12/24/probara-suerte-de-nuevo-jps-reporta-colocacion-del-84-para-sorteo-de-consolacion-de-este-domingo/"
+     }
+    ]
+   },
    {
     "title": "MEIC inicia inspecciones en farmacias de todo el país para verificar reducción en precios de medicamentos",
     "text": "Consumidores pueden denunciar incumplimientos",
@@ -291,17 +293,35 @@
     "others": [
      {
       "outlet": "La Nación",
-      "title": "Este 24 de diciembre entra en vigor regulación de precios para 356 medicamentos en Costa Rica: así puede saber si su farmacia le cobra de más",
+      "title": "Regulación de precios para 356 medicamentos en Costa Rica entra en vigencia: así puede saber si su farmacia le cobra de más",
       "url": "https://www.nacion.com/el-pais/este-24-de-diciembre-entra-en-vigor-regulacion-de/MSXYVTLBRRHRPGYZO2HXE7CSFE/story/"
      }
     ]
    },
    {
-    "title": "¿Va a las fiestas de Zapote o Pedregal? Ministerio de Salud anuncia medidas para las celebraciones de fin de año",
-    "text": "El Ministerio de Salud anunció su decisión sobre los permisos sanitarios para las fiestas de Zapote y Pedregal 2026-2027 y detalló las inspecciones que realizará.",
+    "title": "Gatilleros matan a dos personas en Cariari y luego queman vehículo en huída",
+    "text": "Doble homicidio en Cariari de Pococí: gatilleros matan a un hombre y una mujer y queman el vehículo de fuga.",
     "outlet": "La Nación",
-    "url": "https://www.nacion.com/el-pais/va-a-las-fiestas-de-zapote-o-pedregal-ministerio/L5UD3NLHIRAS7FELNSGK2RSPEY/story/",
-    "date": "2026-12-24T22:30+00:00",
+    "url": "https://www.nacion.com/sucesos/gatilleros-matan-a-dos-personas-en-cariari-y-luego/PFCGT3XH3BCQHNH7HCY7UMZ43U/story/",
+    "date": "2026-12-25T03:20+00:00",
+    "topic": "Crime and justice",
+    "others": []
+   },
+   {
+    "title": "Estudiantes de colegios públicos y privados participan en el Modelo de Naciones Unidas de Harvard Online",
+    "text": "Cuatro jóvenes conformaron una delegación intercolegial para debatir en inglés sobre salud global, seguridad alimentaria, derechos humanos y cibercrimen.",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/estudiantes-de-colegios-publicos-y-privados-participan-en-el-modelo-de-naciones-unidas-de-harvard-online",
+    "date": "2026-12-25T00:38+00:00",
+    "topic": "Health",
+    "others": []
+   },
+   {
+    "title": "El ‘regalo de Dios’ más tierno: así reciben a los bebés nacidos en Navidad en el Hospital San Juan de Dios",
+    "text": "Bebés nacidos en Navidad reciben una botita especial en el Hospital San Juan de Dios.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/el-pais/el-regalo-de-dios-mas-tierno-asi-reciben-a-los/VSAB4OCB7RB33ILDHVX7MPOBWI/story/",
+    "date": "2026-12-25T03:59+00:00",
     "topic": "Health",
     "others": []
    },
@@ -315,12 +335,32 @@
     "others": []
    },
    {
+    "title": "Belén celebra la Navidad con la esperanza de días mejores tras años de guerra",
+    "text": "La ciudad de Belén, ubicada en los territorios palestinos damnificados por la guerra de Medio Oriente, celebra este jueves la Navidad con la esperanza de un futuro pacífico.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/el-mundo/belen-celebra-la-navidad-con-la-esperanza-de-dias/VXQWKVMN5NGQPAU4O2WP4IALMA/story/",
+    "date": "2026-12-24T23:22+00:00",
+    "topic": "Conflict",
+    "others": []
+   },
+   {
     "title": "El presidente de la Autoridad Palestina prometió a Macron que habrá elecciones en 2027 y abrió la puerta a adelantarlas",
     "text": "Abbas promete elecciones para 2027",
     "outlet": "Monumental",
     "url": "https://www.monumental.co.cr/2026/12/24/el-presidente-de-la-autoridad-palestina-prometio-a-macron-que-habra-elecciones-en-2027-y-abrio-la-puerta-a-adelantarlas/",
     "date": "2026-12-24T14:57+00:00",
     "topic": "Politics",
+    "others": []
+   }
+  ],
+  "briefs": [
+   {
+    "title": "Costa Rica Weighs New Customs Rules for Temu and Other Online Packages",
+    "text": "New Costa Rica customs rules could change how Temu and other online packages are declared. Here is what is under review and what has not changed.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2026/12/24/costa-rica-customs-rules-temu-online-packages",
+    "date": "2026-12-24T21:11+00:00",
+    "topic": "General",
     "others": []
    },
    {
@@ -342,6 +382,15 @@
     "others": []
    },
    {
+    "title": "Astronautas envían deseos de una ‘muy, muy feliz Navidad’ desde la Estación Espacial Internacional",
+    "text": "Un estadounidense y un canadiense hicieron una pacífica caminata navideña por el exterior de la Estación Espacial Internacional para reparar un avería.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/el-mundo/astronautas-envian-deseos-de-una-muy-muy-feliz/BIBZFHWNGVHQXMKEIGNLAFLIDE/story/",
+    "date": "2026-12-25T00:25+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
     "title": "Casi 900.000 marchamos siguen sin pagarse ¿qué recargos se aplicarán?",
     "text": "El 31 de diciembre es el último día para pagar el derecho de circulación sin multas",
     "outlet": "El Observador",
@@ -350,20 +399,6 @@
     "topic": "General",
     "others": []
    },
-   {
-    "title": "Adolescente de 16 años fue asesinado en Limón: recibió múltiples impactos en la cabeza",
-    "text": "Un adolescente de 16 años murió tras recibir múltiples disparos en la cabeza en Corales, Limón.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/sucesos/adolescente-de-16-anos-fue-asesinado-a-balazos-en/3JQH3MKMRZAWNKQNZSZLEDXOYQ/story/",
-    "date": "2026-12-24T21:28+00:00",
-    "topic": "General",
-    "others": [],
-    "place": "Limón",
-    "lat": 9.99,
-    "lon": -83.04
-   }
-  ],
-  "briefs": [
    {
     "title": "Costa Rica’s Tiny White Bats Are Helping Grow New Trees",
     "text": "Costa Rica's tiny white bats and their leaf-tent relatives drop seeds that researchers at Tirimbina use to grow new trees.",
@@ -374,6 +409,18 @@
     "others": []
    },
    {
+    "title": "Hallan túnel para robar combustible en Siquirres: operativo deja un detenido y más de 2.000 litros decomisados",
+    "text": "Autoridades encontraron un túnel y una toma ilegal de combustible en una propiedad en Siquirres, Limón. El operativo dejó un detenido y 2.120 litros decomisados.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/sucesos/hallan-tunel-para-robar-combustible-en-siquirres/YCAPXVEZBBHNNKY3XNTVP5F2AM/story/",
+    "date": "2026-12-24T23:50+00:00",
+    "topic": "Crime and justice",
+    "others": [],
+    "place": "Siquirres",
+    "lat": 10.1,
+    "lon": -83.51
+   },
+   {
     "title": "Banned Pesticide Turned Up in 39 Costa Rica Produce Samples After the Ban Took Effect",
     "text": "A banned pesticide in Costa Rica was behind 39 residue violations in 2025, with celery, cilantro, sweet peppers and spinach among the crops.",
     "outlet": "The Tico Times",
@@ -381,63 +428,6 @@
     "date": "2026-12-24T19:11+00:00",
     "topic": "General",
     "others": []
-   },
-   {
-    "title": "Todos queremos conservar la naturaleza... ¿pero quién la conserva?",
-    "text": "Las encuestas muestran un respaldo mayoritario a la protección ambiental, pero también una contradicción persistente: asumir los costos y responsabilidades cotidianas de conservar, más allá del trabajo de los guardaparques.",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/todos-queremos-conservar-la-naturaleza-pero-quien-la-conserva",
-    "date": "2026-12-24T20:42+00:00",
-    "topic": "Climate and nature",
-    "others": []
-   },
-   {
-    "title": "Defensa de Celso Gamboa alega dificultades para investigar en Costa Rica",
-    "text": "Abogado de exmagistrado asegura que todavía se encuentra en etapas iniciales de revisión del material probatorio, a casi nueve meses de asumir su defensa en Estados Unidos.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/defensa-de-celso-gamboa-alega-dificultades-para-investigar-en-costa-rica/",
-    "date": "2026-12-24T20:03+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "La comprensión lectora desde la mirada docente",
-    "text": "A partir de los testimonios de docentes de secundaria y de educación de jóvenes y adultos, esta segunda entrega examina los puntos de quiebre, la sobrecarga administrativa y la brecha entre pasar pruebas estandarizadas y…",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/la-comprension-lectora-desde-la-mirada-docente",
-    "date": "2026-12-24T20:34+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Así se vio la ‘bola de fuego’ que sorprendió a Costa Rica: esto explican dos astrofísicos sobre el fenómeno",
-    "text": "Videos captaron la bola de fuego vista en Costa Rica. Dos astrofísicos explican si pudo ser un bólido, un meteoro o basura espacial.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/el-pais/asi-se-vio-la-bola-de-fuego-que-sorprendio-a-costa/X2CKJA5B55AFXFSV4PN7KXMGJA/story/",
-    "date": "2026-12-24T20:20+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "¡Todo listo para los Toros del 6! Una temporada llena de humor y entretenimiento que viene con premios millonarios",
-    "text": "Premios para los televidentes",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/24/todo-listo-para-los-toros-del-6-una-temporada-llena-de-humor-y-entretenimiento-que-viene-con-premios-millonarios/",
-    "date": "2026-12-24T15:37+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "CNE declara alerta verde por fuertes vientos y mareas altas durante Navidad",
-    "text": "Ráfagas podrían superar los 110 km/h en el norte de Guanacaste. Las mareas más altas se esperan durante la madrugada del sábado 26 de diciembre, según las autoridades.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/mareas-altas-desde-este-jueves-en-el-pacifico-cuales-seran-los-dias-y-horas-de-mayor-riesgo-de-inundaciones/",
-    "date": "2026-12-24T19:40+00:00",
-    "topic": "General",
-    "others": [],
-    "place": "Guanacaste",
-    "lat": 10.5,
-    "lon": -85.4
    }
   ]
  }
