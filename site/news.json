@@ -1,6 +1,6 @@
 {
  "world": {
-  "updated": "2026-12-25T23:59+00:00",
+  "updated": "2026-12-26T05:53+00:00",
   "outlets": [
    "Al Jazeera",
    "BBC News",
@@ -12,6 +12,34 @@
    "The Guardian"
   ],
   "stories": [
+   {
+    "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+    "text": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-26T05:10+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "CBS News",
+      "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
+      "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+      "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor",
+      "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+     }
+    ],
+    "place": "Russia",
+    "lat": 65.9,
+    "lon": 95.7
+   },
    {
     "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
     "text": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
@@ -26,11 +54,6 @@
       "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-rdf"
      },
      {
-      "outlet": "Al Jazeera",
-      "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
-      "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss"
-     },
-     {
       "outlet": "The Guardian",
       "title": "Potent US Christmas storm knocks out power and disrupts travel",
       "url": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas"
@@ -39,34 +62,6 @@
     "place": "United States",
     "lat": 39.9,
     "lon": -98.7
-   },
-   {
-    "title": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
-    "text": "A 48-hour Christmas ceasefire between Russia and Ukraine has so far held, despite accusations from both sides of violations on the frontline.",
-    "outlet": "Sky News",
-    "url": "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326",
-    "date": "2026-12-25T21:54+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "CBS News",
-      "title": "Ukraine and Russia accuse each other of violating holiday truce",
-      "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
-     },
-     {
-      "outlet": "Al Jazeera",
-      "title": "Russia says ceasefire holding as both sides report thousands of violations",
-      "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss"
-     },
-     {
-      "outlet": "The Guardian",
-      "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
-      "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
-     }
-    ],
-    "place": "Ukraine",
-    "lat": 49.2,
-    "lon": 31.3
    },
    {
     "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
@@ -82,11 +77,6 @@
       "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
      },
      {
-      "outlet": "Al Jazeera",
-      "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-      "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss"
-     },
-     {
       "outlet": "The Guardian",
       "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
       "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message"
@@ -97,27 +87,22 @@
     "lon": 31.3
    },
    {
-    "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
-    "text": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.",
-    "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
-    "date": "2026-12-25T17:47+00:00",
+    "title": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
+    "text": "A 48-hour Christmas ceasefire between Russia and Ukraine has so far held, despite accusations from both sides of violations on the frontline.",
+    "outlet": "Sky News",
+    "url": "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326",
+    "date": "2026-12-25T21:54+00:00",
     "topic": "Conflict",
     "others": [
      {
-      "outlet": "CBS News",
-      "title": "Finnish president says downed object was likely a Russian missile",
-      "url": "https://www.cbsnews.com/news/finnish-president-says-downed-object-was-highly-likely-a-russian-cruise-missile/"
-     },
-     {
-      "outlet": "Al Jazeera",
-      "title": "Finland says it likely shot down an armed Russian cruise missile",
-      "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss"
+      "outlet": "The Guardian",
+      "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+      "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
      }
     ],
-    "place": "Finland",
-    "lat": 64.3,
-    "lon": 26.1
+    "place": "Ukraine",
+    "lat": 49.2,
+    "lon": 31.3
    },
    {
     "title": "King Charles Warns of A.I. Dangers in Christmas Address",
@@ -143,51 +128,52 @@
     "lon": -2.6
    },
    {
-    "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-    "text": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-25T23:21+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Russia",
-    "lat": 65.9,
-    "lon": 95.7
-   },
-   {
-    "title": "Stampede at Christmas charity event in Nigeria kills at least 19",
-    "text": "Another 12 people were reported injured at the event organized by a senator in Calabar, Nigeria.",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/",
-    "date": "2026-12-25T23:55+00:00",
-    "topic": "Crime and justice",
+    "title": "Ecuador landslides triggered by heavy rain leave 17 dead",
+    "text": "At least 17 ​people have been killed in landslides triggered by ‌heavy rain in northern Ecuador, authorities have said.",
+    "outlet": "Sky News",
+    "url": "https://news.sky.com/story/ecuador-landslides-triggered-by-heavy-rain-leave-17-dead-13627434",
+    "date": "2026-12-26T04:55+00:00",
+    "topic": "Disaster",
     "others": [
      {
       "outlet": "Al Jazeera",
-      "title": "Stampede at Nigeria Christmas charity event kills 19",
-      "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss"
-     },
-     {
-      "outlet": "New York Times",
-      "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
-      "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html"
+      "title": "17 dead in Ecuador after El Nino-linked floods and landslides",
+      "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss"
      }
     ],
-    "place": "Nigeria",
-    "lat": 9.5,
-    "lon": 8
+    "place": "Ecuador",
+    "lat": -1.5,
+    "lon": -78.4
    },
    {
-    "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-    "text": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
+    "title": "US warship spotted off Cuban coast as fears of strike grow",
+    "text": "Tensions between Washington and Havana have been mounting for months, and President Trump has not ruled out an attack.",
     "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
-    "date": "2026-12-25T20:12+00:00",
+    "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
+    "date": "2026-12-26T02:38+00:00",
     "topic": "Conflict",
     "others": [],
     "place": "United States",
     "lat": 39.9,
     "lon": -98.7
+   },
+   {
+    "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+    "text": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+    "date": "2026-12-25T17:47+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "CBS News",
+      "title": "Finnish president says downed object was likely a Russian missile",
+      "url": "https://www.cbsnews.com/news/finnish-president-says-downed-object-was-highly-likely-a-russian-cruise-missile/"
+     }
+    ],
+    "place": "Finland",
+    "lat": 64.3,
+    "lon": 26.1
    }
   ],
   "briefs": [
@@ -196,12 +182,24 @@
     "text": "\"There is no light here,\" Natalia Antonenko said as wartime power outages plagued Kyiv. But she did not give up hope of a bright Christmas for her children.",
     "outlet": "CBS News",
     "url": "https://www.cbsnews.com/news/ukrainian-mother-kyiv-christmas-russian-strikes/",
-    "date": "2026-12-25T22:35+00:00",
+    "date": "2026-12-26T05:15+00:00",
     "topic": "Conflict",
     "others": [],
     "place": "Ukraine",
     "lat": 49.2,
     "lon": 31.3
+   },
+   {
+    "title": "MahamaCares: After US aid cuts, Ghana looks within",
+    "text": "President Mahama is urging African countries to take greater responsibility for healthcare funding.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss",
+    "date": "2026-12-26T03:54+00:00",
+    "topic": "Humanitarian",
+    "others": [],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
    },
    {
     "title": "Why are tensions high between the US and Cuba right now?",
@@ -216,36 +214,6 @@
     "lon": -98.7
    },
    {
-    "title": "China warns of global economic chaos over US chip law",
-    "text": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-25T14:01+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "China",
-    "lat": 36.7,
-    "lon": 103.4
-   },
-   {
-    "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-    "text": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-24T17:44+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "New York Times",
-      "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
-      "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html"
-     }
-    ],
-    "place": "Pakistan",
-    "lat": 29.9,
-    "lon": 69.2
-   },
-   {
     "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
     "text": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.",
     "outlet": "New York Times",
@@ -258,29 +226,11 @@
     "lon": 31.3
    },
    {
-    "title": "Australian mainland set for first white Christmas in 20 years",
-    "text": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-25T08:50+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "The Guardian",
-      "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
-      "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer"
-     }
-    ],
-    "place": "Australia",
-    "lat": -25.6,
-    "lon": 134.2
-   },
-   {
-    "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
-    "text": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
+    "title": "Iran war live: Tehran sees no serious US moves on ceasefire talks",
+    "text": "Iran's Foreign Minister Abbas Araghchi says Washington has made no serious moves since the US midterm elections.",
     "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
-    "date": "2026-12-25T22:13+00:00",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+    "date": "2026-12-26T00:00+00:00",
     "topic": "Conflict",
     "others": [],
     "place": "Iran",
@@ -288,21 +238,57 @@
     "lon": 54.5
    },
    {
-    "title": "Supply chain ‘chaos’: China warns US against signing export bill",
-    "text": "Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
-    "date": "2026-12-25T15:02+00:00",
+    "title": "At least 14 die in retirement home fire in Brazil",
+    "text": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+    "date": "2026-12-26T05:27+00:00",
+    "topic": "Politics",
+    "others": [
+     {
+      "outlet": "BBC News",
+      "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "place": "Brazil",
+    "lat": -10.7,
+    "lon": -53.2
+   },
+   {
+    "title": "Stampede at Christmas charity event in Nigeria kills at least 19",
+    "text": "Another 12 people were reported injured at the event organized by a senator in Calabar, Nigeria.",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/",
+    "date": "2026-12-25T23:55+00:00",
+    "topic": "Crime and justice",
+    "others": [
+     {
+      "outlet": "New York Times",
+      "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+      "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html"
+     }
+    ],
+    "place": "Nigeria",
+    "lat": 9.5,
+    "lon": 8
+   },
+   {
+    "title": "Ukraine and Russia accuse each other of violating holiday truce",
+    "text": "Russia and Ukraine agreed to a U.S.-brokered series of three 48-hour ceasefires over the Catholic and Orthodox Christmas and New Year period.",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
+    "date": "2026-12-24T17:54+00:00",
     "topic": "Conflict",
     "others": [],
-    "place": "China",
-    "lat": 36.7,
-    "lon": 103.4
+    "place": "Ukraine",
+    "lat": 49.2,
+    "lon": 31.3
    }
   ]
  },
  "costa-rica": {
-  "updated": "2026-12-25T23:59+00:00",
+  "updated": "2026-12-26T05:53+00:00",
   "outlets": [
    "Delfino.cr",
    "El Observador",
@@ -312,17 +298,17 @@
   ],
   "stories": [
    {
-    "title": "Acosta convertirá 10 hectáreas de cafetal en bosque para proteger fuentes de agua",
-    "text": "Coopesantos adquirió el terreno y, mediante un convenio, entregó su administración a la Asociación Administradora de Sistemas de Acueductos y Alcantarillados Comunales (Asada) de Palmichal.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/acosta-convertira-10-hectareas-de-cafetal-en-bosque-para-proteger-fuentes-de-agua/",
+    "title": "Coopesantos destina 10 hectáreas para proteger el agua de 9.000 habitantes en Acosta y Mora",
+    "text": "Los terrenos de cafetales pasarán a bosque de especies nativas bajo administración de la ASADA de Palmichal.",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/coopesantos-destina-10-hectareas-para-proteger-el-agua-de-9-000-habitantes-en-acosta-y-mora",
     "date": "2026-12-25T06:05+00:00",
     "topic": "Climate and nature",
     "others": [
      {
-      "outlet": "Delfino.cr",
-      "title": "Coopesantos destina 10 hectáreas para proteger el agua de 9.000 habitantes en Acosta y Mora",
-      "url": "https://delfino.cr/2026/12/coopesantos-destina-10-hectareas-para-proteger-el-agua-de-9-000-habitantes-en-acosta-y-mora"
+      "outlet": "El Observador",
+      "title": "Acosta convertirá 10 hectáreas de cafetal en bosque para proteger fuentes de agua",
+      "url": "https://observador.cr/acosta-convertira-10-hectareas-de-cafetal-en-bosque-para-proteger-fuentes-de-agua/"
      }
     ]
    },
@@ -355,6 +341,15 @@
       "url": "https://www.nacion.com/el-pais/este-24-de-diciembre-entra-en-vigor-regulacion-de/MSXYVTLBRRHRPGYZO2HXE7CSFE/story/"
      }
     ]
+   },
+   {
+    "title": "La fascinante imagen del cúmulo estelar “Árbol de Navidad” publicada por la NASA",
+    "text": "Esta formación cósmica está compuesta de gas y polvo interestelar en la región NGC 2264, también conocida como el Cúmulo Estelar del Árbol de Navidad.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/la-fascinante-imagen-del-cumulo-estelar-arbol-de-navidad-publicada-por-la-nasa/",
+    "date": "2026-12-26T01:24+00:00",
+    "topic": "General",
+    "others": []
    },
    {
     "title": "¿Cómo estará el clima en Costa Rica este 26 de diciembre? Este es el pronóstico del IMN",
@@ -390,15 +385,6 @@
     "lon": -85.4
    },
    {
-    "title": "Por qué el fenómeno de El Niño se llama así y cuál es su vínculo con la Navidad",
-    "text": "Como la alteración solía notarse en torno a la Navidad, la corriente recibió el nombre de \"El Niño\", en referencia al nacimiento de Jesús que la religión católica celebra el 25 de diciembre.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/por-que-el-fenomeno-de-el-nino-se-llama-asi-y-cual-es-su-vinculo-con-la-navidad/",
-    "date": "2026-12-25T19:47+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
     "title": "Daniel Ortega firma mensaje navideño tras 45 días de ausencia pública",
     "text": "Daniel Ortega firmó mensaje navideño tras 45 días de ausencia pública; el régimen mantiene silencio sobre su salud.",
     "outlet": "La Nación",
@@ -415,6 +401,15 @@
     "outlet": "The Tico Times",
     "url": "https://ticotimes.net/2026/12/25/costa-rica-most-popular-baby-names-2026",
     "date": "2026-12-25T20:37+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "Por qué el fenómeno de El Niño se llama así y cuál es su vínculo con la Navidad",
+    "text": "Como la alteración solía notarse en torno a la Navidad, la corriente recibió el nombre de \"El Niño\", en referencia al nacimiento de Jesús que la religión católica celebra el 25 de diciembre.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/por-que-el-fenomeno-de-el-nino-se-llama-asi-y-cual-es-su-vinculo-con-la-navidad/",
+    "date": "2026-12-25T19:47+00:00",
     "topic": "General",
     "others": []
    },
@@ -477,15 +472,6 @@
     "place": "San José",
     "lat": 9.93,
     "lon": -84.08
-   },
-   {
-    "title": "Estudiantes de colegios públicos y privados participan en el Modelo de Naciones Unidas de Harvard Online",
-    "text": "Cuatro jóvenes conformaron una delegación intercolegial para debatir en inglés sobre salud global, seguridad alimentaria, derechos humanos y cibercrimen.",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/estudiantes-de-colegios-publicos-y-privados-participan-en-el-modelo-de-naciones-unidas-de-harvard-online",
-    "date": "2026-12-25T00:38+00:00",
-    "topic": "Health",
-    "others": []
    }
   ]
  }
