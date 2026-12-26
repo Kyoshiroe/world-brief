@@ -1,6 +1,6 @@
 {
  "world": {
-  "updated": "2026-12-26T13:03+00:00",
+  "updated": "2026-12-26T18:52+00:00",
   "outlets": [
    "Al Jazeera",
    "BBC News",
@@ -14,17 +14,17 @@
   ],
   "stories": [
    {
-    "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
-    "text": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
-    "date": "2026-12-26T11:31+00:00",
+    "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+    "text": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+    "date": "2026-12-26T17:51+00:00",
     "topic": "Conflict",
     "others": [
      {
-      "outlet": "BBC News",
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+      "outlet": "CBS News",
+      "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
+      "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
      },
      {
       "outlet": "NPR",
@@ -42,13 +42,18 @@
     "lon": 95.7
    },
    {
-    "title": "Boko Haram attack kills dozens of Chadian soldiers",
-    "text": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
-    "outlet": "NPR",
-    "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-    "date": "2026-12-26T11:32+00:00",
+    "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+    "text": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+    "date": "2026-12-26T15:19+00:00",
     "topic": "Disaster",
     "others": [
+     {
+      "outlet": "NPR",
+      "title": "Boko Haram attack kills dozens of Chadian soldiers",
+      "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
+     },
      {
       "outlet": "CBS News",
       "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
@@ -58,21 +63,110 @@
       "outlet": "BBC News",
       "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
       "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "outlet": "The Guardian",
-      "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-      "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
-     },
-     {
-      "outlet": "Al Jazeera",
-      "title": "Chad says 56 soldiers killed in Boko Haram attack",
-      "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
      }
     ],
     "place": "Chad",
     "lat": 15.3,
     "lon": 18.6
+   },
+   {
+    "title": "20 women killed in Nigeria stampede during Christmas food distribution",
+    "text": "Nineteen people died on Friday during a stampede at a Christmas charity event in the southern city of Calabar.",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/women-killed-second-nigeria-stampede-christmas-food-distribution/",
+    "date": "2026-12-26T18:18+00:00",
+    "topic": "Crime and justice",
+    "others": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+      "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "outlet": "New York Times",
+      "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+      "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html"
+     }
+    ],
+    "place": "Nigeria",
+    "lat": 9.5,
+    "lon": 8
+   },
+   {
+    "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+    "text": "Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan.",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+    "date": "2026-12-26T13:45+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "BBC News",
+      "title": "Al Jazeera network banned from operating in Pakistan",
+      "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
+      "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage"
+     }
+    ],
+    "place": "Pakistan",
+    "lat": 29.9,
+    "lon": 69.2
+   },
+   {
+    "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+    "text": "President Trump's escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+    "date": "2026-12-26T17:10+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "BBC News",
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+    "text": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
+    "outlet": "NPR",
+    "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+    "date": "2026-12-26T17:13+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+      "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss"
+     }
+    ],
+    "place": "Israel",
+    "lat": 31.5,
+    "lon": 35
+   },
+   {
+    "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+    "text": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-26T13:05+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Ukraine",
+    "lat": 49.2,
+    "lon": 31.3
    },
    {
     "title": "More than 7,000 dead in DR Congo Ebola outbreak, government data shows",
@@ -96,97 +190,91 @@
     "place": "DR Congo",
     "lat": -2.8,
     "lon": 23.6
-   },
-   {
-    "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
-    "text": "In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.",
-    "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
-    "date": "2026-12-26T10:01+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Russia",
-    "lat": 65.9,
-    "lon": 95.7
-   },
-   {
-    "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-    "text": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-26T12:10+00:00",
-    "topic": "Health",
-    "others": [
-     {
-      "outlet": "The Guardian",
-      "title": "At least 14 die in retirement home fire in Brazil",
-      "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil"
-     },
-     {
-      "outlet": "Al Jazeera",
-      "title": "At least 14 people killed in retirement home fire in southern Brazil",
-      "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss"
-     }
-    ],
-    "place": "Brazil",
-    "lat": -10.7,
-    "lon": -53.2
-   },
-   {
-    "title": "As the US threatens Cuba, what are the possible scenarios?",
-    "text": "Analysts say the possibility of US military action against the communist-led country in the near future is 'very real'.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
-    "date": "2026-12-26T12:17+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-    "text": "Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan.",
-    "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-    "date": "2026-12-26T10:54+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "BBC News",
-      "title": "Al Jazeera network banned from operating in Pakistan",
-      "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "place": "Pakistan",
-    "lat": 29.9,
-    "lon": 69.2
-   },
-   {
-    "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
-    "text": "USS Hershel 'Woody' Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
-    "date": "2026-12-26T09:35+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
    }
   ],
   "briefs": [
    {
-    "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
-    "text": "First of three truces over holiday period largely holds but Moscow rejects calls for extension A truce between Russia and Ukraine ended on Friday evening without reports of major strikes, although both sides accused each other of…",
-    "outlet": "The Guardian",
-    "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-    "date": "2026-12-25T21:54+00:00",
+    "title": "Russians snap up new homes built on Ukraine 'graveyard'",
+    "text": "Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these properties? And what happened to the Ukrainians who used to lived here?",
+    "outlet": "DW",
+    "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-world-4025-rdf",
+    "date": "2026-12-26T16:03+00:00",
     "topic": "Conflict",
     "others": [],
+    "place": "Ukraine",
+    "lat": 49.2,
+    "lon": 31.3
+   },
+   {
+    "title": "Finnish president says downed object was likely a Russian missile",
+    "text": "Finnish fighter jets on Wednesday shot down what officials have determined was \"highly likely\" a Russian cruise missile carrying explosives.",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/finnish-president-says-downed-object-was-highly-likely-a-russian-cruise-missile/",
+    "date": "2026-12-25T17:47+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "New York Times",
+      "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+      "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
+     }
+    ],
     "place": "Russia",
     "lat": 65.9,
     "lon": 95.7
+   },
+   {
+    "title": "Ukrainian war widow joins border guards after husband’s death",
+    "text": "Mother of two Svitlana Trubacheva buried her husband, a Ukrainian border guard, twice. Now, she also serves as a guard.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
+    "date": "2026-12-26T15:27+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Ukraine",
+    "lat": 49.2,
+    "lon": 31.3
+   },
+   {
+    "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+    "text": "The threat from Kataib Hezbollah escalated the armed group’s dispute with the United States and the Iraqi government, which has moved to disarm militias in the country.",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+    "date": "2026-12-26T16:53+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+      "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss"
+     }
+    ],
+    "place": "Iran",
+    "lat": 32.5,
+    "lon": 54.5
+   },
+   {
+    "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+    "text": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-26T16:14+00:00",
+    "topic": "Crime and justice",
+    "others": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
+      "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss"
+     },
+     {
+      "outlet": "DW",
+      "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
+      "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-rdf"
+     }
+    ],
+    "place": "Bangladesh",
+    "lat": 23.8,
+    "lon": 90.3
    },
    {
     "title": "Ukrainian mother determined to keep holiday spirit despite war",
@@ -201,17 +289,17 @@
     "lon": 31.3
    },
    {
-    "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
-    "text": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.",
-    "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
-    "date": "2026-12-25T17:47+00:00",
+    "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+    "text": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-26T16:48+00:00",
     "topic": "Conflict",
     "others": [
      {
-      "outlet": "CBS News",
-      "title": "Finnish president says downed object was likely a Russian missile",
-      "url": "https://www.cbsnews.com/news/finnish-president-says-downed-object-was-highly-likely-a-russian-cruise-missile/"
+      "outlet": "The Guardian",
+      "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+      "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
      }
     ],
     "place": "Finland",
@@ -219,89 +307,106 @@
     "lon": 26.1
    },
    {
-    "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-    "text": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-25T21:15+00:00",
-    "topic": "Disaster",
-    "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "Christmas in Gaza: Wishes of peace and justice for all",
-    "text": "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be able to…",
-    "outlet": "UN News",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1169074",
-    "date": "2026-12-25T12:00+00:00",
-    "topic": "Humanitarian",
-    "others": [
-     {
-      "outlet": "New York Times",
-      "title": "Pope Calls for Peace During Christmas Eve Mass",
-      "url": "https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html"
-     }
-    ],
-    "place": "Palestine",
-    "lat": 31.9,
-    "lon": 35.3
-   },
-   {
-    "title": "Landslides in South America kill dozens",
-    "text": "Dozens of people have died following landslides in Peru and Ecuador.",
-    "outlet": "Sky News",
-    "url": "https://news.sky.com/story/dozens-killed-as-peru-and-ecuador-hit-by-landslides-13627444",
-    "date": "2026-12-26T07:45+00:00",
-    "topic": "Disaster",
-    "others": [
-     {
-      "outlet": "The Guardian",
-      "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
-      "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
-     }
-    ],
-    "place": "Peru",
-    "lat": -9.1,
-    "lon": -74.4
-   },
-   {
-    "title": "What’s happening along the Sudan-Ethiopia border?",
-    "text": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
-    "date": "2026-12-26T09:48+00:00",
+    "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
+    "text": "In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
+    "date": "2026-12-26T14:20+00:00",
     "topic": "Conflict",
     "others": [],
-    "place": "Sudan",
-    "lat": 16,
-    "lon": 29.8
-   },
-   {
-    "title": "Why are tensions high between the US and Cuba right now?",
-    "text": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-25T14:55+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
+    "place": "Russia",
+    "lat": 65.9,
+    "lon": 95.7
    }
   ]
  },
  "costa-rica": {
-  "updated": "2026-12-26T13:03+00:00",
+  "updated": "2026-12-26T18:52+00:00",
   "outlets": [
    "Delfino.cr",
    "El Observador",
    "La Nación",
-   "Monumental",
    "The Tico Times"
   ],
   "stories": [
+   {
+    "title": "Dos hombres fueron asesinados a balazos en Navidad y otros dos resultaron heridos en las últimas horas",
+    "text": "Las estadísticas de la policía judicial también revelan que el 80% de los homicidios se cometieron con armas de fuego.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/dos-hombres-fueron-asesinados-a-balazos-en-navidad-y-otros-dos-resultaron-heridos-en-las-ultimas-horas/",
+    "date": "2026-12-26T18:30+00:00",
+    "topic": "Crime and justice",
+    "others": [
+     {
+      "outlet": "La Nación",
+      "title": "Hombre fue asesinado cerca del redondel de Zapote la noche del 25 de diciembre",
+      "url": "https://www.nacion.com/sucesos/hombre-fue-asesinado-cerca-del-redondel-de-zapote/BT76T5Q3PZBKTISY432WOIBEVI/story/"
+     }
+    ]
+   },
+   {
+    "title": "Gobernar cuando el agua sube",
+    "text": "Ecuador cierra 2026 frente a un episodio severo de El Niño que ya deja decenas de fallecidos, cientos de miles de afectados y pérdidas millonarias; el reto inmediato es la emergencia, pero el de fondo es convertir la gestión del…",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/gobernar-cuando-el-agua-sube",
+    "date": "2026-12-26T14:30+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "Accidentes de tránsito y homicidios dejan cuatro personas fallecidas este 25 de diciembre",
+    "text": "El Organismo de Investigación Judicial (OIJ) reporta cuatro personas fallecidas el jueves 25 de diciembre en hechos separados registrados en Guanacaste, San José y Alajuela.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/sucesos/accidentes-de-transito-y-homicidios-dejan-cuatro/6HPLOTTU55D4LGAJD6SPKIEGO4/story/",
+    "date": "2026-12-26T15:25+00:00",
+    "topic": "Crime and justice",
+    "others": [],
+    "place": "Guanacaste",
+    "lat": 10.5,
+    "lon": -85.4
+   },
+   {
+    "title": "Hallan cuerpo de hombre desaparecido tras ser arrastrado por corriente en Playa Negra, Limón",
+    "text": "Este sábado 26 de diciembre apareció el cuerpo de un hombre que permanecía desaparecido desde el 25 de diciembre en Playa Negra, Limón, tras ser arrastrado por una corriente de agua.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/sucesos/hallan-cuerpo-de-hombre-desaparecido-tras-ser/LHWQT2NCCBDKDJIYUVJI5D5NNY/story/",
+    "date": "2026-12-26T18:10+00:00",
+    "topic": "General",
+    "others": [],
+    "place": "Limón",
+    "lat": 9.99,
+    "lon": -83.04
+   },
+   {
+    "title": "Al menos 17 muertos en Esmeraldas, Ecuador, tras lluvias intensas vinculadas a El Niño",
+    "text": "Las precipitaciones, que comenzaron en la Nochebuena y continuaron hasta el viernes, también han causado desbordamientos de ríos, daños graves en viviendas y bloqueos de vías.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/al-menos-17-muertos-en-esmeraldas-ecuador-tras-lluvias-intensas-vinculadas-a-el-nino/",
+    "date": "2026-12-26T18:24+00:00",
+    "topic": "Climate and nature",
+    "others": []
+   },
+   {
+    "title": "US Looks to Extradite Alleged No. 2 in Cahuita Cocaine Network",
+    "text": "The Cahuita cocaine case has a new US extradition request. A Texas court wants a man alleged to be second in command to Pecho de Rata.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2026/12/26/collado-cruz-extradition-cahuita-riverside",
+    "date": "2026-12-26T16:14+00:00",
+    "topic": "Crime and justice",
+    "others": []
+   },
+   {
+    "title": "País supera las 100 muertes por accidentes acuáticos; una persona permanece desaparecida desde Navidad",
+    "text": "Entre las víctimas mortales de este viernes figura una persona menor, quien falleció en playa Margarita, en Cahuita de Talamanca, Limón.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/pais-supera-las-100-muertes-por-accidentes-acuaticos-tres-personas-fallecieron-y-dos-permanecen-desaparecidas-desde-navidad/",
+    "date": "2026-12-26T17:39+00:00",
+    "topic": "General",
+    "others": [],
+    "place": "Talamanca",
+    "lat": 9.62,
+    "lon": -82.85
+   },
    {
     "title": "Coopesantos destina 10 hectáreas para proteger el agua de 9.000 habitantes en Acosta y Mora",
     "text": "Los terrenos de cafetales pasarán a bosque de especies nativas bajo administración de la ASADA de Palmichal.",
@@ -316,123 +421,48 @@
       "url": "https://observador.cr/acosta-convertira-10-hectareas-de-cafetal-en-bosque-para-proteger-fuentes-de-agua/"
      }
     ]
-   },
-   {
-    "title": "¿Probará suerte de nuevo? JPS reporta colocación del 84% para sorteo de consolación de este domingo",
-    "text": "Fracción cuesta ¢2000",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/24/probara-suerte-de-nuevo-jps-reporta-colocacion-del-84-para-sorteo-de-consolacion-de-este-domingo/",
-    "date": "2026-12-25T01:26+00:00",
-    "topic": "General",
-    "others": [
-     {
-      "outlet": "El Observador",
-      "title": "¿Cuánto puede ganar con una fracción del primer sorteo de consolación del Gordo Navideño?",
-      "url": "https://observador.cr/cuanto-puede-ganar-con-una-fraccion-del-primer-sorteo-de-consolacion-del-gordo-navideno/"
-     }
-    ]
-   },
-   {
-    "title": "MEIC inicia inspecciones en farmacias de todo el país para verificar reducción en precios de medicamentos",
-    "text": "Consumidores pueden denunciar incumplimientos",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/24/meic-inicia-inspecciones-en-farmacias-de-todo-el-pais-para-verificar-reduccion-en-precios-de-medicamentos/",
-    "date": "2026-12-24T19:40+00:00",
-    "topic": "Economy",
-    "others": [
-     {
-      "outlet": "La Nación",
-      "title": "Regulación de precios para 356 medicamentos en Costa Rica entra en vigencia: así puede saber si su farmacia le cobra de más",
-      "url": "https://www.nacion.com/el-pais/este-24-de-diciembre-entra-en-vigor-regulacion-de/MSXYVTLBRRHRPGYZO2HXE7CSFE/story/"
-     }
-    ]
-   },
-   {
-    "title": "Del potrero al plato con una bacteria de polizón",
-    "text": "La próxima vez que pida pollo, ojalá la única sorpresa sea la salsa.",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/del-potrero-al-plato-con-una-bacteria-de-polizon",
-    "date": "2026-12-26T12:00+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Cruz Roja deberá rendir cuentas cada mes para mantener los giros del ICT al servicio de guardavidas",
-    "text": "El ICT estableció nuevos controles para girar recursos a la Cruz Roja destinados al servicio de guardavidas en playas turísticas. Conozca cuáles fueron las modificaciones al convenio entre las entidades.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/economia/cruz-roja-debera-rendir-cuentas-cada-mes-para/ARA7J35SJFEI3BV5LY3XOLE6LM/story/",
-    "date": "2026-12-26T11:15+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "¿Trabajador independiente sin inscribir? La CCSS puede cobrarle cuotas retroactivas e intereses",
-    "text": "Las personas están obligadas a afiliarse en los primeros ocho días después de iniciar la actividad.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/trabajador-independiente-sin-inscribir-la-ccss-puede-cobrarle-cuotas-retroactivas-e-intereses/",
-    "date": "2026-12-26T06:01+00:00",
-    "topic": "Health",
-    "others": []
-   },
-   {
-    "title": "Propuesta del Ministerio de Hacienda para eurobonos sería de $12.000 millones a 7 años plazo",
-    "text": "Oficialismo pondría sobre la mesa esos números en negociación con las bancadas de oposición",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/propuesta-del-ministerio-de-hacienda-para-eurobonos-seria-de-12-000-millones-a-7-anos-plazo/",
-    "date": "2026-12-26T06:03+00:00",
-    "topic": "Politics",
-    "others": []
-   },
-   {
-    "title": "Pescadores del Golfo de Nicoya concentran la riqueza del mar, pero viven con menos ingresos, según informe",
-    "text": "El IPS Azul de Incae y MarViva detalló que el 77,59% de los hogares pesqueros consideró que el sector estaba peor que hace cinco años",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/pescadores-del-golfo-de-nicoya-concentran-la-riqueza-del-mar-pero-viven-con-menos-ingresos-segun-informe/",
-    "date": "2026-12-26T06:02+00:00",
-    "topic": "General",
-    "others": [],
-    "place": "Nicoya",
-    "lat": 10.14,
-    "lon": -85.45
    }
   ],
   "briefs": [
    {
-    "title": "Fonseca Skips Brisbane as 25 Latin Americans Enter Australian Open Qualifying",
-    "text": "Australian Open 2027 qualifying has 25 Latin American players, while João Fonseca is out of Brisbane with a knee injury. See who is entered and when.",
+    "title": "New 130-Room Marriott Hotel Near San José Airport Has a Free Shuttle and Parking",
+    "text": "A new Marriott hotel near San José airport in Costa Rica has 130 rooms, a free shuttle and free parking. See what to know before you book.",
     "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/25/fonseca-brisbane-latin-americans-australian-open-2027-qualifying",
-    "date": "2026-12-26T02:53+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "¿Cómo estará el clima en Costa Rica este 26 de diciembre? Este es el pronóstico del IMN",
-    "text": "Las condiciones ventosas predominarán en todo el país, con posibles lluvias ocasionales en el Caribe y la Zona Norte",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/sucesos/como-estara-el-clima-en-costa-rica-este-26-de/GOFNEKKTORCHDDHUEWWUYTJMHA/story/",
-    "date": "2026-12-25T22:55+00:00",
-    "topic": "Climate and nature",
-    "others": []
-   },
-   {
-    "title": "Tres personas mueren y dos desaparecen en cuatro accidentes acuáticos este 25 de diciembre, uno de ellos menor de edad",
-    "text": "Los incidentes ocurrieron en la tarde de este viernes 25 de diciembre en Talamanca, Garabito y Corredores",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/sucesos/tres-personas-mueren-y-dos-desaparecen-en-cuatro/ASYU572OIFEQBL2Y6LQLMCNV7I/story/",
-    "date": "2026-12-25T23:29+00:00",
+    "url": "https://ticotimes.net/2026/12/26/marriott-four-points-san-jose-airport-alajuela-opens",
+    "date": "2026-12-26T17:07+00:00",
     "topic": "General",
     "others": [],
-    "place": "Talamanca",
-    "lat": 9.62,
-    "lon": -82.85
+    "place": "San José",
+    "lat": 9.93,
+    "lon": -84.08
    },
    {
-    "title": "Hotel Fence Blocks a Favorite Guanacaste Ocean View and Fuels Anger",
-    "text": "A fence near Playa Calzón de Pobre and Playa Penca blocks a popular Guanacaste sunset view. See what Costa Rica's beach law does and doesn't protect.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/25/guanacaste-hotel-fence-ocean-view-playa-penca",
-    "date": "2026-12-25T23:00+00:00",
+    "title": "La valla de Punta Cacique atenta contra la economía del país",
+    "text": "Más allá de la legalidad o la estética, restringir la vista panorámica en Punta Cacique cuestiona un modelo turístico basado en la naturaleza como patrimonio compartido y en la distribución local de sus beneficios.",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/la-valla-de-punta-cacique-atenta-contra-la-economia-del-pais",
+    "date": "2026-12-26T14:15+00:00",
+    "topic": "Economy",
+    "others": []
+   },
+   {
+    "title": "AED reconoce a Banco Promerica por las oportunidades de formación que impulsa Ocupa-T en Quepos",
+    "text": "La Insignia por el Cambio: Educación 2026 destaca el trabajo conjunto con Marina Pez Vela y la UISIL para fortalecer el talento local y acercar la formación técnica a las necesidades de la comunidad.",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/aed-reconoce-a-banco-promerica-por-las-oportunidades-de-formacion-que-impulsa-ocupa-t-en-quepos",
+    "date": "2026-12-26T16:00+00:00",
+    "topic": "Economy",
+    "others": [],
+    "place": "Quepos",
+    "lat": 9.43,
+    "lon": -84.16
+   },
+   {
+    "title": "Municipalidad de Carrillo anuncia revisión de polémicas vallas en playa Calzón de Pobre en Guanacaste",
+    "text": "La Municipalidad de Carrillo anunció la revisión de unas vallas que obstruyen la vista a playa Calzón de Pobre, en Carrillo, Guanacaste tras denuncias en redes sociales",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/el-pais/municipalidad-de-carrillo-anuncia-revision-de/IGAYE4CF7NBTTOXAUG25GHI3BY/story/",
+    "date": "2026-12-26T17:56+00:00",
     "topic": "General",
     "others": [],
     "place": "Guanacaste",
@@ -440,38 +470,38 @@
     "lon": -85.4
    },
    {
-    "title": "La fascinante imagen del cúmulo estelar “Árbol de Navidad” publicada por la NASA",
-    "text": "Esta formación cósmica está compuesta de gas y polvo interestelar en la región NGC 2264, también conocida como el Cúmulo Estelar del Árbol de Navidad.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/la-fascinante-imagen-del-cumulo-estelar-arbol-de-navidad-publicada-por-la-nasa/",
-    "date": "2026-12-26T01:24+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Daniel Ortega firma mensaje navideño tras 45 días de ausencia pública",
-    "text": "Daniel Ortega firmó mensaje navideño tras 45 días de ausencia pública; el régimen mantiene silencio sobre su salud.",
+    "title": "Accidente de helicóptero militar que trasladaba soldados heridos deja 15 muertos en Sudán del Sur",
+    "text": "Accidente de helicóptero militar en Sudán del Sur deja 15 muertos; transportaba a soldados heridos en Warrap.",
     "outlet": "La Nación",
-    "url": "https://www.nacion.com/el-mundo/daniel-ortega-firma-mensaje-navideno-tras-45-dias/WOBM743PMVB3PLIM4MXGGQFLJQ/story/",
-    "date": "2026-12-25T20:25+00:00",
-    "topic": "Health",
+    "url": "https://www.nacion.com/el-mundo/accidente-de-helicoptero-militar-que-trasladaba/M2EPDA6435ABTH2QAL4NDSBBGE/story/",
+    "date": "2026-12-26T15:58+00:00",
+    "topic": "Conflict",
     "others": []
    },
    {
-    "title": "Isabella and Mateo Are Costa Rica’s Most Popular Baby Names of 2026",
-    "text": "Costa Rica baby names for 2026 are led by Isabella and Mateo. See the top girls and boys names, who fell from first and how the US list compares.",
+    "title": "Costa Rica Cuts Traffic Fines But You’ll Save Less Than You Think",
+    "text": "Costa Rica traffic fines drop 0.32% on January 1, 2027. See what speeding, red lights, phones and parking cost, and how to save 15%.",
     "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/25/costa-rica-most-popular-baby-names-2026",
-    "date": "2026-12-25T20:37+00:00",
+    "url": "https://ticotimes.net/2026/12/26/costa-rica-traffic-fines",
+    "date": "2026-12-26T15:15+00:00",
     "topic": "General",
     "others": []
    },
    {
-    "title": "Cruz Roja desplegará operativos especiales para el Tope Nacional y el Carnaval",
-    "text": "Cruz Roja habilitará 10 puestos de atención en cada jornada ante la proyección de 300.000 asistentes por día en la capital",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/el-pais/cruz-roja-desplegara-operativos-especiales-para-el/ISUQ635ZQRHGNPUEDLZOEPOAZA/story/",
-    "date": "2026-12-25T21:13+00:00",
+    "title": "Las librerías desaparecen, pero el humo podría seguir a la venta",
+    "text": "La transformación digital facilita el acceso a la información, pero no garantiza que estemos adquiriendo conocimiento confiable ni que sepamos distinguir una hipótesis atractiva de una afirmación demostrada.",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/las-librerias-desaparecen-pero-el-humo-podria-seguir-a-la-venta",
+    "date": "2026-12-26T13:16+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "Heading to the Beach? Costa Rica Adds 113 Rescuers and 48 Vehicles on Weekends",
+    "text": "The Costa Rica Red Cross is adding 113 responders and 48 vehicles at beaches and highways each weekend through Feb. 28. See where and when.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2026/12/26/costa-rica-red-cross-beaches-highways-summer-2027",
+    "date": "2026-12-26T13:00+00:00",
     "topic": "General",
     "others": []
    }
