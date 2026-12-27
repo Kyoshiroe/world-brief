@@ -1,6 +1,6 @@
 {
  "world": {
-  "updated": "2026-12-27T13:18+00:00",
+  "updated": "2026-12-27T18:52+00:00",
   "outlets": [
    "Al Jazeera",
    "BBC News",
@@ -14,11 +14,44 @@
   ],
   "stories": [
    {
-    "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
-    "text": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut.",
-    "outlet": "DW",
-    "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf",
-    "date": "2026-12-27T10:53+00:00",
+    "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+    "text": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+    "date": "2026-12-27T16:48+00:00",
+    "topic": "Politics",
+    "others": [
+     {
+      "outlet": "Sky News",
+      "title": "At least 21 die in stampede before rapper's concert, say authorities",
+      "url": "https://news.sky.com/story/at-least-21-die-in-stampede-before-rapper-tiakolas-stadium-concert-in-cameroon-authorities-say-13627876"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
+      "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss"
+     },
+     {
+      "outlet": "New York Times",
+      "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
+      "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html"
+     }
+    ],
+    "place": "Cameroon",
+    "lat": 5.7,
+    "lon": 12.6
+   },
+   {
+    "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+    "text": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.",
+    "outlet": "NPR",
+    "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+    "date": "2026-12-27T14:56+00:00",
     "topic": "Conflict",
     "others": [
      {
@@ -30,16 +63,29 @@
       "outlet": "New York Times",
       "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
       "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html"
-     },
+     }
+    ],
+    "place": "Israel",
+    "lat": 31.5,
+    "lon": 35
+   },
+   {
+    "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+    "text": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat",
+    "outlet": "NPR",
+    "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+    "date": "2026-12-27T17:13+00:00",
+    "topic": "Conflict",
+    "others": [
      {
-      "outlet": "Al Jazeera",
-      "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
-      "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss"
+      "outlet": "New York Times",
+      "title": "What to Know About the Anti-Government Protests in Israel",
+      "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html"
      },
      {
       "outlet": "The Guardian",
-      "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
-      "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+      "title": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
+      "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
      }
     ],
     "place": "Israel",
@@ -63,11 +109,24 @@
       "outlet": "New York Times",
       "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
       "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
-     },
+     }
+    ],
+    "place": "Russia",
+    "lat": 65.9,
+    "lon": 95.7
+   },
+   {
+    "title": "Russian attacks kill 10 in Ukraine",
+    "text": "Ukrainian President Volodymyr Zelenskyy said Sunday that Russia had launched​ more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week.",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/ukraine-russia-attacks-donetsk-kharkiv-christmas-ceasefire-over/",
+    "date": "2026-12-27T16:30+00:00",
+    "topic": "Conflict",
+    "others": [
      {
-      "outlet": "The Guardian",
-      "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-      "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+      "outlet": "Al Jazeera",
+      "title": "Russian attacks kill at least 12 across Ukraine",
+      "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss"
      }
     ],
     "place": "Russia",
@@ -103,6 +162,67 @@
     "lon": 18.6
    },
    {
+    "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+    "text": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-27T17:51+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "The Guardian",
+      "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
+      "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+     }
+    ],
+    "place": "Lebanon",
+    "lat": 33.9,
+    "lon": 35.9
+   },
+   {
+    "title": "Ebola cases soar to 14,000 in DR Congo",
+    "text": "A sharp surge from the previous day's numbers and the latest in the country's fastest-growing Ebola outbreak.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+    "date": "2026-12-27T18:01+00:00",
+    "topic": "Health",
+    "others": [
+     {
+      "outlet": "Sky News",
+      "title": "More than 7,000 dead in DR Congo Ebola outbreak, government data shows",
+      "url": "https://news.sky.com/story/more-than-7000-dead-in-dr-congo-ebola-outbreak-government-data-shows-13627472"
+     },
+     {
+      "outlet": "DW",
+      "title": "DR Congo: Ebola outbreak death toll tops 7,000",
+      "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-rdf"
+     }
+    ],
+    "place": "DR Congo",
+    "lat": -2.8,
+    "lon": 23.6
+   }
+  ],
+  "briefs": [
+   {
+    "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+    "text": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut.",
+    "outlet": "DW",
+    "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf",
+    "date": "2026-12-27T18:18+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "The Guardian",
+      "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+      "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
+     }
+    ],
+    "place": "Israel",
+    "lat": 31.5,
+    "lon": 35
+   },
+   {
     "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
     "text": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
     "outlet": "BBC News",
@@ -121,95 +241,17 @@
     "lon": 47.5
    },
    {
-    "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-    "text": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat",
-    "outlet": "NPR",
-    "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
-    "date": "2026-12-27T04:25+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "New York Times",
-      "title": "What to Know About the Anti-Government Protests in Israel",
-      "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html"
-     }
-    ],
-    "place": "Israel",
-    "lat": 31.5,
-    "lon": 35
-   },
-   {
-    "title": "Al Jazeera network banned from operating in Pakistan",
-    "text": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-26T22:27+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "New York Times",
-      "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-      "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html"
-     },
-     {
-      "outlet": "The Guardian",
-      "title": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
-      "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage"
-     }
-    ],
-    "place": "Pakistan",
-    "lat": 29.9,
-    "lon": 69.2
-   },
-   {
-    "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-    "text": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-27T07:17+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "Al Jazeera",
-      "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
-      "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss"
-     },
-     {
-      "outlet": "The Guardian",
-      "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
-      "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor"
-     }
-    ],
-    "place": "Bangladesh",
-    "lat": 23.8,
-    "lon": 90.3
-   },
-   {
-    "title": "How Ukraine Is Fighting Russia Around the World",
-    "text": "Dispatching special forces, drone teams and technology, Ukraine has opened multiple fronts against Russia from Africa to the Middle East.",
-    "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
-    "date": "2026-12-27T10:00+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Ukraine",
-    "lat": 49.2,
-    "lon": 31.3
-   }
-  ],
-  "briefs": [
-   {
-    "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-    "text": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+    "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+    "text": "Another protest against the new Israeli government has turned violent, with several police officers hurt in clashes. Former Prime Minister Benjamin Netanyahu has urged nonviolence but appealed for further rallies.",
+    "outlet": "DW",
+    "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-world-4025-rdf",
     "date": "2026-12-27T09:13+00:00",
     "topic": "Crime and justice",
     "others": [
      {
-      "outlet": "DW",
-      "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
-      "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-world-4025-rdf"
+      "outlet": "BBC News",
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
      },
      {
       "outlet": "New York Times",
@@ -222,24 +264,13 @@
     "lon": 35
    },
    {
-    "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-    "text": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
-    "outlet": "NPR",
-    "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-    "date": "2026-12-26T17:13+00:00",
-    "topic": "Health",
-    "others": [
-     {
-      "outlet": "The Guardian",
-      "title": "At least 14 die in retirement home fire in Brazil",
-      "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil"
-     },
-     {
-      "outlet": "BBC News",
-      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
+    "title": "Israeli forces bombard several areas of southern Syria",
+    "text": "Israeli shelling puts a pumping station that supplies 15,000 people with water out of service.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
+    "date": "2026-12-27T13:09+00:00",
+    "topic": "Conflict",
+    "others": [],
     "place": "Israel",
     "lat": 31.5,
     "lon": 35
@@ -268,83 +299,75 @@
     "lon": 8
    },
    {
-    "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-    "text": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
-    "outlet": "NPR",
-    "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+    "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
+    "text": "An attack on a Russian plant came as Ukraine has been pushing hard to develop its own ballistic missiles and narrow a gap with Russia.",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
+    "date": "2026-12-27T18:07+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Ukraine",
+    "lat": 49.2,
+    "lon": 31.3
+   },
+   {
+    "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+    "text": "PM says release of £223bn in sovereign funds ‘could be gamechanging for Ukraine’s war effort’ Andy Burnham says he will push harder with European leaders to find a way to give Ukraine access to billions of pounds in frozen…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+    "date": "2026-12-27T12:44+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Russia",
+    "lat": 65.9,
+    "lon": 95.7
+   },
+   {
+    "title": "Serbia votes for president in shadow of factory blasts",
+    "text": "Chemistry professor Radomir Saicic, a prominent figure in the student protest movement, is widely seen as the frontrunner for the Serbian presidency.",
+    "outlet": "DW",
+    "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-world-4025-rdf",
     "date": "2026-12-27T09:46+00:00",
     "topic": "Politics",
     "others": [
      {
-      "outlet": "DW",
-      "title": "Serbia votes for president in shadow of factory blasts",
-      "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-world-4025-rdf"
+      "outlet": "NPR",
+      "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
      }
     ],
     "place": "Serbia",
     "lat": 44.2,
     "lon": 20.8
-   },
-   {
-    "title": "In Yemen, an Ancient Port City Girds for War",
-    "text": "Aden has long been prized by empires and traders. Now, as Iranian-allied Houthi fighters draw closer, its residents are on edge.",
-    "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html",
-    "date": "2026-12-27T10:01+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Yemen",
-    "lat": 15.9,
-    "lon": 47.5
-   },
-   {
-    "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-    "text": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-26T13:05+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Ukraine",
-    "lat": 49.2,
-    "lon": 31.3
-   },
-   {
-    "title": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
-    "text": "Iranians from all walks of life fear difficult year ahead after 2026 is defined by protests, war and internet shutdowns.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
-    "date": "2026-12-27T11:11+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Iran",
-    "lat": 32.5,
-    "lon": 54.5
-   },
-   {
-    "title": "Russians snap up new homes built on Ukraine 'graveyard'",
-    "text": "Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these properties? And what happened to the Ukrainians who used to lived here?",
-    "outlet": "DW",
-    "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-world-4025-rdf",
-    "date": "2026-12-26T16:03+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Ukraine",
-    "lat": 49.2,
-    "lon": 31.3
    }
   ]
  },
  "costa-rica": {
-  "updated": "2026-12-27T13:18+00:00",
+  "updated": "2026-12-27T18:52+00:00",
   "outlets": [
    "Delfino.cr",
    "El Observador",
    "La Nación",
+   "Monumental",
    "Semanario Universidad",
    "The Tico Times"
   ],
   "stories": [
+   {
+    "title": "Reos del CACCO reclamaron con «huelga de hambre» por cantidad de comida: Justicia defiende porciones brindadas",
+    "text": "93 reclusos del CACCO se unieron a protesta",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/27/reos-del-cacco-reclamaron-con-huelga-de-hambre-por-cantidad-de-comida-justicia-defiende-porciones-brindadas/",
+    "date": "2026-12-27T17:55+00:00",
+    "topic": "Politics",
+    "others": [
+     {
+      "outlet": "El Observador",
+      "title": "96 reos del Cacco en huelga de hambre por cantidad de comida, según ministro de Justicia",
+      "url": "https://observador.cr/96-reos-del-cacco-en-huelga-de-hambre-por-cantidad-de-comida-segun-ministro-de-justicia/"
+     }
+    ]
+   },
    {
     "title": "Dos hombres fueron asesinados a balazos en Navidad y otros dos resultaron heridos en las últimas horas",
     "text": "Las estadísticas de la policía judicial también revelan que el 80% de los homicidios se cometieron con armas de fuego.",
@@ -396,30 +419,104 @@
     ]
    },
    {
-    "title": "Washington debería revisar sus aranceles a Costa Rica y República Dominicana",
-    "text": "Excancilleres de Costa Rica y República Dominicana exponen cómo el arancel adicional del 12,5% impuesto por Trump amenaza las cadenas de suministro de dispositivos médicos",
+    "title": "Cruz Roja atendió accidentes acuáticos y emergencia por caídas de puente colgante durante último fin de semana del año",
+    "text": "Dieron cobertura a Tope Nacional",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/27/cruz-roja-atendio-accidentes-acuaticos-y-emergencia-por-caidas-de-puente-colgante-durante-ultimo-fin-de-semana-del-ano/",
+    "date": "2026-12-27T18:03+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "Contraloría advierte al Minae riesgo de parálisis en áreas marinas por inminente retiro de fondos internacionales",
+    "text": "Cuatro de cada diez zonas marino-costeras dependen de grupos y ayuda externa para operar, un modelo en riesgo al reclasificarse país como de renta alta.",
     "outlet": "La Nación",
-    "url": "https://www.nacion.com/economia/washington-deberia-revisar-sus-aranceles-a-costa/OFQE5S472JGITPOTM63YO6MCJQ/story/",
-    "date": "2026-12-27T13:00+00:00",
+    "url": "https://www.nacion.com/el-pais/contraloria-advierte-al-minae-riesgo-de-paralisis/QXEE3GCOVBB3PLT25DRDXSM3LE/story/",
+    "date": "2026-12-27T18:36+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "MEIC reportó disminuciones en medicamentos de hasta ₡26 mil tras entrada en vigencia de decreto",
+    "text": "Fiscalizaron más de 40 establecimientos",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/27/meic-reporto-disminuciones-en-medicamentos-de-hasta-%e2%82%a126-mil-tras-entrada-en-vigencia-de-decreto/",
+    "date": "2026-12-27T17:48+00:00",
+    "topic": "Crime and justice",
+    "others": []
+   },
+   {
+    "title": "Contraloría detectó cinco aeronaves de Vigilancia Aérea fuera de servicio",
+    "text": "Advierten riesgos para seguridad nacional",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/27/contraloria-detecto-cinco-aeronaves-de-vigilancia-aerea-fuera-de-servicio/",
+    "date": "2026-12-27T18:07+00:00",
+    "topic": "General",
+    "others": []
+   }
+  ],
+  "briefs": [
+   {
+    "title": "¿Qué tan rápido puede avanzar un melanoma? Dermatóloga advierte que puede evolucionan en cuestión de meses",
+    "text": "Cuanto menor sea la profundidad del melanoma al momento del diagnóstico, generalmente menor será el riesgo de metástasis.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/que-tan-rapido-puede-avanzar-un-melanoma-dermatologa-advierte-que-puede-evolucionan-en-cuestion-de-meses/",
+    "date": "2026-12-27T18:03+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "Driving in Santa Teresa or Malpaís? Slow Down, 76 Animals Have Been Reported Hit",
+    "text": "Santa Teresa wildlife is being hit on local roads, with 76 cases reported since June. See where to slow down and who to call for an injured animal.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2026/12/27/santa-teresa-malpais-wildlife-roadkill-costa-rica",
+    "date": "2026-12-27T17:56+00:00",
+    "topic": "Climate and nature",
+    "others": []
+   },
+   {
+    "title": "Listas de espera de la CCSS: el 2026 termina con datos de 1,3 millones de casos pendientes de consultas, procedimientos y cirugías",
+    "text": "Especialidades como Radiología, Ortopedia, Oftalmología y Cirugía general son de las que acumulan más casos de espera en la CCSS. Cifras no incluyen avances o rezagos de noviembre y diciembre",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/el-pais/listas-de-espera-de-la-ccss-el-2026-termina-con/UOMQAX72HNH2RO7E7Q4ADY6FKM/story/",
+    "date": "2026-12-27T17:11+00:00",
+    "topic": "Health",
+    "others": []
+   },
+   {
+    "title": "Astronautas de la Estación Espacial Internacional realizan segunda caminata espacial para reparaciones",
+    "text": "Actualmente hay siete astronautas a bordo de la Estación Espacial Internacional (EEI): tres estadounidenses, tres rusos y un canadiense",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/el-mundo/astronautas-de-la-estacion-espacial-internacional/JCN6YUMKQJAJLGGGGUVO4YLF2Q/story/",
+    "date": "2026-12-27T17:18+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "Costa Rica’s Deportation of Foreign Nationals Jump in 2026",
+    "text": "Costa Rica deportations rose 39% in 2026 to 1,792 people through Dec. 20. Two residents also lost their legal status after criminal convictions.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2026/12/27/costa-rica-deportations-2026-increase-residency-canceled",
+    "date": "2026-12-27T15:00+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "Naufragio en la costa de Ecuador deja seis muertos y tres desaparecidos",
+    "text": "La embarcación con pasajeros naufragó en la noche del sábado en medio de fuerte oleaje en el Pacífico frente a la provincia de Esmeraldas",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/el-mundo/naufragio-en-la-costa-de-ecuador-deja-seis-muertos/7WM4HG7S3VECTCMMXOEGS367NQ/story/",
+    "date": "2026-12-27T16:02+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "¿Podrían cambiar el precio y el sabor del café por el fenómeno de El Niño? Esto dicen los expertos",
+    "text": "Altas temperaturas afectan su calidad",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/27/podrian-cambiar-el-precio-y-el-sabor-del-cafe-por-el-fenomeno-de-el-nino-esto-dicen-los-expertos/",
+    "date": "2026-12-27T16:12+00:00",
     "topic": "Economy",
-    "others": []
-   },
-   {
-    "title": "Incendio deja al menos 14 muertos y ocho heridos en hogar de ancianos al sur de Brasil",
-    "text": "Emergencia se produjo la noche del viernes en un hogar de ancianos en la localidad de Porto Belo",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/el-mundo/al-menos-14-muertos-y-ocho-heridos-deja-incendio/24HGRZ4DS5HUDG66EDEKEWM5KE/story/",
-    "date": "2026-12-27T02:54+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "¿Cómo cambió lo que se estudia en Costa Rica? Estas son las carreras universitarias que ganaron y perdieron terreno en los últimos 12 años",
-    "text": "Conozca cuáles carreras universitarias ganaron y perdieron popularidad en Costa Rica en los últimos 12 años, según un análisis de 469.761 títulos registrados por Conare.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/el-pais/como-cambio-lo-que-se-estudia-en-costa-rica-estas/7DBB3EIQHZCSNGU3MA4TH6S2WQ/story/",
-    "date": "2026-12-27T11:30+00:00",
-    "topic": "General",
     "others": []
    },
    {
@@ -428,92 +525,6 @@
     "outlet": "El Observador",
     "url": "https://observador.cr/cuatro-expolicias-inhabilitados-volvieron-al-sector-publico-contraloria-pide-a-seguridad-recuperar-293-millones-en-cesantia/",
     "date": "2026-12-27T06:02+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "El Niño deja decenas de víctimas en América Latina en plena época navideña",
-    "text": "Inundaciones y ola de calor golpean Bolivia, Paraguay, Ecuador y Perú",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/el-mundo/el-nino-deja-decenas-de-victimas-en-america-latina/NZTOFXRSJVE2DLTVSQL5EWNFJI/story/",
-    "date": "2026-12-27T03:57+00:00",
-    "topic": "Disaster",
-    "others": []
-   }
-  ],
-  "briefs": [
-   {
-    "title": "Seis de los mayores descubrimientos científicos de 2026 y una revelación exclusiva",
-    "text": "Nuevas especies de monos y gatos son parte de los hallazgos de este 2026.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/seis-de-los-mayores-descubrimientos-cientificos-de-2026-y-una-revelacion-exclusiva/",
-    "date": "2026-12-27T06:06+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Gobernar cuando el agua sube",
-    "text": "Ecuador cierra 2026 frente a un episodio severo de El Niño que ya deja decenas de fallecidos, cientos de miles de afectados y pérdidas millonarias; el reto inmediato es la emergencia, pero el de fondo es convertir la gestión del…",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/gobernar-cuando-el-agua-sube",
-    "date": "2026-12-26T14:30+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Costa Rica Moves to Speed Up Approval of Pesticides Already Used Abroad",
-    "text": "Costa Rica pesticide approval could get faster for products already used abroad. See what the new decree changes and which chemicals are excluded.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/26/costa-rica-pesticide-approval-decree-oecd",
-    "date": "2026-12-27T01:33+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Costa Rica rompe récord con más de 104 toneladas de droga incautadas en el 2026",
-    "text": "Michael Soto, director interino de la policía judicial, aseguró que nunca antes en la historia del país se había decomisado tanta droga en un solo año.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/costa-rica-rompe-record-con-mas-de-104-toneladas-de-droga-incautadas-en-el-2026/",
-    "date": "2026-12-27T06:01+00:00",
-    "topic": "Crime and justice",
-    "others": []
-   },
-   {
-    "title": "Costa Rica Coffee Land Will Become Forest to Protect Water for 9,000 People",
-    "text": "Costa Rica coffee land in Acosta will become native forest to protect drinking water for 9,000 people. See who is behind it and why it matters.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/26/costa-rica-coffee-land-forest-water-palmichal-acosta",
-    "date": "2026-12-26T23:06+00:00",
-    "topic": "Climate and nature",
-    "others": []
-   },
-   {
-    "title": "Accidentes de tránsito y homicidios dejan cuatro personas fallecidas este 25 de diciembre",
-    "text": "El Organismo de Investigación Judicial (OIJ) reporta cuatro personas fallecidas el jueves 25 de diciembre en hechos separados registrados en Guanacaste, San José y Alajuela.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/sucesos/accidentes-de-transito-y-homicidios-dejan-cuatro/6HPLOTTU55D4LGAJD6SPKIEGO4/story/",
-    "date": "2026-12-26T15:25+00:00",
-    "topic": "Crime and justice",
-    "others": [],
-    "place": "Guanacaste",
-    "lat": 10.5,
-    "lon": -85.4
-   },
-   {
-    "title": "Paraguay ordena evacuación de ciudad por El Niño, que también afecta a Ecuador y Perú",
-    "text": "El general Manuel Rodríguez, comandante de las Fuerzas Militares a cargo de la coordinación del operativo de emergencia, confirmó a la AFP que la evacuación \"en principio voluntaria\" abarca a toda la población de la ciudad.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/paraguay-ordena-evacuacion-de-ciudad-por-el-nino-que-tambien-afecta-a-ecuador-y-peru/",
-    "date": "2026-12-26T21:40+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Five People Fall From Suspension Bridge in Costa Rica, Two in Critical Condition",
-    "text": "Five people fell from a Bajos del Toro suspension bridge in Costa Rica and two are in critical condition. Here is what the Red Cross has confirmed.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/26/bajos-del-toro-suspension-bridge-fall-sarchi",
-    "date": "2026-12-26T21:24+00:00",
     "topic": "General",
     "others": []
    }
