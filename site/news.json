@@ -1,6 +1,6 @@
 {
  "world": {
-  "updated": "2026-12-28T06:34+00:00",
+  "updated": "2026-12-28T19:01+00:00",
   "outlets": [
    "Al Jazeera",
    "BBC News",
@@ -14,17 +14,40 @@
   ],
   "stories": [
    {
-    "title": "At least 21 dead in stampede ahead of French rapper's concert",
-    "text": "A stampede in Cameroon's capital late Saturday ahead of a concert by French rapper Tiakola left at least 21 people dead, authorities said Sunday.",
+    "title": "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
+    "text": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard.",
     "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/ngoa-ekelle-military-stadium-stampede-tiakola-concert/",
+    "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+    "date": "2026-12-28T18:59+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "New York Times",
+      "title": "Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack",
+      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference"
+     }
+    ],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+    "text": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
     "date": "2026-12-28T01:13+00:00",
     "topic": "Conflict",
     "others": [
      {
-      "outlet": "The Guardian",
-      "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-      "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
+      "outlet": "Sky News",
+      "title": "At least 21 die in stampede before rapper's concert, say authorities",
+      "url": "https://news.sky.com/story/at-least-21-die-in-stampede-before-rapper-tiakolas-stadium-concert-in-cameroon-authorities-say-13627876"
      },
      {
       "outlet": "BBC News",
@@ -32,9 +55,9 @@
       "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss"
      },
      {
-      "outlet": "Sky News",
-      "title": "At least 21 die in stampede before rapper's concert, say authorities",
-      "url": "https://news.sky.com/story/at-least-21-die-in-stampede-before-rapper-tiakolas-stadium-concert-in-cameroon-authorities-say-13627876"
+      "outlet": "CBS News",
+      "title": "At least 21 dead in stampede ahead of French rapper's concert",
+      "url": "https://www.cbsnews.com/news/ngoa-ekelle-military-stadium-stampede-tiakola-concert/"
      },
      {
       "outlet": "New York Times",
@@ -42,32 +65,83 @@
       "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html"
      }
     ],
-    "place": "France",
-    "lat": 46.6,
-    "lon": 2.3
+    "place": "Cameroon",
+    "lat": 5.7,
+    "lon": 12.6
    },
    {
-    "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
-    "text": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut.",
-    "outlet": "DW",
-    "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf",
-    "date": "2026-12-27T14:56+00:00",
+    "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+    "text": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
+    "outlet": "NPR",
+    "url": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
+    "date": "2026-12-28T12:24+00:00",
     "topic": "Conflict",
     "others": [
      {
-      "outlet": "NPR",
-      "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
-      "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+      "outlet": "BBC News",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
      },
      {
       "outlet": "CBS News",
-      "title": "Israel says it targeted Hezbollah's chief of staff in strike",
-      "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
+      "title": "Megaspeed charged with alleged illegal transfers of Nvidia AI chips",
+      "url": "https://www.cbsnews.com/news/singapore-megapseed-nvidia-charged-ai-chips/"
+     }
+    ],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+    "text": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-28T14:06+00:00",
+    "topic": "Politics",
+    "others": [
+     {
+      "outlet": "Sky News",
+      "title": "Ousted PM vows to try again after failed attempt to return to Bangladesh",
+      "url": "https://news.sky.com/story/ousted-bangladeshi-leader-threatened-with-death-penalty-blocked-from-crossing-border-to-home-country-13627998"
      },
      {
       "outlet": "New York Times",
-      "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
-      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html"
+      "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
+      "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Sheikh Hasina denied Bangladesh entry in first attempt since 2024 exile",
+      "url": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile?traffic_source=rss"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+      "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
+     }
+    ],
+    "place": "Bangladesh",
+    "lat": 23.8,
+    "lon": 90.3
+   },
+   {
+    "title": "Israel warns it will strike 'without mercy' after killing Hezbollah commander in Lebanon",
+    "text": "Israel has warned it will strike its enemies \"with an iron fist and without mercy\" after killing Hezbollah's chief of staff in Lebanon.",
+    "outlet": "Sky News",
+    "url": "https://news.sky.com/story/israel-warns-it-will-strike-without-mercy-after-killing-hezbollah-commander-in-lebanon-13627948",
+    "date": "2026-12-27T21:11+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "DW",
+      "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+      "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+      "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
      }
     ],
     "place": "Israel",
@@ -75,22 +149,29 @@
     "lon": 35
    },
    {
-    "title": "Serbia's student movement declares victory in presidential election",
-    "text": "Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic.",
-    "outlet": "DW",
-    "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf",
+    "title": "Cuba warns U.S. it \"will respond forcefully\" to further attacks",
+    "text": "Cuba's prime minister said Monday the country \"will respond forcefully\" to any further strikes after U.S. attack",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/",
+    "date": "2026-12-28T16:46+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Cuba",
+    "lat": 21.6,
+    "lon": -78.9
+   },
+   {
+    "title": "Serbia's student-led movement declares victory in presidential election",
+    "text": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-28T03:10+00:00",
     "topic": "Politics",
     "others": [
      {
-      "outlet": "BBC News",
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "outlet": "Al Jazeera",
-      "title": "Serbia’s student-backed Saicic declares victory in presidential election",
-      "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss"
+      "outlet": "DW",
+      "title": "Serbia's student movement declares victory in presidential election",
+      "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf"
      },
      {
       "outlet": "The Guardian",
@@ -101,126 +182,6 @@
     "place": "Serbia",
     "lat": 44.2,
     "lon": 20.8
-   },
-   {
-    "title": "LIVE: Sheikh Hasina arrives at India border as she plans Bangladesh return",
-    "text": "Authorities say the ousted PM, who faces death sentence, will be immediately arrested if she returns.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
-    "date": "2026-12-28T06:26+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "New York Times",
-      "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
-      "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html"
-     },
-     {
-      "outlet": "The Guardian",
-      "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
-      "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor"
-     }
-    ],
-    "place": "India",
-    "lat": 22.8,
-    "lon": 79.5
-   },
-   {
-    "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-    "text": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat",
-    "outlet": "NPR",
-    "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
-    "date": "2026-12-27T17:13+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "The Guardian",
-      "title": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
-      "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
-     }
-    ],
-    "place": "Israel",
-    "lat": 31.5,
-    "lon": 35
-   },
-   {
-    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-    "text": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-28T04:52+00:00",
-    "topic": "Politics",
-    "others": [
-     {
-      "outlet": "Sky News",
-      "title": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China",
-      "url": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980"
-     },
-     {
-      "outlet": "Al Jazeera",
-      "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
-      "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss"
-     }
-    ],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "'A war is not the answer': Trump urged not to invade Cuba as opposition grows",
-    "text": "President Donald Trump has been warned \"a war of aggression is not the answer\" amid growing concerns he could launch military action in Cuba.",
-    "outlet": "Sky News",
-    "url": "https://news.sky.com/story/trump-urged-not-to-invade-cuba-as-several-republicans-join-opposition-13627988",
-    "date": "2026-12-28T03:07+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-    "text": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-27T17:51+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "The Guardian",
-      "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
-      "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
-     }
-    ],
-    "place": "Lebanon",
-    "lat": 33.9,
-    "lon": 35.9
-   }
-  ],
-  "briefs": [
-   {
-    "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-    "text": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S.",
-    "outlet": "NPR",
-    "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
-    "date": "2026-12-27T21:12+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "Israel warns it will strike 'without mercy' after killing Hezbollah commander in Lebanon",
-    "text": "Israel has warned it will strike its enemies \"with an iron fist and without mercy\" after killing Hezbollah's chief of staff in Lebanon.",
-    "outlet": "Sky News",
-    "url": "https://news.sky.com/story/israel-warns-it-will-strike-without-mercy-after-killing-hezbollah-commander-in-lebanon-13627948",
-    "date": "2026-12-27T21:11+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Israel",
-    "lat": 31.5,
-    "lon": 35
    },
    {
     "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
@@ -239,31 +200,98 @@
     "place": "Ukraine",
     "lat": 49.2,
     "lon": 31.3
+   }
+  ],
+  "briefs": [
+   {
+    "title": "US launches strike on Cuba: What we know",
+    "text": "Cuban officials denounce US strike as unjustified, assert military readiness to repel aggression and defend sovereignty.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know?traffic_source=rss",
+    "date": "2026-12-28T17:19+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "BBC News",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "outlet": "New York Times",
+      "title": "What to Know About the U.S. Military Strikes on Cuba",
+      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html"
+     }
+    ],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
    },
    {
-    "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-    "text": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-27T12:01+00:00",
+    "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
+    "text": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana.",
+    "outlet": "NPR",
+    "url": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
+    "date": "2026-12-28T16:48+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "CBS News",
+      "title": "Photos show scenes in Havana after U.S. strikes on Cuba",
+      "url": "https://www.cbsnews.com/news/us-strikes-cuba-havana-photos/"
+     }
+    ],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China",
+    "text": "Donald Trump has said he won't sign a \"ridiculous\" law introducing tougher controls on exports of advanced computer chips.",
+    "outlet": "Sky News",
+    "url": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980",
+    "date": "2026-12-28T08:31+00:00",
     "topic": "Conflict",
     "others": [
      {
       "outlet": "New York Times",
-      "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
-      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html"
+      "title": "Taiwan Rejects Trump’s Claim that Island is Part of China",
+      "url": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html"
      }
     ],
-    "place": "Yemen",
-    "lat": 15.9,
-    "lon": 47.5
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
    },
    {
-    "title": "Powerful storm poised to hit US east coast amid busy holiday travel season",
-    "text": "Ferocious nor’easter projected to strike 14-state region with heavy rain and strong winds on the last week of the year A ferocious US east coast storm was poised to disrupt travelers returning from a holiday weekend on Monday or…",
+    "title": "US Congress reacts to Trump’s military attack on Cuba",
+    "text": "Democratic lawmakers accuse president of bypassing Congress, escalating tensions and dragging US into another conflict.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba?traffic_source=rss",
+    "date": "2026-12-28T16:39+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "Why has the US attacked Cuba, and what might happen next?",
+    "text": "US strike on a military facility in Havana follows year-long pressure campaign by Trump administration US attacks Cuba - live updates Donald Trump has said the US military launched a “precision strike” against Cuba , marking the…",
     "outlet": "The Guardian",
-    "url": "https://www.theguardian.com/us-news/2026/dec/27/noreaster-storm-busy-holiday-travel-season",
-    "date": "2026-12-27T20:55+00:00",
+    "url": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
+    "date": "2026-12-28T18:37+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "First Thing: Trump says US has attacked Cuba",
+    "text": "President claims strike to eliminate ‘offensive drone and missile program’ was ‘completely successful’. Plus: powerful storm poised to hit US east coast • Don’t already get First Thing in your inbox? Sign up here Good morning.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/28/first-thing-trump-says-us-has-attacked-cuba",
+    "date": "2026-12-28T14:01+00:00",
     "topic": "Disaster",
     "others": [],
     "place": "United States",
@@ -271,34 +299,11 @@
     "lon": -98.7
    },
    {
-    "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
-    "text": "Another protest against the new Israeli government has turned violent, with several police officers hurt in clashes. Former Prime Minister Benjamin Netanyahu has urged nonviolence but appealed for further rallies.",
-    "outlet": "DW",
-    "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-world-4025-rdf",
-    "date": "2026-12-27T09:13+00:00",
-    "topic": "Crime and justice",
-    "others": [
-     {
-      "outlet": "BBC News",
-      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "outlet": "New York Times",
-      "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
-      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html"
-     }
-    ],
-    "place": "Israel",
-    "lat": 31.5,
-    "lon": 35
-   },
-   {
-    "title": "Deadlock, denial and disowning war: how international law was undermined in 2026",
-    "text": "Armed conflicts rose around the world, a new nuclear arms race geared up, and the US joined Israel’s war on Iran This was the year we watched the chaos that ensues when those given responsibility to uphold international law…",
-    "outlet": "The Guardian",
-    "url": "https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026",
-    "date": "2026-12-27T06:00+00:00",
+    "title": "U.S. launches 'precision strikes' on Cuba and says more action is possible",
+    "text": "Trump said the U.S. struck the military facility in Havana to \"eliminate its offensive drone and missile program.\" Cuba's president says the regime seeks to avoid military escalation, but vowed to defend the country.",
+    "outlet": "NPR",
+    "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+    "date": "2026-12-28T08:20+00:00",
     "topic": "Conflict",
     "others": [],
     "place": "United States",
@@ -306,21 +311,21 @@
     "lon": -98.7
    },
    {
-    "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
-    "text": "Officials said arms store was among targets in Bekaa region, one day after killing of Hezbollah’s military commander Israel has launched a wave of airstrikes in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, in a further…",
-    "outlet": "The Guardian",
-    "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
-    "date": "2026-12-27T18:18+00:00",
+    "title": "US markets dip amid geopolitical tensions and Cuba military strike",
+    "text": "Defence stocks outperform as broader market drops; Lockheed Martin, Northrop Grumman, and RTX see slight gains.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss",
+    "date": "2026-12-28T16:35+00:00",
     "topic": "Conflict",
     "others": [],
-    "place": "Israel",
-    "lat": 31.5,
-    "lon": 35
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
    }
   ]
  },
  "costa-rica": {
-  "updated": "2026-12-28T06:34+00:00",
+  "updated": "2026-12-28T19:01+00:00",
   "outlets": [
    "Delfino.cr",
    "El Observador",
@@ -331,186 +336,183 @@
   ],
   "stories": [
    {
-    "title": "Cruz Roja atendió accidentes acuáticos y emergencia por caídas de puente colgante durante último fin de semana del año",
-    "text": "Dieron cobertura a Tope Nacional",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/27/cruz-roja-atendio-accidentes-acuaticos-y-emergencia-por-caidas-de-puente-colgante-durante-ultimo-fin-de-semana-del-ano/",
-    "date": "2026-12-27T23:43+00:00",
-    "topic": "General",
-    "others": [
-     {
-      "outlet": "La Nación",
-      "title": "Seis accidentes acuáticos dejan cinco muertos durante este fin de semana",
-      "url": "https://www.nacion.com/sucesos/seis-accidentes-acuaticos-dejan-cinco-muertos/3QUZMTNFIVH2JERPVXSKBYP52Y/story/"
-     }
-    ]
-   },
-   {
-    "title": "Daño en tómbola de números detuvo primer sorteo de consolación de la JPS por 15 minutos",
-    "text": "La tómbola de números dañada atrasó el primer sorteo de consolación de la JPS este domingo.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/el-pais/dano-en-tombola-de-numeros-atrasa-primer-sorteo-de/EUJONJTGTZHGVKRO7EESXP6A4Y/story/",
-    "date": "2026-12-28T04:26+00:00",
-    "topic": "General",
-    "others": [
-     {
-      "outlet": "El Observador",
-      "title": "¿Tiene billetes del primer sorteo de consolación? Revise la lista completa de números y series premiados",
-      "url": "https://observador.cr/tiene-billetes-del-primer-sorteo-de-consolacion-revise-la-lista-completa-de-numeros-y-series-premiados/"
-     }
-    ]
-   },
-   {
-    "title": "Astronautas de la EEI reparan parcialmente el sistema de refrigeración tras segunda caminata espacial",
-    "text": "El 21 de diciembre falló una bomba en uno de los dos sistemas de refrigeración de la EEI, dando lugar a reparaciones urgentes que han requerido que los astronautas pasen más de 12 horas fuera del laboratorio espacial.",
+    "title": "Gobierno de Costa Rica llama al diálogo tras ataque de Estados Unidos a Cuba, sin condenar ni respaldar la intervención militar",
+    "text": "El Gobierno de Costa Rica llamó a evitar una escalada militar y privilegiar las vías diplomáticas, tras el ataque de Estados Unidos contra instalaciones militares en La Habana, Cuba.",
     "outlet": "El Observador",
-    "url": "https://observador.cr/astronautas-de-la-eei-reparan-parcialmente-el-sistema-de-refrigeracion-tras-segunda-caminata-espacial/",
-    "date": "2026-12-27T20:47+00:00",
-    "topic": "General",
-    "others": [
-     {
-      "outlet": "La Nación",
-      "title": "Astronautas de la Estación Espacial Internacional realizan segunda caminata espacial para reparaciones",
-      "url": "https://www.nacion.com/el-mundo/astronautas-de-la-estacion-espacial-internacional/JCN6YUMKQJAJLGGGGUVO4YLF2Q/story/"
-     }
-    ]
-   },
-   {
-    "title": "Oleada de aviones militares estadounidenses desplegándose cerca de Cuba: análisis de AFP",
-    "text": "El presidente cubano, Miguel Díaz-Canel, declaró el sábado que su país no se rendirá ante la agresión estadounidense, según informó el periódico estatal Granma.",
-    "outlet": "Semanario Universidad",
-    "url": "https://semanariouniversidad.com/mundo/oleada-de-aviones-militares-estadounidenses-desplegandose-cerca-de-cuba-analisis-de-afp/",
-    "date": "2026-12-27T06:05+00:00",
+    "url": "https://observador.cr/gobierno-de-costa-rica-llama-al-dialogo-tras-ataque-de-estados-unidos-a-cuba-sin-condenar-ni-respaldar-la-intervencion-militar/",
+    "date": "2026-12-28T18:33+00:00",
     "topic": "Politics",
     "others": [
      {
-      "outlet": "El Observador",
-      "title": "EE.UU. moviliza aviones militares cerca de Cuba, que advierte que no se rendirá ante una agresión",
-      "url": "https://observador.cr/ee-uu-moviliza-aviones-militares-cerca-de-cuba-que-advierte-que-no-se-rendira-ante-una-agresion/"
-     },
-     {
       "outlet": "La Nación",
-      "title": "Presidente cubano asegura que la isla no se rendirá ante una agresión de EE.UU.",
-      "url": "https://www.nacion.com/el-mundo/presidente-cubano-asegura-que-la-isla-no-se/IIZKUMP4WVGFLFDJUNSUEQBNLA/story/"
+      "title": "China se compromete a respaldar a Cuba tras el ataque militar de Estados Unidos",
+      "url": "https://www.nacion.com/el-mundo/china-se-compromete-a-respaldar-a-cuba-tras-el/BNXBGHFJ3JAWXNAIFI4AWH5ZVI/story/"
      }
     ]
    },
    {
-    "title": "Fiscalía investiga posibles daños ambientales en residencial de Santa Ana",
-    "text": "El caso se investiga en la Fiscalía Adjunta de Pavas",
+    "title": "Premios del primer sorteo de consolación se vendieron en Coto Brus, San José y Coronado",
+    "text": "Premio mayor de ₡2.000 millones",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/28/premios-del-primer-sorteo-de-consolacion-se-vendieron-en-coto-brus-san-jose-y-coronado/",
+    "date": "2026-12-28T16:56+00:00",
+    "topic": "General",
+    "others": [
+     {
+      "outlet": "La Nación",
+      "title": "Daño en tómbola de números detuvo primer sorteo de consolación de la JPS por 15 minutos",
+      "url": "https://www.nacion.com/el-pais/dano-en-tombola-de-numeros-atrasa-primer-sorteo-de/EUJONJTGTZHGVKRO7EESXP6A4Y/story/"
+     }
+    ],
+    "place": "San José",
+    "lat": 9.93,
+    "lon": -84.08
+   },
+   {
+    "title": "Cuba rompe relaciones diplomáticas con EE. UU. tras ataque",
+    "text": "\"Declaro a nombre del gobierno de la República de Cuba la ruptura de relaciones diplomáticas con los Estados Unidos de América\", afirmó el canciller cubano. La entrada Cuba rompe relaciones diplomáticas con EE. UU.",
+    "outlet": "Semanario Universidad",
+    "url": "https://semanariouniversidad.com/mundo/cuba-rompe-relaciones-diplomaticas-con-ee-uu-tras-ataque/",
+    "date": "2026-12-28T15:57+00:00",
+    "topic": "Humanitarian",
+    "others": [
+     {
+      "outlet": "El Observador",
+      "title": "Así quedó la zona atacada por Estados Unidos en La Habana: Cuba rompe relaciones diplomáticas con Washington",
+      "url": "https://observador.cr/asi-quedo-la-zona-atacada-por-estados-unidos-en-la-habana-cuba-rompe-relaciones-diplomaticas-con-washington/"
+     },
+     {
+      "outlet": "La Nación",
+      "title": "Cuba rompe relaciones diplomáticas con Estados Unidos, exige salida de diplomáticos y suspende vuelos de regreso de migrantes",
+      "url": "https://www.nacion.com/el-mundo/cuba-rompe-relaciones-diplomaticas-con-estados/L5Z7E7GYK5BF3KZ3QI6QESFHI4/story/"
+     }
+    ]
+   },
+   {
+    "title": "US Strikes Four Havana Depots a Day Before Costa Rica Attends Trump Summit",
+    "text": "The US struck four Havana port depots it says held Cuban attack drones, a day before Costa Rica attends a US security dinner. What it means here.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2026/12/28/us-strike-cuba-havana-costa-rica",
+    "date": "2026-12-28T12:39+00:00",
+    "topic": "Conflict",
+    "others": []
+   },
+   {
+    "title": "Trabajadores que ganen hasta ₡923.000 no pagarán Impuesto sobre la Renta en 2027",
+    "text": "El ajuste de 0,55% por inflación entrará a regir el viernes 1.° de enero y también actualiza los tramos para personas independientes, empresas y créditos fiscales.",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/trabajadores-que-ganen-hasta-923-000-no-pagaran-impuesto-sobre-la-renta-en-2027",
+    "date": "2026-12-28T18:54+00:00",
+    "topic": "Economy",
+    "others": []
+   },
+   {
+    "title": "OIJ colaboró en investigación que permitió capturar a seis sospechosos de asesinar a dos estadounidenses en Panamá",
+    "text": "Una de las víctimas residió durante más de 20 años en Costa Rica, donde impulsó proyectos ambientales.",
     "outlet": "El Observador",
-    "url": "https://observador.cr/fiscalia-investiga-posibles-danos-ambientales-en-residencial-de-santa-ana/",
-    "date": "2026-12-28T06:05+00:00",
+    "url": "https://observador.cr/oij-colaboro-en-investigacion-que-permitio-capturar-a-seis-sospechosos-de-asesinar-a-dos-estadounidenses-en-panama-informan-medios-locales/",
+    "date": "2026-12-28T18:10+00:00",
     "topic": "Crime and justice",
     "others": []
    },
    {
-    "title": "Missing Swimmer Found Dead Near Jacó, Bringing Christmas Water Deaths to Five",
-    "text": "Costa Rica drownings and water accidents left five dead at Christmas, including a swimmer near Jacó. Learn how to spot and escape a rip current.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/27/costa-rica-drownings-christmas-2026-jaco-cahuita",
-    "date": "2026-12-27T20:52+00:00",
+    "title": "Video | Futbolista neozelandés Tim Payne cierra sus vacaciones en Costa Rica jugando golf en Guanacaste",
+    "text": "El jugador profesional de fútbol pasó diciembre en el territorio nacional junto a su hijo y su esposa, quien es de ascendencia costarricense",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/video-futbolista-neozelandes-tim-payne-cierra-sus-vacaciones-en-costa-rica-jugando-golf-en-guanacaste/",
+    "date": "2026-12-28T18:53+00:00",
     "topic": "General",
     "others": [],
-    "place": "Jacó",
-    "lat": 9.61,
-    "lon": -84.63
+    "place": "Guanacaste",
+    "lat": 10.5,
+    "lon": -85.4
    },
    {
-    "title": "Singapur imputa a Megaspeed por presuntos crímenes financieros",
-    "text": "Singapur imputa a Megaspeed por presunto lavado de dinero ligado al desvío de chips Nvidia hacia China.",
+    "title": "Lloró al ser desalojado en Crucitas y un año después cayó como presunto testaferro: vea aquí el video",
+    "text": "En noviembre de 2025 cuando autoridades policiales ejecutaban el desalojo de la comunidad de Chorreras, en Cutris de San Carlos, el caso de un adulto mayor llamó la atención por el llanto del hombre al tener que salir del sitio…",
     "outlet": "La Nación",
-    "url": "https://www.nacion.com/economia/singapur-imputa-a-megaspeed-por-presuntos-crimenes/UCTICZ2QABCK5PK56GVAZNAAGA/story/",
-    "date": "2026-12-28T04:49+00:00",
+    "url": "https://www.nacion.com/sucesos/lloro-al-ser-desalojado-en-crucitas-y-un-ano/SCELL32FUZFXRPYRJZC7UCIIWU/story/",
+    "date": "2026-12-28T18:03+00:00",
     "topic": "General",
-    "others": []
-   },
-   {
-    "title": "7 meses y medio en la Asamblea Legislativa: 45 proyectos aprobados, 4 rechazados y mucha polémica",
-    "text": "Señalamientos entre el oficialismo y la oposición marcaron el inicio del período legislativo 2026-2030",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/7-meses-y-medio-en-la-asamblea-legislativa-45-proyectos-aprobados-4-rechazados-y-mucha-polemica/",
-    "date": "2026-12-28T06:01+00:00",
-    "topic": "Politics",
-    "others": []
+    "others": [],
+    "place": "Crucitas",
+    "lat": 10.86,
+    "lon": -84.37
    }
   ],
   "briefs": [
    {
-    "title": "14 de las mejores imágenes de 2026",
-    "text": "Estas son algunas de las mejores imágenes que estos doce meses llenos de actividad nos dejaron como legado.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/14-de-las-mejores-imagenes-de-2026/",
-    "date": "2026-12-28T06:07+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Record $8.1 Billion Surplus Explains Why Your Dollars Buy Less in Costa Rica",
-    "text": "Costa Rica dollar surplus reached a record $8.1 billion in 2026, up 21% on last year. See where the money came from and why each dollar buys less.",
+    "title": "One in Five Tourists Landing in Liberia Is Now Canadian After a 30% Jump",
+    "text": "Canadian tourists in Guanacaste rose 30% in 2026, and one in five visitors landing in Liberia now comes from Canada. US arrivals grew far more slowly.",
     "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/27/costa-rica-dollar-surplus-record-2026",
-    "date": "2026-12-28T01:02+00:00",
+    "url": "https://ticotimes.net/2026/12/28/canadian-tourists-guanacaste-liberia-airport-2026",
+    "date": "2026-12-28T17:12+00:00",
     "topic": "General",
-    "others": []
+    "others": [],
+    "place": "Liberia",
+    "lat": 10.63,
+    "lon": -85.44
    },
    {
-    "title": "¿Lloverá este lunes 28 de diciembre en Costa Rica? Esto pronostica el IMN para el inicio de semana",
-    "text": "Consulte el pronóstico del clima en Costa Rica para este 28 de diciembre, según el Instituto Meteorológico Nacional (IMN).",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/sucesos/llovera-este-lunes-28-de-diciembre-en-costa-rica/BHQ5NMWHO5EPPILG4Z4WRGHPTU/story/",
-    "date": "2026-12-28T00:34+00:00",
-    "topic": "Climate and nature",
-    "others": []
-   },
-   {
-    "title": "Cubans File 14% of Refugee Claims in Costa Rica but Get 61% of Approvals",
-    "text": "Cuban refugees in Costa Rica received 61% of approvals from January to October 2026, with 98% of decided cases accepted. Here is what changed.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/27/cuban-refugees-costa-rica-approvals-2026",
-    "date": "2026-12-27T23:30+00:00",
-    "topic": "Humanitarian",
-    "others": []
-   },
-   {
-    "title": "Vientos alisios acelerados y lluvias dispersas en el Caribe marcarán el inicio de la semana",
-    "text": "Disminuirán las ráfagas máximas",
+    "title": "Carlo Díaz califica como “bastante exitoso” año de Fiscalía, OIJ y DEA",
+    "text": "Se completaron las extradiciones de más de 10 costarricenses",
     "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/27/vientos-alisios-acelerados-y-lluvias-dispersas-en-el-caribe-marcaran-el-inicio-de-la-semana/",
-    "date": "2026-12-27T21:12+00:00",
-    "topic": "Climate and nature",
-    "others": []
-   },
-   {
-    "title": "Legisladores de EE.UU. advierten contra una posible acción militar en Cuba",
-    "text": "Trump le dijo el domingo a un periodista de Fox News que \"tenemos la oportunidad de liberar a Cuba\"",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/legisladores-de-ee-uu-advierten-contra-una-posible-accion-militar-en-cuba/",
-    "date": "2026-12-28T06:25+00:00",
-    "topic": "Politics",
-    "others": [
-     {
-      "outlet": "La Nación",
-      "title": "Legisladores de Estados Unidos advierten sobre una posible acción militar contra Cuba",
-      "url": "https://www.nacion.com/el-mundo/legisladores-de-estados-unidos-advierten-sobre-una/ZYETYG5YCJB5HGC264YJS72RHY/story/"
-     }
-    ]
-   },
-   {
-    "title": "MEIC reportó disminuciones en medicamentos de hasta ₡26 mil tras entrada en vigencia de decreto",
-    "text": "Fiscalizaron más de 40 establecimientos",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/27/meic-reporto-disminuciones-en-medicamentos-de-hasta-%e2%82%a126-mil-tras-entrada-en-vigencia-de-decreto/",
-    "date": "2026-12-27T17:48+00:00",
+    "url": "https://www.monumental.co.cr/2026/12/28/carlo-diaz-califica-como-bastante-exitoso-ano-de-fiscalia-oij-y-dea/",
+    "date": "2026-12-28T15:26+00:00",
     "topic": "Crime and justice",
     "others": []
    },
    {
-    "title": "Contraloría detectó cinco aeronaves de Vigilancia Aérea fuera de servicio",
-    "text": "Advierten riesgos para seguridad nacional",
+    "title": "Flying Between Costa Rica and the US Today? Check Your Flight After the Cuba Strike",
+    "text": "Costa Rica flights to the US may face delays after the Cuba strike. See how long the FAA ban lasts, who can rebook free and when you are owed a refund.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2026/12/28/costa-rica-us-flights-cuba-strike-airspace",
+    "date": "2026-12-28T13:45+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "Frente Amplio condena ataque del gobierno de Trump a Cuba e insta a Costa Rica a alzar la voz por la paz",
+    "text": "La Comisión Política del Frente Amplio (FA) condenó este lunes el ataque militar dirigido por el gobierno de Donald Trump contra instalaciones militares en la ciudad de La Habana, Cuba, la madrugada de este 28 de diciembre.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/politica/frente-amplio-condena-ataque-del-gobierno-de-trump/FJJSQGNS5ZE5FJUUAH2CWKPSXQ/story/",
+    "date": "2026-12-28T17:24+00:00",
+    "topic": "Politics",
+    "others": []
+   },
+   {
+    "title": "Montes de Oca no tendrá celebración de fin de año en cercanías de la Fuente de la Hispanidad",
+    "text": "Alcalde asegura que se hicieron todos los esfuerzos posibles",
     "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/27/contraloria-detecto-cinco-aeronaves-de-vigilancia-aerea-fuera-de-servicio/",
-    "date": "2026-12-27T18:07+00:00",
+    "url": "https://www.monumental.co.cr/2026/12/28/montes-de-oca-no-tendra-celebracion-de-fin-de-ano-en-cercanias-de-la-fuente-de-la-hispanidad/",
+    "date": "2026-12-28T17:01+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "Cruz Roja llama a evitar llamadas falsas durante “Día de los Inocentes”",
+    "text": "Instituciones de socorro reportan múltiples llamadas de “emergencias” que no existen",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/28/cruz-roja-llama-a-evitar-llamadas-falsas-durante-dia-de-los-inocentes/",
+    "date": "2026-12-28T15:48+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "Costa Rica afianzó en 2026 su alineamiento con Estados Unidos sobre Cuba y Palestina, al apartarse de posturas diplomáticas históricas",
+    "text": "Las decisiones del Gobierno de Costa Rica acercaron al país a Washington en dos conflictos internacionales, mientras la Cancillería sostiene que sus posiciones responden a valoraciones propias y no a presiones externas.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/politica/costa-rica-afianzo-en-2026-su-alineamiento-con/MOX2D3V4S5E7BJKTI5N4X5IJTY/story/",
+    "date": "2026-12-28T17:17+00:00",
+    "topic": "Politics",
+    "others": []
+   },
+   {
+    "title": "Costa Rica’s Marine Protected Areas Face Funding Uncertainty",
+    "text": "Costa Rica marine protected areas could lose patrols and monitoring if donor money dries up. In 20 of 51, essential work depends on outside support.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2026/12/28/costa-rica-marine-protected-areas-funding-risk",
+    "date": "2026-12-28T15:05+00:00",
     "topic": "General",
     "others": []
    }
