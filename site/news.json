@@ -1,6 +1,6 @@
 {
  "world": {
-  "updated": "2026-12-29T12:34+00:00",
+  "updated": "2026-12-29T21:13+00:00",
   "outlets": [
    "Al Jazeera",
    "BBC News",
@@ -17,23 +17,18 @@
     "text": "Russia’s President Vladimir Putin confirmed that a Russian cruise missile \"unintentionally\" crossed into Finnish airspace last week.",
     "outlet": "Sky News",
     "url": "https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188",
-    "date": "2026-12-29T12:08+00:00",
+    "date": "2026-12-29T19:39+00:00",
     "topic": "Conflict",
     "others": [
      {
-      "outlet": "BBC News",
-      "title": "Putin admits Russian cruise missile entered Finnish airspace",
-      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+      "outlet": "New York Times",
+      "title": "Putin Apologized For Missile Over Finland. Here’s What We Know",
+      "url": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html"
      },
      {
       "outlet": "CBS News",
       "title": "Putin says Russian missile crossed into Finland unintentionally",
       "url": "https://www.cbsnews.com/news/russia-finland-vladimir-putin-missile-crossed-border/"
-     },
-     {
-      "outlet": "NPR",
-      "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
-      "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile"
      },
      {
       "outlet": "The Guardian",
@@ -46,17 +41,119 @@
     "lon": 95.7
    },
    {
-    "title": "UN Security Council to hold meeting today after Cuba strikes",
-    "text": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard.",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
-    "date": "2026-12-29T12:10+00:00",
+    "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+    "text": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-29T20:40+00:00",
     "topic": "Conflict",
     "others": [
      {
       "outlet": "NPR",
-      "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+      "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
       "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+     }
+    ],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "UN Security Council members spar over US strike on Cuba, international law",
+    "text": "China and Russia were among members warning that the US was destabilising the international order with the Cuba attack.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+    "date": "2026-12-29T21:07+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "The Guardian",
+      "title": "US isolated as UN security council members condemn attack on Cuba",
+      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+     }
+    ],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "What did Hasina achieve by trying to enter Bangladesh?",
+    "text": "Former Prime Minister Sheikh Hasina's attempt to return to Bangladesh from India has galvanized her supporters. But it is yet to be seen whether it will shake up Bangladeshi politics.",
+    "outlet": "DW",
+    "url": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-world-4025-rdf",
+    "date": "2026-12-29T18:51+00:00",
+    "topic": "Politics",
+    "others": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
+      "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+      "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
+     },
+     {
+      "outlet": "New York Times",
+      "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
+      "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html"
+     }
+    ],
+    "place": "Bangladesh",
+    "lat": 23.8,
+    "lon": 90.3
+   },
+   {
+    "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+    "text": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-29T20:40+00:00",
+    "topic": "General",
+    "others": [
+     {
+      "outlet": "CBS News",
+      "title": "Pope Leo welcomes new puppy Max into his household",
+      "url": "https://www.cbsnews.com/news/pope-leo-new-chow-chow-puppy-max/"
+     },
+     {
+      "outlet": "New York Times",
+      "title": "Pup Max I: The Vatican Has a New Best Friend",
+      "url": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html"
+     }
+    ]
+   },
+   {
+    "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
+    "text": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations.",
+    "outlet": "NPR",
+    "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
+    "date": "2026-12-29T16:58+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "The Guardian",
+      "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+      "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government"
+     }
+    ],
+    "place": "Palestine",
+    "lat": 31.9,
+    "lon": 35.3
+   },
+   {
+    "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+    "text": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says",
+    "outlet": "NPR",
+    "url": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
+    "date": "2026-12-29T17:22+00:00",
+    "topic": "Economy",
+    "others": [
+     {
+      "outlet": "The Guardian",
+      "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
+      "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba"
      }
     ],
     "place": "Cuba",
@@ -64,11 +161,67 @@
     "lon": -78.9
    },
    {
+    "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
+    "text": "PM stops short of condemning US attack, a move one former ambassador said could trigger ‘vindictive’ response US attack on Cuba – live updates Could Trump’s attack backfire?",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+    "date": "2026-12-29T18:57+00:00",
+    "topic": "Politics",
+    "others": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
+      "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss"
+     }
+    ],
+    "place": "United Kingdom",
+    "lat": 53.8,
+    "lon": -2.6
+   }
+  ],
+  "briefs": [
+   {
+    "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+    "text": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-29T18:57+00:00",
+    "topic": "Disaster",
+    "others": [
+     {
+      "outlet": "The Guardian",
+      "title": "Three killed as nor’easter hits US east coast while powerful storms target west",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths"
+     }
+    ],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "US strike on Havana in maps and images",
+    "text": "Satellite images showed at least one building had been almost entirely destroyed.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-29T13:34+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "New York Times",
+      "title": "Satellite Images of Cuba Naval Facility Reveal More About Damage From Strikes",
+      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html"
+     }
+    ],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
     "title": "Why has the US struck Cuba and what do we know so far?",
     "text": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
     "outlet": "BBC News",
     "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-29T05:18+00:00",
+    "date": "2026-12-29T19:26+00:00",
     "topic": "Conflict",
     "others": [
      {
@@ -100,90 +253,23 @@
     "lon": -98.7
    },
    {
-    "title": "Photos show scenes in Havana after U.S. strikes on Cuba",
-    "text": "The U.S. attacked a Cuban naval shipyard​, President Trump announced Monday, saying the airstrikes targeted the island's drone and missile program.",
+    "title": "World leaders denounce U.S. airstrikes on Cuba",
+    "text": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard.",
     "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/us-strikes-cuba-havana-photos/",
-    "date": "2026-12-29T10:25+00:00",
+    "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+    "date": "2026-12-29T14:32+00:00",
     "topic": "Conflict",
     "others": [],
-    "place": "Cuba",
-    "lat": 21.6,
-    "lon": -78.9
-   },
-   {
-    "title": "Ousted PM vows to try again after failed attempt to return to Bangladesh",
-    "text": "Bangladesh's ousted prime minister Sheikh Hasina has failed to return home, where she faces the death penalty, after trying to enter from India.",
-    "outlet": "Sky News",
-    "url": "https://news.sky.com/story/ousted-bangladeshi-leader-threatened-with-death-penalty-blocked-from-crossing-border-to-home-country-13627998",
-    "date": "2026-12-28T13:12+00:00",
-    "topic": "Politics",
-    "others": [
-     {
-      "outlet": "New York Times",
-      "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
-      "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html"
-     },
-     {
-      "outlet": "The Guardian",
-      "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-      "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
-     }
-    ],
-    "place": "Bangladesh",
-    "lat": 23.8,
-    "lon": 90.3
-   },
-   {
-    "title": "Russia targeting U.K. banks could impact Americans, experts warn",
-    "text": "Ukraine says Russia will target London as a global financial hub. Experts tell CBS News it already is, and it could impact \"ordinary American citizens.\"",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans/",
-    "date": "2026-12-29T07:25+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Russia",
-    "lat": 65.9,
-    "lon": 95.7
-   },
-   {
-    "title": "Gaza tents flood as officials warn storm poses ‘extreme danger’",
-    "text": "Gaza's Winter Emergency Committee warns that 230,000 families are at risk of flooding as storm brings more rain.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
-    "date": "2026-12-29T10:59+00:00",
-    "topic": "Disaster",
-    "others": [],
-    "place": "Palestine",
-    "lat": 31.9,
-    "lon": 35.3
-   }
-  ],
-  "briefs": [
-   {
-    "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
-    "text": "A storm knocked down trees and power lines, with falling trees killing two people in Virginia and one in New York.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
-    "date": "2026-12-29T04:38+00:00",
-    "topic": "Disaster",
-    "others": [
-     {
-      "outlet": "The Guardian",
-      "title": "At least three killed as powerful storm batters US east coast",
-      "url": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow"
-     }
-    ],
     "place": "United States",
     "lat": 39.9,
     "lon": -98.7
    },
    {
-    "title": "In the U.S. Strike on Cuba, Unsettling Signals for Taiwan",
+    "title": "Trump’s Strike on Cuba Could Embolden China on Taiwan",
     "text": "Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.",
     "outlet": "New York Times",
     "url": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
-    "date": "2026-12-29T11:55+00:00",
+    "date": "2026-12-29T20:42+00:00",
     "topic": "Conflict",
     "others": [],
     "place": "United States",
@@ -191,59 +277,11 @@
     "lon": -98.7
    },
    {
-    "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-    "text": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-29T01:41+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "After U.S. Strikes, Cubans Worry What Comes Next",
-    "text": "Some were shocked and some were thrilled by the U.S. military action. But afterward, it was day-to-day worries that preoccupied people in Havana.",
-    "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html",
-    "date": "2026-12-29T05:01+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "After U.S. Strikes Cuba, Trump Warns, ‘We’re Not Finished’",
-    "text": "The predawn strike on a Cuban facility that the Trump administration said contained offensive weaponry came as the president pushed for regime change in the country. But experts questioned the threat posed by Havana’s weapons.",
-    "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
-    "date": "2026-12-29T09:18+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
-    "text": "UN security council to hold emergency talks today. Plus, Putin apologizes to Finland for ‘unintentional’ missile incident Good morning.",
+    "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
+    "text": "‘Resolute’ Democrats have several options at their disposal once they take control of both chambers of Congress The Trump administration ’s military strikes on the port of Havana in Cuba have led to a deluge of criticism from…",
     "outlet": "The Guardian",
-    "url": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks",
-    "date": "2026-12-29T11:09+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Cuba",
-    "lat": 21.6,
-    "lon": -78.9
-   },
-   {
-    "title": "History of U.S.-Cuba relations driven by fear of foreign influence",
-    "text": "The U.S. strikes against Cuba marked the first direct U.S. military operation against the island in decades, but they followed more than a century of strain between the two Cold War-era adversaries.",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/u-s-cuba-relations/",
-    "date": "2026-12-29T00:24+00:00",
+    "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
+    "date": "2026-12-29T20:16+00:00",
     "topic": "Conflict",
     "others": [],
     "place": "United States",
@@ -251,172 +289,198 @@
     "lon": -98.7
    },
    {
-    "title": "Cuba warns U.S. it \"will respond forcefully\" to further attacks",
-    "text": "Cuba's prime minister said Monday the country \"will respond forcefully\" to any further strikes after U.S. attack",
+    "title": "The U.S. targeted Cuban drones. How sophisticated were the weapons?",
+    "text": "Here's what we know about the drones destroyed in U.S. airstrikes on Cuba.",
     "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/",
-    "date": "2026-12-29T00:25+00:00",
+    "url": "https://www.cbsnews.com/news/cuba-drone-strike-weapons-destroyed-abilities/",
+    "date": "2026-12-29T19:11+00:00",
     "topic": "Conflict",
     "others": [],
-    "place": "Cuba",
-    "lat": 21.6,
-    "lon": -78.9
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
    }
   ]
  },
  "costa-rica": {
-  "updated": "2026-12-29T12:34+00:00",
+  "updated": "2026-12-29T21:13+00:00",
   "outlets": [
    "Delfino.cr",
+   "El Observador",
    "La Nación",
+   "Monumental",
    "Semanario Universidad",
    "The Tico Times"
   ],
   "stories": [
    {
-    "title": "‘Narcogobierno’: así se movió la conversación digital en torno a la acusación de Salvador Padilla al gobierno de Laura Fernández",
-    "text": "Un rstudio de escucha social analizó las reacciones de la gente en redes sociales sobre el calificativo de 'narcogobierno' desde el 2 de octubre hasta el 20 de diciembre; predominaron los comentarios negativos para ambos bandos.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/politica/narcogobierno-asi-se-movio-la-conversacion-digital/3JIF6ZVRTFGBDCO52X7C6LHD5I/story/",
-    "date": "2026-12-29T08:00+00:00",
+    "title": "Bomberos registra 1.018 incendios en estructuras este año: La segunda cifra más alta desde 2020",
+    "text": "En promedio se atienden 2,8 casos al día",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/29/bomberos-registra-1-018-incendios-en-estructuras-este-ano-la-segunda-cifra-mas-alta-desde-2020/",
+    "date": "2026-12-29T20:54+00:00",
+    "topic": "General",
+    "others": [
+     {
+      "outlet": "El Observador",
+      "title": "Costa Rica registra un incendio en vivienda cada cuatro horas: 2026 suma 20 fallecidos por deflagraciones",
+      "url": "https://observador.cr/costa-rica-registra-un-incendio-en-vivienda-cada-cuatro-horas-2026-suma-20-fallecidos-por-deflagraciones/"
+     }
+    ]
+   },
+   {
+    "title": "273 denuncias presentadas por incumplimientos en pago de aguinaldos: Sector comercio encabeza reclamos",
+    "text": "¿Cómo denunciar irregularidades?",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/29/273-denuncias-presentadas-por-incumplimientos-en-pago-de-aguinaldos-sector-comercio-encabeza-reclamos/",
+    "date": "2026-12-29T18:10+00:00",
+    "topic": "Economy",
+    "others": [
+     {
+      "outlet": "La Nación",
+      "title": "Más de 350 trabajadores siguen sin recibir el aguinaldo en Costa Rica: Ministerio de Trabajo recibió 273 denuncias",
+      "url": "https://www.nacion.com/economia/mas-de-350-trabajadores-siguen-sin-recibir-el/EKI254XCIFDC5GTVHCJ6G55NRA/story/"
+     }
+    ]
+   },
+   {
+    "title": "JPS reporta ¢6.100 millones tramitados en el premio mayor del Gordo Navideño",
+    "text": "La institución también informó sobre los pagos del segundo y tercer premio, así como del Primero de Consolación, antes del sorteo del jueves",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/jps-reporta-6-100-millones-tramitados-en-el-premio-mayor-del-gordo-navideno/",
+    "date": "2026-12-29T16:50+00:00",
+    "topic": "General",
+    "others": [
+     {
+      "outlet": "Monumental",
+      "title": "Premio mayor del Gordo Navideño tiene 58 fracciones pendientes de cobro",
+      "url": "https://www.monumental.co.cr/2026/12/29/premio-mayor-del-gordo-navideno-tiene-58-fracciones-pendientes-de-cobro/"
+     }
+    ]
+   },
+   {
+    "title": "Presidenta de la Corte llama a que las “diferencias no nos conviertan en enemigos” para el 2027",
+    "text": "Jerarca reconoció que el Poder Judicial debe mejorar",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/29/presidenta-de-la-corte-llama-a-que-las-diferencias-no-nos-conviertan-en-enemigos-para-el-2027/",
+    "date": "2026-12-29T20:31+00:00",
+    "topic": "Politics",
+    "others": []
+   },
+   {
+    "title": "Costa Rica Road Deaths Top 1,000 for the First Time as New Year’s Travel Peaks",
+    "text": "Costa Rica road deaths passed 1,000 for the first time in 2026, outpacing homicides. What the record means if you are driving over New Year's.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2026/12/29/costa-rica-road-deaths-1000-record-2026",
+    "date": "2026-12-29T15:17+00:00",
     "topic": "Crime and justice",
     "others": []
    },
    {
-    "title": "Condiciones atmosféricas típicas de diciembre persistirán este martes en Costa Rica, según el IMN",
-    "text": "Conozca el pronóstico del tiempo en Costa Rica para este martes 29 de diciembre, las regiones donde se esperan lluvias y las temperaturas previstas por el IMN.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/sucesos/condiciones-atmosfericas-tipicas-de-diciembre/DJKJKJWFGZBYLFEHTP3LRDAULE/story/",
-    "date": "2026-12-29T12:02+00:00",
-    "topic": "Climate and nature",
-    "others": []
-   },
-   {
-    "title": "Cantautor Deiby Panyagua completa su proyecto Canciones del Calendario",
-    "text": "La serie de 12 piezas originales recorre un año de costumbres e identidad costarricense, mes a mes, en clave de trova y folclore.",
+    "title": "Voluntariado para el desarrollo sostenible",
+    "text": "A partir del proyecto de Ley de Voluntariado en Costa Rica y del cierre del Año Internacional de los Voluntarios 2026, un análisis sobre financiamiento, reciprocidad y los riesgos de mercantilizar la solidaridad.",
     "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/cantautor-deiby-panyagua-completa-su-proyecto-canciones-del-calendario",
-    "date": "2026-12-29T04:57+00:00",
+    "url": "https://delfino.cr/2026/12/voluntariado-para-el-desarrollo-sostenible",
+    "date": "2026-12-29T20:19+00:00",
     "topic": "General",
     "others": []
    },
    {
-    "title": "Los números de Coopenae: así quedará la cooperativa tras la fusión con CoopeAnde",
-    "text": "El plan de Coopenae es completar, en un plazo máximo de 12 meses a partir de enero de 2027, un proceso gradual de integración",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/economia/los-numeros-de-coopenae-asi-quedara-la-cooperativa/RQJ6STI6J5DCRJIKZEEPHE4UZI/story/",
-    "date": "2026-12-29T07:00+00:00",
+    "title": "Qué es Artex, la herramienta de IA que está potenciando hackeos masivos",
+    "text": "Permite a usuarios con poca experiencia convertir un chatbot en un hacker capaz de realizar ciberataques automatizados.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/que-es-artex-la-herramienta-de-ia-que-esta-potenciando-hackeos-masivos/",
+    "date": "2026-12-29T21:00+00:00",
     "topic": "General",
     "others": []
    },
    {
-    "title": "Después de votar: la democracia que nos toca ejercer en 2027",
-    "text": "El 1.° de febrero de 2026 la participación electoral llegó al 69,08%. El abstencionismo, de 30,92%, fue el más bajo desde 1998. Es una buena noticia, pero incompleta.",
+    "title": "Peajes de la Ruta 27 tendrán ajuste tarifario a partir del 1.° de enero de 2027",
+    "text": "La revisión ordinaria trimestral entrará en vigor a las 00:00 horas; un vehículo liviano pagará ₡2.310 por sentido en el recorrido completo entre San José y Caldera.",
     "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/despues-de-votar-la-democracia-que-nos-toca-ejercer-en-2027",
-    "date": "2026-12-29T04:21+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Buying Guaro for New Year’s? Three Ways to Spot a Fake Bottle of Cacique",
-    "text": "Fake guaro can contain methanol, which can blind or kill. Check these three things on a bottle of Cacique before New Year's and know when to get help.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/28/fake-guaro-cacique-methanol-new-year-costa-rica",
-    "date": "2026-12-29T00:31+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Repoblando el centro: los retos del diálogo desde los extremos",
-    "text": "Dialogar exige reconocer que nuestra comprensión de la realidad puede ser incompleta",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/repoblando-el-centro-los-retos-del-dialogo-desde-los-extremos",
-    "date": "2026-12-29T04:20+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Costa Rican School Band Plays Disneyland Before Historic Rose Parade Debut",
-    "text": "A Costa Rican band in the Rose Parade makes history January 1. See who CEDES Don Bosco is, when the parade starts and how to watch from Costa Rica.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/28/costa-rican-band-rose-parade-2027-disneyland",
-    "date": "2026-12-29T00:14+00:00",
-    "topic": "General",
-    "others": []
+    "url": "https://delfino.cr/2026/12/peajes-de-la-ruta-27-tendran-ajuste-tarifario-a-partir-del-1-de-enero-de-2027",
+    "date": "2026-12-29T20:48+00:00",
+    "topic": "Economy",
+    "others": [],
+    "place": "San José",
+    "lat": 9.93,
+    "lon": -84.08
    }
   ],
   "briefs": [
    {
-    "title": "Cuando Costa Rica celebra, ellos siguen cuidando la vida",
-    "text": "Un homenaje a los profesionales de la medicina que entregan su Navidad y su Año Nuevo al servicio de los demás",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/cuando-costa-rica-celebra-ellos-siguen-cuidando-la-vida",
-    "date": "2026-12-29T04:20+00:00",
+    "title": "Detienen a cuatro costarricenses en embarcación con casi media tonelada de aparente pasta de cocaína",
+    "text": "Operativo conjunto con la DEA",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/29/detienen-a-cuatro-costarricenses-en-embarcacion-con-casi-media-tonelada-de-aparente-pasta-de-cocaina/",
+    "date": "2026-12-29T20:52+00:00",
     "topic": "General",
     "others": []
    },
    {
-    "title": "OIJ busca a dos presuntos cabecillas criminales tras escalada de homicidios en la zona norte",
-    "text": "El OIJ realiza operativos en Pital, Río Cuarto, Venecia y Aguas Zarcas ante el aumento del narcotráfico y los homicidios. Dos sospechosos cuentan con órdenes de captura.",
+    "title": "Puntarenas sumará espacios especializados en juguetes, confites, perfumería y tecnología",
+    "text": "El nuevo establecimiento en El Roble de Puntarenas abrirá el sábado 9 de enero de 2027 e incluirá los formatos La Jugue y La Confi, además de áreas de perfumería, tecnología y ropa.",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/puntarenas-sumara-espacios-especializados-en-juguetes-confites-perfumeria-y-tecnologia",
+    "date": "2026-12-29T20:37+00:00",
+    "topic": "General",
+    "others": [],
+    "place": "Puntarenas",
+    "lat": 9.98,
+    "lon": -84.83
+   },
+   {
+    "title": "Anthropic admite que un código de Claude recopiló datos de dispositivos de usuarios sin informarles. Arrecian las críticas en redes sociales",
+    "text": "La empresa Anthropic retiró de su aplicación de inteligencia artificial Claude un código que recopilaba información de los dispositivos de sus usuarios, quienes no fueron informados de ello.",
     "outlet": "La Nación",
-    "url": "https://www.nacion.com/sucesos/oij-busca-a-dos-presuntos-cabecillas-criminales/3BAD3NISXRHX5AOFKYXVPGXWBY/story/",
-    "date": "2026-12-28T23:33+00:00",
-    "topic": "Crime and justice",
+    "url": "https://www.nacion.com/el-mundo/anthropic-admite-que-un-codigo-de-claude-recopilo/UZEYTCWIFBAS5AKDUMT4X5HNFM/story/",
+    "date": "2026-12-29T20:34+00:00",
+    "topic": "Economy",
     "others": []
    },
    {
-    "title": "Después de la Lista Blanca",
-    "text": "Hace unos días me escribió un exestudiante de Marina Civil a quien le había llegado la noticia de que el Comité de Seguridad Marítima de la Organización Marítima Internacional (OMI) aprobó el 17 de diciembre la incorporación de…",
+    "title": "Avengers Doomsday: funciona como espectáculo y como celebración de un universo compartido",
+    "text": "La película no alcanza el equilibrio entre emoción, narración y sentido de la escala que hizo de sus antecesoras un fenómeno.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/avengers-doomsday-funciona-como-espectaculo-y-como-celebracion-de-un-universo-compartido/",
+    "date": "2026-12-29T19:30+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "Más de 180.000 vehículos aún tienen pendiente la inspección técnica vehicular al cierre de 2026",
+    "text": "La empresa cuenta con citas disponibles en todas sus estaciones, operará el 31 de diciembre de 6:00 a. m. a 2:00 p. m. y ya permite adelantar la inspección de enero de 2027 para placas terminadas en 1.",
     "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/despues-de-la-lista-blanca",
-    "date": "2026-12-29T04:20+00:00",
-    "topic": "General",
+    "url": "https://delfino.cr/2026/12/mas-de-180-000-vehiculos-aun-tienen-pendiente-la-inspeccion-tecnica-vehicular-al-cierre-de-2026",
+    "date": "2026-12-29T20:26+00:00",
+    "topic": "Economy",
     "others": []
    },
    {
-    "title": "Costa Rica’s April Fools’ Day Is Today and 911 Is Asking You Not to Joke",
-    "text": "Costa Rica's April Fools' Day falls on December 28. Learn where the tradition comes from, what pranks to expect and why 911 calls are off limits.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/28/costa-rica-april-fools-day-december-28-911-calls",
-    "date": "2026-12-28T23:21+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "La oposición pelea contra el autoritarismo equivocado",
-    "text": "La oposición sigue respondiendo a cada provocación como si fuera 2022, mientras se juegan las tres instituciones de las que depende la alternancia: el TSE, el Poder Judicial y el reglamento legislativo.",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/la-oposicion-pelea-contra-el-autoritarismo-equivocado",
-    "date": "2026-12-29T04:19+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "¿Se puede enfermar por tener el cortisol alto? Esto explica un médico",
-    "text": "¿Se resfría tras una época de estrés? Explicamos la relación entre cortisol y sistema inmune, y sus efectos en el cuerpo.",
+    "title": "¿Viajará en avión durante fin de año? Estas recomendaciones de las aerolíneas le ayudarán a evitar contratiempos",
+    "text": "¿Vuela este fin de año? Conozca cuánto tiempo antes llegar al aeropuerto, límites de equipaje y objetos prohibidos según seis aerolíneas",
     "outlet": "La Nación",
-    "url": "https://www.nacion.com/mi-bienestar/se-puede-enfermar-por-tener-el-cortisol-alto-esto/YY37R65H2JBJ3OH26V2CX6OI5A/story/",
-    "date": "2026-12-29T01:46+00:00",
+    "url": "https://www.nacion.com/economia/viajara-en-avion-durante-fin-de-ano-estas/MRA25KL7RJHHHGR3HDE2EFCNR4/story/",
+    "date": "2026-12-29T20:21+00:00",
     "topic": "General",
     "others": []
    },
    {
-    "title": "Ataque de Estados Unidos contra Cuba: las motivaciones de Donald Trump y los riesgos para Costa Rica y América Latina",
-    "text": "Expertos analizan las motivaciones de Donald Trump para atacar Cuba, el riesgo de nuevas intervenciones militares y las posibles consecuencias para América Latina",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/el-mundo/ataque-de-estados-unidos-contra-cuba-las/R5ZDLW536NGDLPMWIARCBV4OLY/story/",
-    "date": "2026-12-29T02:29+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "La IA genera, usted decide: formar en IA no puede esperar, pero necesita una política",
-    "text": "Así lo resumimos en un bootcamp con docentes del INA, y es lo que hoy falta en casi todos los trabajos.",
+    "title": "Autopits: cinco fallas vehiculares que puede prevenir antes de sus viajes de fin y principio de año",
+    "text": "Problemas con la batería, las llantas, el sistema de enfriamiento, los frenos y la iluminación pueden interrumpir un paseo o el regreso a casa durante la temporada alta.",
     "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/la-ia-genera-usted-decide-formar-en-ia-no-puede-esperar-pero-necesita-una-politica",
-    "date": "2026-12-29T04:13+00:00",
+    "url": "https://delfino.cr/2026/12/autopits-cinco-fallas-vehiculares-que-puede-prevenir-antes-de-sus-viajes-de-fin-y-principio-de-ano",
+    "date": "2026-12-29T19:59+00:00",
     "topic": "General",
+    "others": []
+   },
+   {
+    "title": "Temperaturas podrían superar el promedio hasta en 2,5 grados en enero, según el IMN",
+    "text": "El Instituto Meteorológico Nacional indicó que el déficit de lluvia se mantendría durante las cuatro semanas del mes",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/temperaturas-podrian-superar-el-promedio-hasta-en-25-grados-en-enero-segun-el-imn/",
+    "date": "2026-12-29T17:45+00:00",
+    "topic": "Climate and nature",
     "others": []
    }
   ]
