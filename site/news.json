@@ -1,6 +1,6 @@
 {
  "world": {
-  "updated": "2026-12-30T11:53+00:00",
+  "updated": "2026-12-30T23:37+00:00",
   "outlets": [
    "Al Jazeera",
    "BBC News",
@@ -14,23 +14,31 @@
   ],
   "stories": [
    {
+    "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
+    "text": "President Trump pointed to Cuba's evolving drone capabilities as justification for strikes but experts cast doubt.",
+    "outlet": "NPR",
+    "url": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
+    "date": "2026-12-30T16:57+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
+      "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss"
+     }
+    ],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
     "title": "Security Council LIVE: US attack on Cuba",
     "text": "The “force of law must prevail over the law of force.” That’s what the UN Secretary-General António Guterres told the Security Council on Tuesday as it held an emergency debate on the missile attack by the United States on Cuba.",
     "outlet": "UN News",
     "url": "https://news.un.org/feed/view/en/story/2026/12/1169085",
-    "date": "2026-12-30T06:05+00:00",
+    "date": "2026-12-29T22:45+00:00",
     "topic": "Conflict",
     "others": [
-     {
-      "outlet": "The Guardian",
-      "title": "US isolated as UN security council members condemn attack on Cuba",
-      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
-     },
-     {
-      "outlet": "NPR",
-      "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
-     },
      {
       "outlet": "New York Times",
       "title": "The U.S. strike on Cuba is roundly criticized at an emergency meeting of the U.N. Security Council.",
@@ -42,107 +50,36 @@
     "lon": -98.7
    },
    {
-    "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
-    "text": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-    "date": "2026-12-30T11:20+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "The Guardian",
-      "title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
-      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates"
-     }
-    ],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "Putin Apologized For Missile Over Finland. Here’s What We Know",
-    "text": "A downed missile and a rare apology from President Vladimir V. Putin of Russia have unsettled Finland at a time when Europe is already on edge.",
-    "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
-    "date": "2026-12-29T19:39+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "CBS News",
-      "title": "Putin says Russian missile crossed into Finland unintentionally",
-      "url": "https://www.cbsnews.com/news/russia-finland-vladimir-putin-missile-crossed-border/"
-     },
-     {
-      "outlet": "The Guardian",
-      "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
-      "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia"
-     }
-    ],
-    "place": "Russia",
-    "lat": 65.9,
-    "lon": 95.7
-   },
-   {
-    "title": "11-year-old boy becomes Buddhist leader in Mongolia - as China issues warning",
-    "text": "An 11-year-old boy has become the highest-ranking Buddhist leader in Mongolia.",
+    "title": "Philomena Lee, whose search for son inspired Oscar-nominated film, dies",
+    "text": "Tributes have been paid to Irish Mother and Baby Homes survivor and campaigner Philomena Lee, who has died at age 93.",
     "outlet": "Sky News",
-    "url": "https://news.sky.com/story/boy-11-becomes-mongolias-top-buddhist-leader-13628579",
-    "date": "2026-12-30T07:13+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "NPR",
-      "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
-      "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
-     },
-     {
-      "outlet": "BBC News",
-      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "place": "Mongolia",
-    "lat": 47,
-    "lon": 103
-   },
-   {
-    "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-    "text": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-30T11:29+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Russia",
-    "lat": 65.9,
-    "lon": 95.7
-   },
-   {
-    "title": "Pope Leo welcomes new puppy Max into his household",
-    "text": "The Vatican published images of a new puppy gifted to Pope Leo XIV roaming the city state's picturesque gardens.",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/pope-leo-new-chow-chow-puppy-max/",
-    "date": "2026-12-29T22:46+00:00",
+    "url": "https://news.sky.com/story/philomena-lee-whose-search-for-son-inspired-oscar-nominated-film-dies-aged-93-13628620",
+    "date": "2026-12-30T17:50+00:00",
     "topic": "General",
     "others": [
      {
       "outlet": "BBC News",
-      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss"
+      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss"
      },
      {
       "outlet": "New York Times",
-      "title": "The Pope Got a Surprise Present: A Puppy",
-      "url": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html"
+      "title": "Philomena Lee, Who Helped Drive a Reckoning Over Ireland’s Forced Adoptions, Dies at 93",
+      "url": "https://www.nytimes.com/2026/12/30/world/europe/philomena-lee-dead-ireland-adoption.html"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+      "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93"
      }
     ]
    },
    {
-    "title": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
-    "text": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
-    "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
-    "date": "2026-12-30T05:01+00:00",
+    "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
+    "text": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack Full report: Cuban president vows never to surrender In the hours after US fighter jets sent bombs into a Cuban…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
+    "date": "2026-12-30T19:58+00:00",
     "topic": "Conflict",
     "others": [],
     "place": "Cuba",
@@ -150,73 +87,73 @@
     "lon": -78.9
    },
    {
-    "title": "Why Iran has warned South Korea over naval operations near Hormuz",
-    "text": "Iran warns that South Korea will face 'consequences' for expanding naval operations to areas nearer its shores.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss",
-    "date": "2026-12-30T10:49+00:00",
+    "title": "Russia and Ukraine exchange prisoners ahead of New Year ceasefires",
+    "text": "Russia and Ukraine have each exchanged 350 prisoners of war ahead of a planned New Year ceasefire, according to the Russian defence ministry.",
+    "outlet": "Sky News",
+    "url": "https://news.sky.com/story/russia-and-ukraine-exchange-prisoners-ahead-of-new-year-ceasefires-13628635",
+    "date": "2026-12-30T16:34+00:00",
     "topic": "Conflict",
     "others": [
      {
-      "outlet": "BBC News",
-      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-      "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss"
+      "outlet": "CBS News",
+      "title": "Ukraine, Russia swap hundreds more prisoners after deadly strikes",
+      "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
      }
     ],
-    "place": "Iran",
-    "lat": 32.5,
-    "lon": 54.5
+    "place": "Russia",
+    "lat": 65.9,
+    "lon": 95.7
+   },
+   {
+    "title": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
+    "text": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
+    "date": "2026-12-30T13:33+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Cuba",
+    "lat": 21.6,
+    "lon": -78.9
+   },
+   {
+    "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+    "text": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-30T21:03+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Ukraine",
+    "lat": 49.2,
+    "lon": 31.3
+   },
+   {
+    "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+    "text": "Russian attacks came as Trump said call with Putin had left him with ‘strong feeling’ that Moscow wanted to end war Russia has launched a huge missile and drone attack on Ukraine, shortly before the second of three short…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+    "date": "2026-12-30T23:18+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Ukraine",
+    "lat": 49.2,
+    "lon": 31.3
    }
   ],
   "briefs": [
    {
-    "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
-    "text": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-30T02:28+00:00",
-    "topic": "Disaster",
-    "others": [
-     {
-      "outlet": "The Guardian",
-      "title": "Three killed as nor’easter hits US east coast while powerful storms threaten west",
-      "url": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths"
-     }
-    ],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-    "text": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-30T01:42+00:00",
+    "title": "World leaders denounce U.S. airstrikes on Cuba",
+    "text": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard.",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+    "date": "2026-12-30T11:43+00:00",
     "topic": "Conflict",
     "others": [
      {
-      "outlet": "New York Times",
-      "title": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
-      "url": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html"
-     }
-    ],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "US strike on Havana in maps and images",
-    "text": "Satellite images showed at least one building had been almost entirely destroyed.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-29T13:34+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "New York Times",
-      "title": "Satellite Images of Cuba Naval Facility Reveal More About Damage From Strikes",
-      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html"
+      "outlet": "BBC News",
+      "title": "What reasons are US leaders giving for Cuba strikes?",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
      }
     ],
     "place": "United States",
@@ -228,12 +165,24 @@
     "text": "The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”",
     "outlet": "New York Times",
     "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
-    "date": "2026-12-30T03:59+00:00",
+    "date": "2026-12-30T21:25+00:00",
     "topic": "Conflict",
     "others": [],
     "place": "United States",
     "lat": 39.9,
     "lon": -98.7
+   },
+   {
+    "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+    "text": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
+    "outlet": "NPR",
+    "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+    "date": "2026-12-30T12:46+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Cuba",
+    "lat": 21.6,
+    "lon": -78.9
    },
    {
     "title": "Five moments that defined the U.S.-Cuba relationship",
@@ -248,45 +197,80 @@
     "lon": -98.7
    },
    {
-    "title": "World leaders denounce U.S. airstrikes on Cuba",
-    "text": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard.",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
-    "date": "2026-12-29T14:32+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "Some nations, including U.S. allies, take pains to soften criticism of the Cuba strikes.",
-    "text": "Members of the Cuban military on Monday at the scene of the American strike on a Havana naval shipyard.",
+    "title": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
+    "text": "Democrats who had already planned to push through a measure to end the war with Iran said they would also put forward a resolution to shut down military action in Cuba.",
     "outlet": "New York Times",
-    "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/britain-france-australia-cuba-condemn",
-    "date": "2026-12-30T01:58+00:00",
+    "url": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
+    "date": "2026-12-30T01:42+00:00",
     "topic": "Conflict",
     "others": [],
+    "place": "Cuba",
+    "lat": 21.6,
+    "lon": -78.9
+   },
+   {
+    "title": "Award-Winning Australian Writer Denies Using A.I.",
+    "text": "Kailum Graves, who has won several literary awards this year, is under scrutiny for possible A.I. use in his writing. “I wrote my stories myself,” he said.",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/2026/12/30/world/australia/kailum-graves-writer-ai.html",
+    "date": "2026-12-30T13:42+00:00",
+    "topic": "General",
+    "others": [
+     {
+      "outlet": "BBC News",
+      "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+      "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai"
+     }
+    ],
+    "place": "Australia",
+    "lat": -25.6,
+    "lon": 134.2
+   },
+   {
+    "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
+    "text": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+    "date": "2026-12-30T22:31+00:00",
+    "topic": "Politics",
+    "others": [
+     {
+      "outlet": "The Guardian",
+      "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
+      "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks"
+     }
+    ],
     "place": "United States",
     "lat": 39.9,
     "lon": -98.7
    },
    {
-    "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
-    "text": "Russian attacks cause power cuts in Kyiv, nine other regions, hours before a New Year ceasefire is set to take effect.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
-    "date": "2026-12-30T09:10+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Russia",
-    "lat": 65.9,
-    "lon": 95.7
+    "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+    "text": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
+    "outlet": "NPR",
+    "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+    "date": "2026-12-30T12:19+00:00",
+    "topic": "Politics",
+    "others": [
+     {
+      "outlet": "New York Times",
+      "title": "Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike",
+      "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html"
+     }
+    ],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
    }
   ]
  },
  "costa-rica": {
-  "updated": "2026-12-30T11:53+00:00",
+  "updated": "2026-12-30T23:37+00:00",
   "outlets": [
    "Delfino.cr",
    "El Observador",
@@ -297,176 +281,179 @@
   ],
   "stories": [
    {
-    "title": "Más de 180 mil vehículos tienen pendiente la revisión técnica vehicular a tres días concluir el año",
-    "text": "Según datos de DEKRA",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/29/mas-de-180-mil-vehiculos-tienen-pendiente-la-revision-tecnica-vehicular-a-tres-dias-concluir-el-ano/",
-    "date": "2026-12-29T23:30+00:00",
-    "topic": "Economy",
+    "title": "JPS: Segundo Sorteo de Consolación repartirá ₡900 millones en premio mayor este 31 de diciembre",
+    "text": "El sorteo N.° 4934 se jugará en horario especial a las 5:00 p. m., con un plan de premios total de ₡2.947 millones en tres emisiones y fracciones a ₡1.500.",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/jps-segundo-sorteo-de-consolacion-repartira-900-millones-en-premio-mayor-este-31-de-diciembre",
+    "date": "2026-12-30T22:08+00:00",
+    "topic": "General",
     "others": [
      {
-      "outlet": "Delfino.cr",
-      "title": "Más de 180.000 vehículos aún tienen pendiente la inspección técnica vehicular al cierre de 2026",
-      "url": "https://delfino.cr/2026/12/mas-de-180-000-vehiculos-aun-tienen-pendiente-la-inspeccion-tecnica-vehicular-al-cierre-de-2026"
+      "outlet": "Monumental",
+      "title": "Último sorteo del año tendrá premio mayor de ₡900 millones y será en horario diferente",
+      "url": "https://www.monumental.co.cr/2026/12/30/ultimo-sorteo-del-ano-tendra-premio-mayor-de-%e2%82%a1900-millones-y-sera-en-horario-diferente/"
      }
     ]
    },
    {
-    "title": "Bomberos registra 1.018 incendios en estructuras este año: La segunda cifra más alta desde 2020",
-    "text": "En promedio se atienden 2,8 casos al día",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/29/bomberos-registra-1-018-incendios-en-estructuras-este-ano-la-segunda-cifra-mas-alta-desde-2020/",
-    "date": "2026-12-29T20:54+00:00",
-    "topic": "General",
-    "others": [
-     {
-      "outlet": "El Observador",
-      "title": "Costa Rica registra un incendio en vivienda cada cuatro horas: 2026 suma 20 fallecidos por deflagraciones",
-      "url": "https://observador.cr/costa-rica-registra-un-incendio-en-vivienda-cada-cuatro-horas-2026-suma-20-fallecidos-por-deflagraciones/"
-     }
-    ]
-   },
-   {
-    "title": "Premio mayor del Gordo Navideño tiene 58 fracciones pendientes de cobro",
-    "text": "Ganadores tienen 60 días para reclamar premio",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/29/premio-mayor-del-gordo-navideno-tiene-58-fracciones-pendientes-de-cobro/",
-    "date": "2026-12-29T16:50+00:00",
-    "topic": "General",
-    "others": [
-     {
-      "outlet": "El Observador",
-      "title": "JPS reporta ¢6.100 millones tramitados en el premio mayor del Gordo Navideño",
-      "url": "https://observador.cr/jps-reporta-6-100-millones-tramitados-en-el-premio-mayor-del-gordo-navideno/"
-     }
-    ]
-   },
-   {
-    "title": "Magistrado Jorge Araya diagnostica democracia de Costa Rica: ‘Está entrando en cuidados intensivos’",
-    "text": "El magistrado Jorge Araya García explica por qué considera que la democracia costarricense atraviesa una situación crítica y alerta sobre las consecuencias de debilitar los controles al poder.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/politica/magistrado-jorge-araya-diagnostica-democracia-de/FSEL5W6BAJGHZMSHS2AN7RGJSQ/story/",
-    "date": "2026-12-30T11:15+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Costa Rica tendrá un enero más seco y cálido de lo normal; temperaturas podrían alcanzar nuevos récords",
-    "text": "Costa Rica tendrá un enero del 2027 con menos lluvias de lo habitual y un aumento gradual de las temperaturas, que podría intensificarse durante febrero y marzo.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/sucesos/costa-rica-tendra-un-enero-mas-seco-y-calido-de-lo/B33LMATOOBAQVD53TOTMINCR7M/story/",
-    "date": "2026-12-30T09:00+00:00",
-    "topic": "Climate and nature",
-    "others": []
-   },
-   {
-    "title": "¿Su mascota sufre con la pólvora? Músico costarricense crea playlist para ayudarla a relajarse",
-    "text": "Carlos “Tapado” Vargas combinó sonidos de la naturaleza y composiciones instrumentales en una propuesta disponible en Spotify y YouTube.",
+    "title": "Caso Naturaleza: dictan un año de prisión preventiva contra 16 sospechosos de explotación ilegal de oro en Crucitas",
+    "text": "El Juzgado Penal Especializado en Delincuencia Organizada dictó un año de prisión preventiva contra 16 personas sospechosas de integrar una organización criminal dedicada a la extracción y comercialización ilegal de oro en…",
     "outlet": "El Observador",
-    "url": "https://observador.cr/su-mascota-sufre-con-la-polvora-musico-costarricense-crea-playlist-para-ayudarla-a-relajarse/",
-    "date": "2026-12-30T06:05+00:00",
+    "url": "https://observador.cr/caso-naturaleza-dictan-un-ano-de-prision-preventiva-contra-16-sospechosos-de-explotacion-ilegal-de-oro-en-crucitas/",
+    "date": "2026-12-30T22:25+00:00",
+    "topic": "General",
+    "others": [
+     {
+      "outlet": "La Nación",
+      "title": "Juzgado impone fuerte medida cautelar a 16 sospechosos de saquear oro en Crucitas",
+      "url": "https://www.nacion.com/sucesos/juzgado-impone-fuerte-medida-cautelar-a-16/7IJ7XMLUIZCDJBKDSECB2JTGHA/story/"
+     }
+    ],
+    "place": "Crucitas",
+    "lat": 10.86,
+    "lon": -84.37
+   },
+   {
+    "title": "Cardenal español acusado de abusos sexuales contra mujeres deja cargo de arzobispo de Rabat",
+    "text": "(Ciudad del Vaticano, Santa Sede) El influyente cardenal español Cristóbal López Romero, acusado de haber agredido sexualmente a al menos cinco mujeres según una investigación de la AFP, dejó el cargo de arzobispo de Rabat…",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/cardenal-espanol-acusado-de-abusos-sexuales-contra-mujeres-deja-cargo-de-arzobispo-de-rabat/",
+    "date": "2026-12-30T21:08+00:00",
+    "topic": "General",
+    "others": [
+     {
+      "outlet": "La Nación",
+      "title": "Cardenal español acusado de abusos sexuales contra mujeres deja cargo de arzobispo de Rabat",
+      "url": "https://www.nacion.com/el-mundo/cardenal-espanol-acusado-de-abusos-sexuales-contra/S4WD3BBP2NA2JGBLRDZRYGGAFU/story/"
+     }
+    ]
+   },
+   {
+    "title": "At Trump’s Cuba Summit, Costa Rica Offers Support Without Mentioning the Strike",
+    "text": "Costa Rica and Cuba took the stage at Mar-a-Lago, where Vice President Douglas Soto backed a peaceful transition but did not mention the US strike.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2026/12/30/costa-rica-cuba-trump-mar-a-lago-douglas-soto",
+    "date": "2026-12-30T18:00+00:00",
+    "topic": "Politics",
+    "others": []
+   },
+   {
+    "title": "¿Fue el Escudo de las Américas una simple cena, como dijo el gobierno de Laura Fernández para justificar su ausencia?",
+    "text": "La reunión convocada por Donald Trump congregó a presidentes y altos funcionarios de su gobierno, abordó objetivos comerciales, militares y geopolíticos de Washington y concluyó con una declaración sobre Cuba.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/politica/fue-el-escudo-de-las-americas-una-simple-cena-como/FV5KZ5YHTBG4BDN6LKVJCGSAOQ/story/",
+    "date": "2026-12-30T22:53+00:00",
+    "topic": "Politics",
+    "others": []
+   },
+   {
+    "title": "Babuinos majestuosos y un elefante en duelo: las mejores fotos de naturaleza de 2026",
+    "text": "Emotivas escenas en el desierto, momentos divertidos en la selva tropical y paisajes submarinos de carácter surrealista.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/babuinos-majestuosos-y-un-elefante-en-duelo-las-mejores-fotos-de-naturaleza-de-2026/",
+    "date": "2026-12-30T22:30+00:00",
     "topic": "General",
     "others": []
    },
    {
-    "title": "Aeropuerto de Liberia perfila tres proyectos de infraestructura aeroportuaria para el 2027",
-    "text": "Coriport proyecta invertir más de $2 millones en la sustitución de los cuatro puentes de abordaje.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/aeropuerto-de-liberia-perfila-tres-proyectos-de-infraestructura-aeroportuaria-para-el-2027/",
-    "date": "2026-12-30T06:03+00:00",
-    "topic": "General",
-    "others": [],
-    "place": "Liberia",
-    "lat": 10.63,
-    "lon": -85.44
+    "title": "Storm Could Force First Rose Parade Delay as Costa Rican Band Awaits Its Debut",
+    "text": "Rose Parade officials will decide today if a storm delays Friday's event, where Costa Rica's CEDES Don Bosco band is set to make its historic debut.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2026/12/30/rose-parade-storm-postponed-costa-rican-band-don-bosco",
+    "date": "2026-12-30T20:15+00:00",
+    "topic": "Disaster",
+    "others": []
    },
    {
-    "title": "Así cierran los rendimientos de los CDP en colones y dólares en Costa Rica en 2026",
-    "text": "Cooperativas destacaron entre las entidades financieras con las mejores tasas netas al vencimiento",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/economia/asi-cierran-los-rendimientos-de-los-cdp-en-colones/MSBAEFOUQFFVBDXUWTQEA3EHI4/story/",
-    "date": "2026-12-30T08:00+00:00",
-    "topic": "Economy",
+    "title": "Más ticos han pagado el marchamo 2027 en comparación con el año anterior",
+    "text": "Aumento del 5%",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/30/mas-ticos-han-pagado-el-marchamo-2027-en-comparacion-con-el-ano-anterior/",
+    "date": "2026-12-30T20:00+00:00",
+    "topic": "General",
     "others": []
    }
   ],
   "briefs": [
    {
-    "title": "La Jornada elige a Ian Martínez como el atleta del año 2026",
-    "text": "El basquetbolista protagonizó un año histórico para el deporte costarricense. Neshy Lindo y Alondra Ortiz reciben menciones de honor por sus logros internacionales.",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/la-jornada-elige-a-ian-martinez-como-el-atleta-del-ano-2026",
-    "date": "2026-12-30T04:48+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Flying Out of San José This Week? Departures Are Running Double Arrivals",
-    "text": "San José airport departures ran at double arrivals on Dec. 28. See how early to get there, what to check first and how long the drive can take.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/29/san-jose-airport-departures-holiday-rush-2026",
-    "date": "2026-12-30T02:17+00:00",
-    "topic": "General",
-    "others": [],
-    "place": "San José",
-    "lat": 9.93,
-    "lon": -84.08
-   },
-   {
-    "title": "Costa Rica vive su diciembre más caliente desde 2015 y podría cerrar el mes entre los más calurosos desde 1998",
-    "text": "El día de Navidad se registraron 23 récords de temperatura alta en el país.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/costa-rica-vive-su-diciembre-mas-caliente-desde-2015-y-podria-cerrar-uno-de-los-mas-calurosos-en-28-anos/",
-    "date": "2026-12-30T06:01+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "499 expropiaciones desafían ampliación de ruta entre San José y San Ramón",
-    "text": "Proyecto San José-San Ramón tiene pendientes 499 expropiaciones; el MOPT planea iniciar obras en los tramos donde hay más disponibilidad de terrenos",
+    "title": "Licor valorado en ¢39 millones y miles de productos pirotécnicos figuran entre decomisos en zonas fronterizas",
+    "text": "La Fuerza Pública decomisó miles de unidades de licor, cigarrillos y pólvora durante diciembre en las fronteras norte y sur de Costa Rica. Un sospechoso fue detenido en Upala.",
     "outlet": "La Nación",
-    "url": "https://www.nacion.com/el-pais/499-expropiaciones-desafian-ampliacion-de-ruta/3LT4SPUECNGHHJ4JNSFJH2XXTU/story/",
-    "date": "2026-12-30T07:00+00:00",
-    "topic": "General",
+    "url": "https://www.nacion.com/sucesos/licor-valorado-en-39-millones-y-miles-de-productos/IZIWHFOPNZCSRA26N7EVDHXFKI/story/",
+    "date": "2026-12-30T23:03+00:00",
+    "topic": "Crime and justice",
     "others": [],
-    "place": "San José",
-    "lat": 9.93,
-    "lon": -84.08
+    "place": "Upala",
+    "lat": 10.9,
+    "lon": -85.02
    },
    {
-    "title": "Presidenta de la Corte llama a que las “diferencias no nos conviertan en enemigos” para el 2027",
-    "text": "Jerarca reconoció que el Poder Judicial debe mejorar",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/29/presidenta-de-la-corte-llama-a-que-las-diferencias-no-nos-conviertan-en-enemigos-para-el-2027/",
-    "date": "2026-12-29T20:31+00:00",
+    "title": "Dollar Ends 2026 Nearly 10% Weaker in Costa Rica Despite Late Recovery",
+    "text": "The dollar in Costa Rica rose about 5 colones in a week to 448.94. See why it moved, what economists expect in early 2027 and what your bank will pay.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2026/12/30/costa-rica-dollar-rises-448-colones-december-2026",
+    "date": "2026-12-30T19:30+00:00",
+    "topic": "Economy",
+    "others": []
+   },
+   {
+    "title": "Florida acusa a Juan Carlos Tam y a alias Tigrillo de vender cocaína a un agente encubierto",
+    "text": "Guobin Tam Zhang, extraditado el 19 de diciembre, enfrenta siete cargos por cocaína y lavado de dinero; Jeffry Oviedo Cerdas, alias Tigrillo, espera en prisión preventiva su entrega a Estados Unidos",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/florida-acusa-a-juan-carlos-tam-y-a-alias-tigrillo-de-vender-cocaina-a-un-agente-encubierto",
+    "date": "2026-12-30T18:35+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "Yara Jiménez, presidenta legislativa, evita conceder entrevista a ‘La Nación’: esto dijo cuando se le pidió el espacio",
+    "text": "Desde que la diputada del PPSO asumió el cargo, en mayo, se solicitó un espacio y se respondió que coordinarían el espacio, el cual nunca se dio.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/politica/yara-jimenez-presidenta-legislativa-evita-conceder/5VC2MBMMMNHCFPHZF5SVXYLIGY/story/",
+    "date": "2026-12-30T20:34+00:00",
     "topic": "Politics",
     "others": []
    },
    {
-    "title": "Vallejo Takes Fonseca’s Brisbane Spot as Latin Players Head to Australian Open",
-    "text": "Daniel Vallejo replaces João Fonseca in Brisbane as 16 Latin American players begin preparing for the 2027 Australian Open. See who plays where and when.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/29/vallejo-fonseca-brisbane-latin-players-australian-open-2027",
-    "date": "2026-12-30T01:54+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Hijo de diputada del PPSO a juicio por los presuntos delitos de homicidio y tentativa de homicidio",
-    "text": "Un hijo de una diputada del Partido Pueblo Soberano (PPSO) enfrentará un juicio en enero del 2027 por un presunto delito de homicidio simple y otro supuesto delito de tentativa de homicidio simple, según informó este martes el…",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/politica/hijo-de-diputada-del-ppso-a-juicio-por-los/YEGQMYCJGZAUXAPNXUKYISQJE4/story/",
-    "date": "2026-12-30T01:21+00:00",
+    "title": "Fuerza Pública intensifica operativos contra pólvora ilegal: Decomisan 2440 unidades en Upala",
+    "text": "Un sospechoso detenido",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/30/fuerza-publica-intensifica-operativos-contra-polvora-ilegal-decomisan-2440-unidades-en-upala/",
+    "date": "2026-12-30T19:50+00:00",
     "topic": "Crime and justice",
+    "others": [],
+    "place": "Upala",
+    "lat": 10.9,
+    "lon": -85.02
+   },
+   {
+    "title": "Video: así operaba un sospechoso de asaltar a mujeres en Cartago centro que ya fue detenido",
+    "text": "Entre las víctimas figura una adulta mayor de 71 años que sufrió golpes durante uno de los incidentes.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/video-asi-operaba-un-sospechoso-de-asaltar-a-mujeres-en-cartago-centro-que-ya-fue-detenido/",
+    "date": "2026-12-30T20:06+00:00",
+    "topic": "Crime and justice",
+    "others": [],
+    "place": "Cartago",
+    "lat": 9.86,
+    "lon": -83.92
+   },
+   {
+    "title": "DEA atribuye a Tam Zhang facilitar la venta de 13 kilos de cocaína y ofrecer servicios de lavado de dinero en varios países",
+    "text": "Fue extraditado a Estados Unidos",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/30/dea-atribuye-a-tam-zhang-facilitar-la-venta-de-13-kilos-de-cocaina-y-ofrecer-servicios-de-lavado-de-dinero-en-varios-paises/",
+    "date": "2026-12-30T19:28+00:00",
+    "topic": "General",
     "others": []
    },
    {
-    "title": "Trump recibe respaldo de Costa Rica y otros 13 países en reunión del Escudo de las Américas tras ataque a Cuba",
-    "text": "Mandatarios y representantes reunidos en Mar-a-Lago expresaron distintos grados de respaldo a ofensiva de Donald Trump contra régimen cubano y a sus esfuerzos por impulsar un cambio político en la isla.",
+    "title": "Corte suprema brasileña niega reducción de pena a Bolsonaro por golpismo",
+    "text": "Exmandatario ultraderechista fue condenado por conspirar para desconocer la victoria del presidente Luiz Inácio Lula da Silva en 2022",
     "outlet": "La Nación",
-    "url": "https://www.nacion.com/politica/trump-recibe-respaldo-de-costa-rica-y-otros-13/4LUKZDMYIZHUXFWBKTT62EZQVA/story/",
-    "date": "2026-12-30T03:20+00:00",
-    "topic": "General",
+    "url": "https://www.nacion.com/el-mundo/corte-suprema-brasilena-niega-reduccion-de-pena-a/4WQLSS7OFNGDTEX6XI4TOMSFWA/story/",
+    "date": "2026-12-30T19:51+00:00",
+    "topic": "Crime and justice",
     "others": []
    }
   ]
