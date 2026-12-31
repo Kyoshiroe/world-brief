@@ -1,6 +1,6 @@
 {
  "world": {
-  "updated": "2026-12-31T17:54+00:00",
+  "updated": "2026-12-31T23:37+00:00",
   "outlets": [
    "Al Jazeera",
    "BBC News",
@@ -14,50 +14,68 @@
   ],
   "stories": [
    {
-    "title": "Ukraine, Russia swap prisoners as New Year's ceasefire takes hold",
-    "text": "A second short truce between Russia and Ukraine has come into effect for New Year's, and the two sides have carried out another large-scale prisoner exchange.",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/",
-    "date": "2026-12-31T16:05+00:00",
+    "title": "New Year ceasefire between Russia and Ukraine takes effect - but violations reported",
+    "text": "A planned New Year ceasefire between Russia and Ukraine has come into effect - after the two warring countries exchanged prisoners of war (POWs) for the second time in two days.",
+    "outlet": "Sky News",
+    "url": "https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815",
+    "date": "2026-12-31T20:15+00:00",
     "topic": "Conflict",
     "others": [
      {
-      "outlet": "Sky News",
-      "title": "New Year ceasefire between Russia and Ukraine takes effect",
-      "url": "https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815"
-     },
-     {
-      "outlet": "Al Jazeera",
-      "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
-      "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss"
-     },
-     {
-      "outlet": "BBC News",
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+      "outlet": "CBS News",
+      "title": "Ukraine, Russia swap prisoners as New Year's ceasefire takes hold",
+      "url": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/"
      },
      {
       "outlet": "NPR",
       "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
       "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "place": "Ukraine",
-    "lat": 49.2,
-    "lon": 31.3
+    "place": "Russia",
+    "lat": 65.9,
+    "lon": 95.7
    },
    {
-    "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-    "text": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-31T17:53+00:00",
-    "topic": "Disaster",
+    "title": "Trump 'briefed that Cuban drones could target his Florida estate'",
+    "text": "Donald Trump said he was briefed, ahead of the US strike on Cuba, that its drones could target his Mar-a-Lago estate in Florida - the site of December's G20 summit of world leaders.",
+    "outlet": "Sky News",
+    "url": "https://news.sky.com/story/trump-claims-he-was-briefed-that-cuban-drones-could-target-his-florida-estate-13628984",
+    "date": "2026-12-31T21:46+00:00",
+    "topic": "Conflict",
     "others": [
      {
-      "outlet": "NPR",
-      "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-      "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
+      "outlet": "BBC News",
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded"
+     }
+    ],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+    "text": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
+    "outlet": "NPR",
+    "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+    "date": "2026-12-31T20:02+00:00",
+    "topic": "Politics",
+    "others": [
+     {
+      "outlet": "BBC News",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
      },
      {
       "outlet": "CBS News",
@@ -74,7 +92,33 @@
       "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
       "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades"
      }
-    ]
+    ],
+    "place": "India",
+    "lat": 22.8,
+    "lon": 79.5
+   },
+   {
+    "title": "Cuban leader says country will not \"surrender and kneel\" to U.S.",
+    "text": "Cuba's leader vowed the small Caribbean nation will not \"surrender and kneel\" to the U.S., after President Trump said Cuban weapons presented a \"new and deadly threat.\"",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+    "date": "2026-12-31T11:56+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "The Guardian",
+      "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
+      "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "place": "Cuba",
+    "lat": 21.6,
+    "lon": -78.9
    },
    {
     "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
@@ -113,6 +157,56 @@
     "lon": 54.5
    },
    {
+    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "text": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-31T23:26+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+    "text": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-31T19:18+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "New York Times",
+      "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
+      "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html"
+     }
+    ],
+    "place": "Sudan",
+    "lat": 16,
+    "lon": 29.8
+   }
+  ],
+  "briefs": [
+   {
+    "title": "Pakistan: Dozens killed as Baloch rebels target army post",
+    "text": "Pakistan's military said 45 militants and 23 soldiers were killed in two separate ‌clashes ⁠in Balochistan and another province on the border with Afghanistan.",
+    "outlet": "DW",
+    "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-world-4025-rdf",
+    "date": "2026-12-31T21:01+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+      "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss"
+     }
+    ],
+    "place": "Pakistan",
+    "lat": 29.9,
+    "lon": 69.2
+   },
+   {
     "title": "After US airstrikes, an uneasy calm in Havana",
     "text": "The markets are open, cafes are busy, and Havana appears calm. But after US airstrikes, fear hangs over Cuba's capital. Will Trump strike again, or can diplomacy prevent further escalation?",
     "outlet": "DW",
@@ -125,61 +219,23 @@
     "lon": -98.7
    },
    {
-    "title": "Palestinian-American detained by Israel on hunger strike, says family",
-    "text": "Hatem Mohtaseb's family have had no contact with him since Sunday and say they have been left in the dark.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss",
-    "date": "2026-12-31T15:44+00:00",
-    "topic": "Humanitarian",
-    "others": [
-     {
-      "outlet": "The Guardian",
-      "title": "Palestinian-American goes on hunger strike in Israeli detention",
-      "url": "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention"
-     }
-    ],
-    "place": "Palestine",
-    "lat": 31.9,
-    "lon": 35.3
-   },
-   {
-    "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-    "text": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-31T12:21+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "New York Times",
-      "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
-      "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html"
-     }
-    ],
-    "place": "Sudan",
-    "lat": 16,
-    "lon": 29.8
-   },
-   {
-    "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-    "text": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-31T08:35+00:00",
+    "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+    "text": "With conflict nearing fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+    "date": "2026-12-31T22:45+00:00",
     "topic": "Conflict",
     "others": [],
-    "place": "Cuba",
-    "lat": 21.6,
-    "lon": -78.9
-   }
-  ],
-  "briefs": [
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
    {
     "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
     "text": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
     "outlet": "New York Times",
     "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
-    "date": "2026-12-31T11:01+00:00",
+    "date": "2026-12-31T20:51+00:00",
     "topic": "Conflict",
     "others": [],
     "place": "Iran",
@@ -187,16 +243,34 @@
     "lon": 54.5
    },
    {
-    "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-    "text": "With conflict nearing fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the…",
-    "outlet": "The Guardian",
-    "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
-    "date": "2026-12-31T15:55+00:00",
+    "title": "Gaza and West Bank: Palestinians still facing death and violence",
+    "text": "The UN human rights office denounced on Thursday the ongoing killings, forced displacement and rights violations in the Occupied Palestinian Territory, covering war-ravaged Gaza and the restive West Bank.",
+    "outlet": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169096",
+    "date": "2026-12-31T19:25+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+      "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss"
+     }
+    ],
+    "place": "Palestine",
+    "lat": 31.9,
+    "lon": 35.3
+   },
+   {
+    "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+    "text": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-31T21:12+00:00",
     "topic": "Conflict",
     "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
+    "place": "Cuba",
+    "lat": 21.6,
+    "lon": -78.9
    },
    {
     "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
@@ -209,29 +283,6 @@
     "place": "United States",
     "lat": 39.9,
     "lon": -98.7
-   },
-   {
-    "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-    "text": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-31T13:55+00:00",
-    "topic": "General",
-    "others": [
-     {
-      "outlet": "Al Jazeera",
-      "title": "New report on Epstein abuses at his Zorro Ranch: Key takeaways",
-      "url": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss"
-     },
-     {
-      "outlet": "The Guardian",
-      "title": "Epstein allegedly trafficked woman from UK to New Mexico ranch, report says",
-      "url": "https://www.theguardian.com/us-news/2026/dec/31/epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ranch-report-says"
-     }
-    ],
-    "place": "United Kingdom",
-    "lat": 53.8,
-    "lon": -2.6
    },
    {
     "title": "Tour Bus Crash in Turkey Kills at Least 23",
@@ -255,47 +306,11 @@
     "place": "Turkey",
     "lat": 39.1,
     "lon": 35.4
-   },
-   {
-    "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
-    "text": "President Trump pointed to Cuba's evolving drone capabilities as justification for strikes but experts cast doubt.",
-    "outlet": "NPR",
-    "url": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
-    "date": "2026-12-30T12:02+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
-    "text": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
-    "outlet": "NPR",
-    "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
-    "date": "2026-12-30T12:46+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Cuba",
-    "lat": 21.6,
-    "lon": -78.9
-   },
-   {
-    "title": "Five moments that defined the U.S.-Cuba relationship",
-    "text": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
-    "outlet": "NPR",
-    "url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
-    "date": "2026-12-30T10:45+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
    }
   ]
  },
  "costa-rica": {
-  "updated": "2026-12-31T17:54+00:00",
+  "updated": "2026-12-31T23:37+00:00",
   "outlets": [
    "Delfino.cr",
    "El Observador",
@@ -306,22 +321,52 @@
   ],
   "stories": [
    {
-    "title": "Costa Rica despedirá el año y recibirá el 2027 con fuertes vientos y lluvias en el Caribe por nuevo empuje frío",
-    "text": "Costa Rica despedirá el 2026 y recibirá el 2027 bajo la influencia del empuje frío N.° 11 de la temporada, que provocará un incremento en la intensidad de los vientos, un mayor ingreso de humedad al territorio nacional y lluvias…",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/costa-rica-despedira-el-ano-y-recibira-el-2027-con-fuertes-vientos-y-lluvias-en-el-caribe-por-nuevo-empuje-frio/",
+    "title": "¡Mucho frío y viento en último día del año! Empuje frío #11 ya está sobre el país",
+    "text": "Se esperan lluvias para el litoral Caribe",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/31/mucho-frio-y-viento-en-ultimo-dia-del-ano-empuje-frio-11-ya-esta-sobre-el-pais/",
     "date": "2026-12-31T15:49+00:00",
     "topic": "Climate and nature",
     "others": [
      {
-      "outlet": "Monumental",
-      "title": "¡Mucho frío y viento en último día del año! Empuje frío #11 ya está sobre el país",
-      "url": "https://www.monumental.co.cr/2026/12/31/mucho-frio-y-viento-en-ultimo-dia-del-ano-empuje-frio-11-ya-esta-sobre-el-pais/"
+      "outlet": "El Observador",
+      "title": "Costa Rica despedirá el año y recibirá el 2027 con fuertes vientos y lluvias en el Caribe por nuevo empuje frío",
+      "url": "https://observador.cr/costa-rica-despedira-el-ano-y-recibira-el-2027-con-fuertes-vientos-y-lluvias-en-el-caribe-por-nuevo-empuje-frio/"
      },
      {
       "outlet": "La Nación",
       "title": "Empuje frío N.° 11 se acerca a Costa Rica: IMN prevé aumento de vientos y lluvias para fin de año",
       "url": "https://www.nacion.com/sucesos/empuje-frio-n-11-se-acerca-a-costa-rica-imn-preve/W4P3HZMBMNFSBEANTXZ7R7KGZA/story/"
+     }
+    ]
+   },
+   {
+    "title": "Segundo sorteo extraordinario de consolación 2026: ya salió el premio mayor, consulte el número y la serie ganadora",
+    "text": "Consulte el número y la serie favorecidos con el premio mayor del segundo sorteo de consolación 2026 de la Junta de Protección Social (JPS).",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/el-pais/segundo-sorteo-extraordinario-de-consolacion-2026/6CCZZQZMIJEDTF5MSXAO6ARVYY/story/",
+    "date": "2026-12-31T23:13+00:00",
+    "topic": "General",
+    "others": [
+     {
+      "outlet": "Delfino.cr",
+      "title": "JPS: Segundo Sorteo de Consolación repartirá ₡900 millones en premio mayor este 31 de diciembre",
+      "url": "https://delfino.cr/2026/12/jps-segundo-sorteo-de-consolacion-repartira-900-millones-en-premio-mayor-este-31-de-diciembre"
+     }
+    ]
+   },
+   {
+    "title": "Video | Australia recibe el 2027 con nueve toneladas de fuegos artificiales y un millón de espectadores en Sídney",
+    "text": "Una gigantesca cascada dorada descendió desde el puente de la bahía mientras el cielo estallaba en una sucesión de destellos.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/video-australia-recibe-el-2027-con-nueve-toneladas-de-fuegos-artificiales-y-un-millon-de-espectadores-en-sidney/",
+    "date": "2026-12-31T20:30+00:00",
+    "topic": "General",
+    "others": [
+     {
+      "outlet": "La Nación",
+      "title": "Sídney, la ‘capital mundial del Año Nuevo’, recibe 2027 con sus fuegos artificiales",
+      "url": "https://www.nacion.com/el-mundo/sidney-la-capital-mundial-del-ano-nuevo-recibe/4FZPEGWZSZE4FA4IGHREUDWHKA/story/"
      }
     ]
    },
@@ -341,49 +386,108 @@
     ]
    },
    {
-    "title": "Unos 180.000 vehículos tienen pendiente la revisión técnica en Costa Rica a poco de finaliza el año",
-    "text": "Dekra reporta disponibilidad de citas en todas sus estaciones y anuncia un horario especial para el 31 de diciembre.",
+    "title": "CNE actualiza alerta verde en cuatro regiones por empuje frío N.° 11: ráfagas de hasta 95 km/h y lluvias hasta el domingo",
+    "text": "Alerta para el Caribe, la Zona Norte, el Valle Central y el Pacífico Norte en plena temporada de vacaciones y celebraciones de fin de año.",
     "outlet": "El Observador",
-    "url": "https://observador.cr/mas-de-180-000-vehiculos-tienen-pendiente-la-revision-tecnica-en-costa-rica-a-poco-de-finaliza-el-ano/",
-    "date": "2026-12-31T15:00+00:00",
-    "topic": "Economy",
-    "others": [
-     {
-      "outlet": "Delfino.cr",
-      "title": "Más de 180.000 vehículos aún tienen pendiente la inspección técnica vehicular al cierre de 2026",
-      "url": "https://delfino.cr/2026/12/mas-de-180-000-vehiculos-aun-tienen-pendiente-la-inspeccion-tecnica-vehicular-al-cierre-de-2026"
-     }
-    ]
-   },
-   {
-    "title": "Arzobispo español de Rabat acusado de abuso sexual pide perdón",
-    "text": "Cristóbal López, cardenal que debió renunciar a su cargo por acusaciones de abusos, escribió una carta a su diócesis en Marruecos.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/el-mundo/arzobispo-espanol-de-rabat-acusado-de-abuso-sexual/3YELTKMJYZGQPO5NKGPCM5SVMI/story/",
-    "date": "2026-12-31T15:06+00:00",
-    "topic": "General",
-    "others": [
-     {
-      "outlet": "El Observador",
-      "title": "Cardenal español acusado de abusos sexuales contra mujeres deja cargo de arzobispo de Rabat",
-      "url": "https://observador.cr/cardenal-espanol-acusado-de-abusos-sexuales-contra-mujeres-deja-cargo-de-arzobispo-de-rabat/"
-     }
-    ]
-   },
-   {
-    "title": "Electricidad, salarios mínimos del sector privado, peajes de la ruta 27 y multas cambiarán a partir de este viernes",
-    "text": "Cambio de año trae nuevos precios y ajustes",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/31/electricidad-salarios-minimos-del-sector-privado-peajes-de-la-ruta-27-y-multas-cambiaran-a-partir-de-este-viernes/",
-    "date": "2026-12-31T15:58+00:00",
-    "topic": "Economy",
+    "url": "https://observador.cr/cne-actualiza-alerta-verde-en-cuatro-regiones-por-empuje-frio-n-11-rafagas-de-hasta-95-km-h-y-lluvias-hasta-el-domingo/",
+    "date": "2026-12-31T18:02+00:00",
+    "topic": "Climate and nature",
     "others": [
      {
       "outlet": "La Nación",
-      "title": "Salarios mínimos subirán en Costa Rica: qué hacer si su patrono no le paga el nuevo monto",
-      "url": "https://www.nacion.com/economia/salarios-minimos-subiran-en-costa-rica-que-hacer/BH56EHSNKRC3ZNULCQGMGP3QC4/story/"
+      "title": "CNE amplía alerta verde al Caribe por la influencia del empuje frío N.° 11",
+      "url": "https://www.nacion.com/sucesos/cne-amplia-alerta-verde-al-caribe-por-la/5VHCQHBNKRHBVG4PZ4R2EOWJBI/story/"
      }
     ]
+   },
+   {
+    "title": "Crocodile Kills Man in River Pool Near Costa Rica’s Border With Panama",
+    "text": "Crocodile attack in southern Costa Rica killed a 32-year-old man in a river pool Thursday. See what is known and how to stay safer near rivers.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2026/12/31/crocodile-attack-costa-rica-coto-47-corredores",
+    "date": "2026-12-31T19:30+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "OIJ detiene a pareja sospechosa de tentativa de homicidio tras aparente conflicto vecinal",
+    "text": "Dos allanamientos en Guápiles y Sarapiquí permitieron al OIJ detener a una pareja sospechosa de tentativa de homicidio por hechos ocurridos el 12 de diciembre.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/sucesos/oij-detiene-a-pareja-sospechosa-de-tentativa-de/2X4VPPEHJBF5HPCZ5ODPI4OFH4/story/",
+    "date": "2026-12-31T22:59+00:00",
+    "topic": "Crime and justice",
+    "others": [],
+    "place": "Guápiles",
+    "lat": 10.21,
+    "lon": -83.79
+   },
+   {
+    "title": "Papa León XIV despide 2026 con un mensaje de esperanza: así recordó el ejemplo de la Virgen María",
+    "text": "El papa León XIV despidió el 2026 en la basílica de San Pedro con un llamado a la esperanza y a la educación. Conozca qué pidió para el nuevo año.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/el-mundo/papa-leon-xiv-despide-2026-con-un-mensaje-de/QCC4OZZHCFATTHGW3IU7WOBB34/story/",
+    "date": "2026-12-31T22:48+00:00",
+    "topic": "Economy",
+    "others": []
+   }
+  ],
+  "briefs": [
+   {
+    "title": "Asesinan a un periodista y militante opositor en Honduras",
+    "text": "Un periodista y militante opositor fue asesinado a tiros mientras cenaba con su familia en Honduras. Conozca qué investigan las autoridades sobre el crimen.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/el-mundo/asesinan-a-un-periodista-y-militante-opositor-en/U6IBMTATUZASTI5ODQXXPHAQ6M/story/",
+    "date": "2026-12-31T23:34+00:00",
+    "topic": "Conflict",
+    "others": []
+   },
+   {
+    "title": "Cómo funciona la química que da color a los fuegos artificiales",
+    "text": "Y ante la creciente preocupación por su impacto ambiental, ¿podrían terminar imponiéndose los espectáculos con drones?",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/como-funciona-la-quimica-que-da-color-a-los-fuegos-artificiales/",
+    "date": "2026-12-31T23:00+00:00",
+    "topic": "Conflict",
+    "others": []
+   },
+   {
+    "title": "Persecución policial en San Carlos termina con dos detenidos y decomiso de aparente marihuana",
+    "text": "Dos hombres fueron detenidos en Muelle de San Carlos tras una persecución policial de más de tres kilómetros y el decomiso de aparente marihuana.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/sucesos/persecucion-policial-en-san-carlos-termina-con-dos/2APNE7A7MRDT3GIHO3Q6FOVSNI/story/",
+    "date": "2026-12-31T23:21+00:00",
+    "topic": "Crime and justice",
+    "others": [],
+    "place": "San Carlos",
+    "lat": 10.33,
+    "lon": -84.43
+   },
+   {
+    "title": "Costa Rica’s Hottest December Since 2015 Hits 37.7°C and More Heat Is Coming",
+    "text": "Costa Rica heat has reached 37.7°C in the hottest December since 2015. See where it was worst, what January may bring and how to plan your day around it.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2026/12/31/costa-rica-hottest-december-since-2015",
+    "date": "2026-12-31T19:30+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "Expertos llaman a incrementar precaución ante uso de pólvora en actividades de fin de año",
+    "text": "Se insiste en evitar almacenarla en casas de habitación",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/31/expertos-llaman-a-incrementar-precaucion-ante-uso-de-polvora-en-actividades-de-fin-de-ano/",
+    "date": "2026-12-31T16:34+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "Costa Rica Uses Floating Gardens to Restore Polluted Urban Rivers",
+    "text": "Floating gardens in Costa Rica are being tested on polluted urban rivers. See how plant roots and trash barriers work together and what they can't fix.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2026/12/31/floating-gardens-costa-rica-polluted-urban-rivers",
+    "date": "2026-12-31T17:38+00:00",
+    "topic": "General",
+    "others": []
    },
    {
     "title": "Dos incidentes con arma de fuego en Alajuela, con nueve minutos de diferencia, dejan un muerto y un herido grave",
@@ -398,111 +502,13 @@
     "lon": -84.21
    },
    {
-    "title": "Caso Naturaleza: dictan un año de prisión preventiva contra 16 sospechosos de explotación ilegal de oro en Crucitas",
-    "text": "El Juzgado Penal Especializado en Delincuencia Organizada dictó un año de prisión preventiva contra 16 personas sospechosas de integrar una organización criminal dedicada a la extracción y comercialización ilegal de oro en…",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/caso-naturaleza-dictan-un-ano-de-prision-preventiva-contra-16-sospechosos-de-explotacion-ilegal-de-oro-en-crucitas/",
-    "date": "2026-12-30T22:25+00:00",
-    "topic": "General",
-    "others": [
-     {
-      "outlet": "La Nación",
-      "title": "Juzgado impone fuerte medida cautelar a 16 sospechosos de saquear oro en Crucitas",
-      "url": "https://www.nacion.com/sucesos/juzgado-impone-fuerte-medida-cautelar-a-16/7IJ7XMLUIZCDJBKDSECB2JTGHA/story/"
-     }
-    ],
-    "place": "Crucitas",
-    "lat": 10.86,
-    "lon": -84.37
-   },
-   {
-    "title": "¿Qué le pasa a su mascota cuando estalla la pólvora? Video difundido por Bomberos lo explica",
-    "text": "¿Cómo afecta la pólvora a los animales? Un video difundido por Bomberos muestra qué ocurre en el cuerpo de un perro ante las explosiones y cómo proteger a las mascotas este fin de año.",
+    "title": "Precios del petróleo se dispararon más de un 40% en 2026, impulsados por la guerra en Medio Oriente",
+    "text": "El conflicto entre Estados Unidos e Irán ha provocado alzas en el precio del petróleo",
     "outlet": "La Nación",
-    "url": "https://www.nacion.com/sucesos/que-le-pasa-a-su-mascota-cuando-estalla-la-polvora/GLSPX3UR7NA3DMZIUOF2VTX574/story/",
-    "date": "2026-12-31T17:42+00:00",
-    "topic": "General",
+    "url": "https://www.nacion.com/economia/precios-del-petroleo-se-dispararon-mas-de-un-40-en/XDWT7QGBDBA6VGQV32CBQXBLFU/story/",
+    "date": "2026-12-31T21:50+00:00",
+    "topic": "Conflict",
     "others": []
-   }
-  ],
-  "briefs": [
-   {
-    "title": "Costa Rica Uses Floating Gardens to Restore Polluted Urban Rivers",
-    "text": "Floating gardens in Costa Rica are being tested on polluted urban rivers. See how plant roots and trash barriers work together and what they can't fix.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/31/floating-gardens-costa-rica-polluted-urban-rivers",
-    "date": "2026-12-31T17:38+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "CNE actualiza alerta verde en cuatro regiones por empuje frío N.° 11: ráfagas de hasta 95 km/h y lluvias hasta el domingo",
-    "text": "Alerta para el Caribe, la Zona Norte, el Valle Central y el Pacífico Norte en plena temporada de vacaciones y celebraciones de fin de año.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/cne-actualiza-alerta-verde-en-cuatro-regiones-por-empuje-frio-n-11-rafagas-de-hasta-95-km-h-y-lluvias-hasta-el-domingo/",
-    "date": "2026-12-31T17:32+00:00",
-    "topic": "Climate and nature",
-    "others": []
-   },
-   {
-    "title": "Expertos llaman a incrementar precaución ante uso de pólvora en actividades de fin de año",
-    "text": "Se insiste en evitar almacenarla en casas de habitación",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/31/expertos-llaman-a-incrementar-precaucion-ante-uso-de-polvora-en-actividades-de-fin-de-ano/",
-    "date": "2026-12-31T16:34+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Hombre muere tras presunto ataque de cocodrilo en la zona sur",
-    "text": "Cuerpos de socorro se desplazaron a Coto 47, en la zona sur, para atender el presunto ataque en un río",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/sucesos/hombre-muere-tras-presunto-ataque-de-cocodrilo-en/V3YKLWGTCVDXBJTJSUUZH7LFYE/story/",
-    "date": "2026-12-31T17:21+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Heredia y Cartago son las municipalidades mejor evaluadas del país en transparencia",
-    "text": "La evaluación de la Defensoría de los Habitantes y la UCR abarcó 253 instituciones públicas.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/heredia-y-cartago-son-las-municipalidades-mejor-evaluadas-del-pais-en-transparencia/",
-    "date": "2026-12-31T16:30+00:00",
-    "topic": "General",
-    "others": [],
-    "place": "Heredia",
-    "lat": 10.0,
-    "lon": -84.12
-   },
-   {
-    "title": "How Costa Rica Rings in the New Year – From 12 Grapes to Flowers in Your Wallet",
-    "text": "Costa Rica New Year traditions include 12 grapes at midnight, a walk with a suitcase and Santa Lucía flowers in your wallet. Here is how to join in.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/31/celebrating-new-years-in-costa-rica",
-    "date": "2026-12-31T14:59+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Gobierno cubano libera pero deja en arresto domiciliario al líder opositor Manuel Cuesta",
-    "text": "El opositor cubano Manuel Cuesta estuvo 57 horas en un calabozo tras el ataque de Estados Unidos a la isla.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/el-mundo/gobierno-cubano-libera-pero-deja-en-arresto/IZ7EPDPITZEW7DSX572XK6MYZQ/story/",
-    "date": "2026-12-31T15:23+00:00",
-    "topic": "Crime and justice",
-    "others": []
-   },
-   {
-    "title": "Celebrating New Year’s Eve in Costa Rica? Gusts Could Hit 95 km/h",
-    "text": "Gusts up to 95 km/h hit Guanacaste through Jan. 2 as cold surge 11 reaches Costa Rica. Where it will be windiest, where it will rain and how to stay safe.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/31/costa-rica-new-years-eve-wind-cold-surge-11",
-    "date": "2026-12-31T12:39+00:00",
-    "topic": "General",
-    "others": [],
-    "place": "Guanacaste",
-    "lat": 10.5,
-    "lon": -85.4
    }
   ]
  }
