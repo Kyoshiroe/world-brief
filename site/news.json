@@ -1,6 +1,6 @@
 {
  "world": {
-  "updated": "2026-12-30T23:37+00:00",
+  "updated": "2026-12-31T01:03+00:00",
   "outlets": [
    "Al Jazeera",
    "BBC News",
@@ -9,10 +9,37 @@
    "NPR",
    "New York Times",
    "Sky News",
-   "The Guardian",
-   "UN News"
+   "The Guardian"
   ],
   "stories": [
+   {
+    "title": "Ukraine, Russia begin New Year ceasefire after deadly strikes",
+    "text": "A New Year ceasefire took effect hours after the two countries exchanged 1,400 prisoners of war and Russian missile and drone attacks disrupted water and power supplies across parts of Ukraine.",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
+    "date": "2026-12-31T00:56+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "BBC News",
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "outlet": "Sky News",
+      "title": "Russia and Ukraine exchange prisoners ahead of New Year ceasefires",
+      "url": "https://news.sky.com/story/russia-and-ukraine-exchange-prisoners-ahead-of-new-year-ceasefires-13628635"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+      "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+     }
+    ],
+    "place": "Ukraine",
+    "lat": 49.2,
+    "lon": 31.3
+   },
    {
     "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
     "text": "President Trump pointed to Cuba's evolving drone capabilities as justification for strikes but experts cast doubt.",
@@ -25,24 +52,6 @@
       "outlet": "Al Jazeera",
       "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
       "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss"
-     }
-    ],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "Security Council LIVE: US attack on Cuba",
-    "text": "The “force of law must prevail over the law of force.” That’s what the UN Secretary-General António Guterres told the Security Council on Tuesday as it held an emergency debate on the missile attack by the United States on Cuba.",
-    "outlet": "UN News",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1169085",
-    "date": "2026-12-29T22:45+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "New York Times",
-      "title": "The U.S. strike on Cuba is roundly criticized at an emergency meeting of the U.N. Security Council.",
-      "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council"
      }
     ],
     "place": "United States",
@@ -75,74 +84,6 @@
     ]
    },
    {
-    "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
-    "text": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack Full report: Cuban president vows never to surrender In the hours after US fighter jets sent bombs into a Cuban…",
-    "outlet": "The Guardian",
-    "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
-    "date": "2026-12-30T19:58+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Cuba",
-    "lat": 21.6,
-    "lon": -78.9
-   },
-   {
-    "title": "Russia and Ukraine exchange prisoners ahead of New Year ceasefires",
-    "text": "Russia and Ukraine have each exchanged 350 prisoners of war ahead of a planned New Year ceasefire, according to the Russian defence ministry.",
-    "outlet": "Sky News",
-    "url": "https://news.sky.com/story/russia-and-ukraine-exchange-prisoners-ahead-of-new-year-ceasefires-13628635",
-    "date": "2026-12-30T16:34+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "CBS News",
-      "title": "Ukraine, Russia swap hundreds more prisoners after deadly strikes",
-      "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
-     }
-    ],
-    "place": "Russia",
-    "lat": 65.9,
-    "lon": 95.7
-   },
-   {
-    "title": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
-    "text": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
-    "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
-    "date": "2026-12-30T13:33+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Cuba",
-    "lat": 21.6,
-    "lon": -78.9
-   },
-   {
-    "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-    "text": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-30T21:03+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Ukraine",
-    "lat": 49.2,
-    "lon": 31.3
-   },
-   {
-    "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
-    "text": "Russian attacks came as Trump said call with Putin had left him with ‘strong feeling’ that Moscow wanted to end war Russia has launched a huge missile and drone attack on Ukraine, shortly before the second of three short…",
-    "outlet": "The Guardian",
-    "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
-    "date": "2026-12-30T23:18+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Ukraine",
-    "lat": 49.2,
-    "lon": 31.3
-   }
-  ],
-  "briefs": [
-   {
     "title": "World leaders denounce U.S. airstrikes on Cuba",
     "text": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard.",
     "outlet": "CBS News",
@@ -160,6 +101,73 @@
     "lat": 39.9,
     "lon": -98.7
    },
+   {
+    "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
+    "text": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack Full report: Cuban president vows never to surrender In the hours after US fighter jets sent bombs into a Cuban…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
+    "date": "2026-12-30T19:58+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Cuba",
+    "lat": 21.6,
+    "lon": -78.9
+   },
+   {
+    "title": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
+    "text": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
+    "date": "2026-12-30T13:33+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Cuba",
+    "lat": 21.6,
+    "lon": -78.9
+   },
+   {
+    "title": "Award-Winning Australian Writer Denies Using A.I.",
+    "text": "Kailum Graves, who has won several literary awards this year, is under scrutiny for possible A.I. use in his writing. “I wrote my stories myself,” he said.",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/2026/12/30/world/australia/kailum-graves-writer-ai.html",
+    "date": "2026-12-30T13:42+00:00",
+    "topic": "General",
+    "others": [
+     {
+      "outlet": "BBC News",
+      "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+      "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai"
+     }
+    ],
+    "place": "Australia",
+    "lat": -25.6,
+    "lon": 134.2
+   },
+   {
+    "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
+    "text": "British maritime agency reported tanker being struck by projectile at refinery on ⁠Red Sea coast Yemen’s Iran-aligned Houthis have attacked ⁠four sites in ​Saudi Arabia, including two ports, they said on Wednesday, hours after a…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
+    "date": "2026-12-30T22:30+00:00",
+    "topic": "Politics",
+    "others": [
+     {
+      "outlet": "New York Times",
+      "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
+      "url": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html"
+     }
+    ],
+    "place": "Yemen",
+    "lat": 15.9,
+    "lon": 47.5
+   }
+  ],
+  "briefs": [
    {
     "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
     "text": "The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”",
@@ -209,34 +217,11 @@
     "lon": -78.9
    },
    {
-    "title": "Award-Winning Australian Writer Denies Using A.I.",
-    "text": "Kailum Graves, who has won several literary awards this year, is under scrutiny for possible A.I. use in his writing. “I wrote my stories myself,” he said.",
-    "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2026/12/30/world/australia/kailum-graves-writer-ai.html",
-    "date": "2026-12-30T13:42+00:00",
-    "topic": "General",
-    "others": [
-     {
-      "outlet": "BBC News",
-      "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
-      "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "outlet": "The Guardian",
-      "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
-      "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai"
-     }
-    ],
-    "place": "Australia",
-    "lat": -25.6,
-    "lon": 134.2
-   },
-   {
     "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
     "text": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
     "outlet": "CBS News",
     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-    "date": "2026-12-30T22:31+00:00",
+    "date": "2026-12-31T00:55+00:00",
     "topic": "Politics",
     "others": [
      {
@@ -266,11 +251,35 @@
     "place": "United States",
     "lat": 39.9,
     "lon": -98.7
+   },
+   {
+    "title": "Some nations, including U.S. allies, take pains to soften criticism of the Cuba strikes.",
+    "text": "Members of the Cuban military on Monday at the scene of the American strike on a Havana naval shipyard.",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/britain-france-australia-cuba-condemn",
+    "date": "2026-12-29T17:57+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "The U.S. targeted Cuban drones. How sophisticated were the weapons?",
+    "text": "Here's what we know about the drones destroyed in U.S. airstrikes on Cuba.",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/cuba-drone-strike-weapons-destroyed-abilities/",
+    "date": "2026-12-29T19:11+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
    }
   ]
  },
  "costa-rica": {
-  "updated": "2026-12-30T23:37+00:00",
+  "updated": "2026-12-31T01:03+00:00",
   "outlets": [
    "Delfino.cr",
    "El Observador",
@@ -281,17 +290,32 @@
   ],
   "stories": [
    {
-    "title": "JPS: Segundo Sorteo de Consolación repartirá ₡900 millones en premio mayor este 31 de diciembre",
-    "text": "El sorteo N.° 4934 se jugará en horario especial a las 5:00 p. m., con un plan de premios total de ₡2.947 millones en tres emisiones y fracciones a ₡1.500.",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/jps-segundo-sorteo-de-consolacion-repartira-900-millones-en-premio-mayor-este-31-de-diciembre",
+    "title": "El lado oscuro de las selfies con animales silvestres: Fiscalía Ambiental advierte sobre prácticas que podrían constituir delitos",
+    "text": "La extracción y manipulación de animales silvestres durante las vacaciones puede comprometer su supervivencia y alimentar el tráfico ilegal.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/el-lado-oscuro-de-las-selfies-con-animales-silvestres-fiscalia-ambiental-advierte-sobre-practicas-que-podrian-constituir-delitos/",
+    "date": "2026-12-31T00:00+00:00",
+    "topic": "Crime and justice",
+    "others": [
+     {
+      "outlet": "La Nación",
+      "title": "Fiscalía pide no extraer ni usar animales silvestres para fotos en fin de año",
+      "url": "https://www.nacion.com/sucesos/fiscalia-pide-no-extraer-ni-usar-animales/UGFGH2HWHVAP3JNBTEWI2MYQSM/story/"
+     }
+    ]
+   },
+   {
+    "title": "Último sorteo del año tendrá premio mayor de ₡900 millones y será en horario diferente",
+    "text": "Se repartirá en tres emisiones",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/30/ultimo-sorteo-del-ano-tendra-premio-mayor-de-%e2%82%a1900-millones-y-sera-en-horario-diferente/",
     "date": "2026-12-30T22:08+00:00",
     "topic": "General",
     "others": [
      {
-      "outlet": "Monumental",
-      "title": "Último sorteo del año tendrá premio mayor de ₡900 millones y será en horario diferente",
-      "url": "https://www.monumental.co.cr/2026/12/30/ultimo-sorteo-del-ano-tendra-premio-mayor-de-%e2%82%a1900-millones-y-sera-en-horario-diferente/"
+      "outlet": "Delfino.cr",
+      "title": "JPS: Segundo Sorteo de Consolación repartirá ₡900 millones en premio mayor este 31 de diciembre",
+      "url": "https://delfino.cr/2026/12/jps-segundo-sorteo-de-consolacion-repartira-900-millones-en-premio-mayor-este-31-de-diciembre"
      }
     ]
    },
@@ -329,6 +353,27 @@
     ]
    },
    {
+    "title": "Laura Fernández asegura que Costa Rica está ‘muy bien’ en empleo",
+    "text": "La presidenta de la República, Laura Fernández, aseguró que Costa Rica se encuentra “muy bien” en materia de empleo, aunque existe una reducción de la población ocupada en seis sectores de la economía nacional entre el 2022 y el…",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/politica/laura-fernandez-asegura-que-costa-rica-esta-muy/NBUZGPPJGJGKDDZGT5XTR7ZZIM/story/",
+    "date": "2026-12-31T00:59+00:00",
+    "topic": "Economy",
+    "others": []
+   },
+   {
+    "title": "These 15 Costa Rica Areas Could End 2026 Without a Single Homicide",
+    "text": "Costa Rica cantons with no homicides in 2026 include Atenas, Monteverde and Puerto Jiménez. See the full list of 15 and where killings rose the most.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2026/12/30/costa-rica-cantons-no-homicides-2026",
+    "date": "2026-12-30T21:00+00:00",
+    "topic": "Crime and justice",
+    "others": [],
+    "place": "Monteverde",
+    "lat": 10.3,
+    "lon": -84.82
+   },
+   {
     "title": "At Trump’s Cuba Summit, Costa Rica Offers Support Without Mentioning the Strike",
     "text": "Costa Rica and Cuba took the stage at Mar-a-Lago, where Vice President Douglas Soto backed a peaceful transition but did not mention the US strike.",
     "outlet": "The Tico Times",
@@ -337,6 +382,17 @@
     "topic": "Politics",
     "others": []
    },
+   {
+    "title": "Éxitos de taquilla y cine de autor lideran la carrera de premios rumbo a 2027",
+    "text": "De La Odisea a La bola negra: qué favoritas de los Globos de Oro ya están disponibles en Costa Rica, qué llega en 2027 y las más taquilleras de 2026.",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/exitos-de-taquilla-y-cine-de-autor-lideran-la-carrera-de-premios-rumbo-a-2027",
+    "date": "2026-12-31T00:21+00:00",
+    "topic": "General",
+    "others": []
+   }
+  ],
+  "briefs": [
    {
     "title": "¿Fue el Escudo de las Américas una simple cena, como dijo el gobierno de Laura Fernández para justificar su ausencia?",
     "text": "La reunión convocada por Donald Trump congregó a presidentes y altos funcionarios de su gobierno, abordó objetivos comerciales, militares y geopolíticos de Washington y concluyó con una declaración sobre Cuba.",
@@ -347,11 +403,50 @@
     "others": []
    },
    {
+    "title": "All-Inclusive Resorts Gain Ground in Costa Rica’s Tourism Market",
+    "text": "All-inclusive resorts in Costa Rica expect 88% occupancy this holiday season. See where they are, who runs them and what they mean for local towns.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2026/12/30/all-inclusive-resorts-costa-rica-tourism-market",
+    "date": "2026-12-30T23:15+00:00",
+    "topic": "Economy",
+    "others": []
+   },
+   {
+    "title": "Educación inclusiva en Costa Rica: entre el discurso y la realidad de nuestras aulas",
+    "text": "Aunque Costa Rica reconoce la educación inclusiva en sus normas, llevarla al aula exige formación continua, recursos y una mayor integración del personal de bibliotecología.",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2026/12/educacion-inclusiva-en-costa-rica-entre-el-discurso-y-la-realidad-de-nuestras-aulas",
+    "date": "2026-12-31T00:06+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "Disparan contra Municipalidad de Garabito en plena madrugada; alcalde interpone denuncia",
+    "text": "La Municipalidad de Garabito fue blanco de un ataque a balazos la madrugada del martes. El alcalde Francisco González confirmó la presentación de una denuncia ante las autoridades judiciales.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/sucesos/disparan-contra-municipalidad-de-garabito-en-plena/RGVVHFLUHFGGZKM5H7XCSPXFPI/story/",
+    "date": "2026-12-30T23:49+00:00",
+    "topic": "General",
+    "others": [],
+    "place": "Garabito",
+    "lat": 9.65,
+    "lon": -84.6
+   },
+   {
     "title": "Babuinos majestuosos y un elefante en duelo: las mejores fotos de naturaleza de 2026",
     "text": "Emotivas escenas en el desierto, momentos divertidos en la selva tropical y paisajes submarinos de carácter surrealista.",
     "outlet": "El Observador",
     "url": "https://observador.cr/babuinos-majestuosos-y-un-elefante-en-duelo-las-mejores-fotos-de-naturaleza-de-2026/",
     "date": "2026-12-30T22:30+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "Más ticos han pagado el marchamo 2027 en comparación con el año anterior",
+    "text": "Aumento del 5%",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2026/12/30/mas-ticos-han-pagado-el-marchamo-2027-en-comparacion-con-el-ano-anterior/",
+    "date": "2026-12-30T20:00+00:00",
     "topic": "General",
     "others": []
    },
@@ -365,56 +460,6 @@
     "others": []
    },
    {
-    "title": "Más ticos han pagado el marchamo 2027 en comparación con el año anterior",
-    "text": "Aumento del 5%",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/30/mas-ticos-han-pagado-el-marchamo-2027-en-comparacion-con-el-ano-anterior/",
-    "date": "2026-12-30T20:00+00:00",
-    "topic": "General",
-    "others": []
-   }
-  ],
-  "briefs": [
-   {
-    "title": "Licor valorado en ¢39 millones y miles de productos pirotécnicos figuran entre decomisos en zonas fronterizas",
-    "text": "La Fuerza Pública decomisó miles de unidades de licor, cigarrillos y pólvora durante diciembre en las fronteras norte y sur de Costa Rica. Un sospechoso fue detenido en Upala.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/sucesos/licor-valorado-en-39-millones-y-miles-de-productos/IZIWHFOPNZCSRA26N7EVDHXFKI/story/",
-    "date": "2026-12-30T23:03+00:00",
-    "topic": "Crime and justice",
-    "others": [],
-    "place": "Upala",
-    "lat": 10.9,
-    "lon": -85.02
-   },
-   {
-    "title": "Dollar Ends 2026 Nearly 10% Weaker in Costa Rica Despite Late Recovery",
-    "text": "The dollar in Costa Rica rose about 5 colones in a week to 448.94. See why it moved, what economists expect in early 2027 and what your bank will pay.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2026/12/30/costa-rica-dollar-rises-448-colones-december-2026",
-    "date": "2026-12-30T19:30+00:00",
-    "topic": "Economy",
-    "others": []
-   },
-   {
-    "title": "Florida acusa a Juan Carlos Tam y a alias Tigrillo de vender cocaína a un agente encubierto",
-    "text": "Guobin Tam Zhang, extraditado el 19 de diciembre, enfrenta siete cargos por cocaína y lavado de dinero; Jeffry Oviedo Cerdas, alias Tigrillo, espera en prisión preventiva su entrega a Estados Unidos",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/florida-acusa-a-juan-carlos-tam-y-a-alias-tigrillo-de-vender-cocaina-a-un-agente-encubierto",
-    "date": "2026-12-30T18:35+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Yara Jiménez, presidenta legislativa, evita conceder entrevista a ‘La Nación’: esto dijo cuando se le pidió el espacio",
-    "text": "Desde que la diputada del PPSO asumió el cargo, en mayo, se solicitó un espacio y se respondió que coordinarían el espacio, el cual nunca se dio.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/politica/yara-jimenez-presidenta-legislativa-evita-conceder/5VC2MBMMMNHCFPHZF5SVXYLIGY/story/",
-    "date": "2026-12-30T20:34+00:00",
-    "topic": "Politics",
-    "others": []
-   },
-   {
     "title": "Fuerza Pública intensifica operativos contra pólvora ilegal: Decomisan 2440 unidades en Upala",
     "text": "Un sospechoso detenido",
     "outlet": "Monumental",
@@ -425,36 +470,6 @@
     "place": "Upala",
     "lat": 10.9,
     "lon": -85.02
-   },
-   {
-    "title": "Video: así operaba un sospechoso de asaltar a mujeres en Cartago centro que ya fue detenido",
-    "text": "Entre las víctimas figura una adulta mayor de 71 años que sufrió golpes durante uno de los incidentes.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/video-asi-operaba-un-sospechoso-de-asaltar-a-mujeres-en-cartago-centro-que-ya-fue-detenido/",
-    "date": "2026-12-30T20:06+00:00",
-    "topic": "Crime and justice",
-    "others": [],
-    "place": "Cartago",
-    "lat": 9.86,
-    "lon": -83.92
-   },
-   {
-    "title": "DEA atribuye a Tam Zhang facilitar la venta de 13 kilos de cocaína y ofrecer servicios de lavado de dinero en varios países",
-    "text": "Fue extraditado a Estados Unidos",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/30/dea-atribuye-a-tam-zhang-facilitar-la-venta-de-13-kilos-de-cocaina-y-ofrecer-servicios-de-lavado-de-dinero-en-varios-paises/",
-    "date": "2026-12-30T19:28+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Corte suprema brasileña niega reducción de pena a Bolsonaro por golpismo",
-    "text": "Exmandatario ultraderechista fue condenado por conspirar para desconocer la victoria del presidente Luiz Inácio Lula da Silva en 2022",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/el-mundo/corte-suprema-brasilena-niega-reduccion-de-pena-a/4WQLSS7OFNGDTEX6XI4TOMSFWA/story/",
-    "date": "2026-12-30T19:51+00:00",
-    "topic": "Crime and justice",
-    "others": []
    }
   ]
  }
