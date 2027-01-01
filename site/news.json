@@ -1,6 +1,6 @@
 {
  "world": {
-  "updated": "2027-01-01T16:42+00:00",
+  "updated": "2027-01-01T23:38+00:00",
   "outlets": [
    "Al Jazeera",
    "BBC News",
@@ -18,13 +18,13 @@
     "text": "US President Donald Trump has raised tariffs on cars imported from Canada in the latest round of a trade war the White House had launched against its neighbour.",
     "outlet": "Sky News",
     "url": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038",
-    "date": "2027-01-01T14:16+00:00",
+    "date": "2027-01-01T21:28+00:00",
     "topic": "Conflict",
     "others": [
      {
-      "outlet": "Al Jazeera",
-      "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
-      "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss"
+      "outlet": "New York Times",
+      "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+      "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html"
      },
      {
       "outlet": "BBC News",
@@ -42,22 +42,22 @@
     "lon": -98.7
    },
    {
-    "title": "Ukraine accuses Russia of killing 6 people during New Year truce",
-    "text": "Ukraine says Russian strikes kill at least 6 people during a New Year ceasefire, as both sides accuse each other of breaching the truce thousands of times.",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/",
-    "date": "2027-01-01T13:26+00:00",
+    "title": "Ukraine and Russia accuse each other of thousands of New Year truce violations",
+    "text": "Ukraine and Russia have accused each other of violating the latest truce thousands of times with drone attacks and shelling.",
+    "outlet": "Sky News",
+    "url": "https://news.sky.com/story/ukraine-and-russia-accuse-each-other-of-thousands-of-new-year-truce-violations-13629101",
+    "date": "2027-01-01T15:20+00:00",
     "topic": "Conflict",
     "others": [
      {
-      "outlet": "Al Jazeera",
-      "title": "Ukraine reports six civilians killed during new year truce with Russia",
-      "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss"
+      "outlet": "CBS News",
+      "title": "Ukraine accuses Russia of killing 6 people during New Year truce",
+      "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/"
      },
      {
-      "outlet": "The Guardian",
-      "title": "Russia violated new year ceasefire killing six people, says Ukraine",
-      "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"
+      "outlet": "BBC News",
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
      }
     ],
     "place": "Ukraine",
@@ -65,21 +65,39 @@
     "lon": 31.3
    },
    {
-    "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-    "text": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-    "date": "2027-01-01T16:22+00:00",
+    "title": "U.S. launches renewed airstrikes on Iran, President Trump confirms",
+    "text": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+    "date": "2027-01-01T23:37+00:00",
     "topic": "Conflict",
     "others": [
      {
       "outlet": "New York Times",
-      "title": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say",
+      "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
+      "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html"
+     }
+    ],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+    "text": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+    "date": "2027-01-01T22:20+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "New York Times",
+      "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
       "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html"
      },
      {
       "outlet": "The Guardian",
-      "title": "Israeli strikes in Gaza kill at least 18 Palestinians",
+      "title": "Israeli strikes in Gaza kill at least 20 Palestinians",
       "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank"
      }
     ],
@@ -88,18 +106,13 @@
     "lon": 35
    },
    {
-    "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-    "text": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
-    "outlet": "NPR",
-    "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-    "date": "2027-01-01T11:52+00:00",
-    "topic": "Politics",
+    "title": "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13",
+    "text": "Winter storms have battered India's Himalayan Jammu and Kashmir region for a week, unleashing deadly avalanches.",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
+    "date": "2027-01-01T16:45+00:00",
+    "topic": "Disaster",
     "others": [
-     {
-      "outlet": "CBS News",
-      "title": "Avalanche kills at least 65 people in India's Kashmir region",
-      "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
-     },
      {
       "outlet": "New York Times",
       "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
@@ -107,8 +120,8 @@
      },
      {
       "outlet": "The Guardian",
-      "title": "Deep snow hampers rescue efforts at avalanche-hit Kashmir village",
-      "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir"
+      "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+      "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades"
      }
     ],
     "place": "India",
@@ -116,94 +129,40 @@
     "lon": 79.5
    },
    {
-    "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-    "text": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
-    "outlet": "NPR",
-    "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-    "date": "2026-12-31T20:15+00:00",
-    "topic": "Conflict",
+    "title": "UK migrant crossings fall to lowest level in six years in 2026",
+    "text": "About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+    "date": "2027-01-01T22:52+00:00",
+    "topic": "Humanitarian",
     "others": [
      {
-      "outlet": "CBS News",
-      "title": "Ukraine, Russia swap prisoners as New Year's ceasefire takes hold",
-      "url": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/"
-     },
-     {
-      "outlet": "BBC News",
-      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+      "outlet": "UN News",
+      "title": "Refugee and migrant deaths at sea rise despite fewer crossings",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169092"
      }
     ],
-    "place": "Russia",
-    "lat": 65.9,
-    "lon": 95.7
+    "place": "United Kingdom",
+    "lat": 53.8,
+    "lon": -2.6
    },
    {
-    "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
-    "text": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
-    "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
-    "date": "2026-12-31T15:08+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "The Guardian",
-      "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
-      "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
-     }
-    ],
-    "place": "Iran",
-    "lat": 32.5,
-    "lon": 54.5
-   },
-   {
-    "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-    "text": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+    "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+    "text": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
     "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-    "date": "2027-01-01T13:24+00:00",
-    "topic": "Politics",
+    "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+    "date": "2027-01-01T18:18+00:00",
+    "topic": "Conflict",
     "others": [
      {
-      "outlet": "The Guardian",
-      "title": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
-      "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles"
-     },
-     {
       "outlet": "CBS News",
-      "title": "Rubio spoke with Raúl Castro's grandson after U.S. strikes",
-      "url": "https://www.cbsnews.com/news/rubio-raul-guillermo-rodriguez-castro-call/"
+      "title": "Cuba says drones at military site bombed by U.S. were defensive",
+      "url": "https://www.cbsnews.com/news/cuba-says-drones-bombed-military-site-defensive/"
      }
     ],
     "place": "Cuba",
     "lat": 21.6,
     "lon": -78.9
-   },
-   {
-    "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
-    "text": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
-    "outlet": "NPR",
-    "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
-    "date": "2027-01-01T12:23+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   }
-  ],
-  "briefs": [
-   {
-    "title": "US intelligence did not believe there was imminent threat from Cuban drones before airstrike",
-    "text": "US Intelligence agencies stopped short of warning of an imminent threat from Cuban drones before the Havana airstrike, a letter to Congress has said.",
-    "outlet": "Sky News",
-    "url": "https://news.sky.com/story/us-intelligence-did-not-believe-there-was-imminent-threat-from-cuban-drones-before-havana-airstrike-13629086",
-    "date": "2027-01-01T14:15+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
    },
    {
     "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
@@ -222,24 +181,32 @@
     "place": "Iran",
     "lat": 32.5,
     "lon": 54.5
+   }
+  ],
+  "briefs": [
+   {
+    "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+    "text": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
+    "outlet": "NPR",
+    "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+    "date": "2027-01-01T12:23+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
    },
    {
-    "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-    "text": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-31T19:18+00:00",
+    "title": "US intelligence did not believe there was imminent threat from Cuban drones before airstrike",
+    "text": "US Intelligence agencies stopped short of warning of an imminent threat from Cuban drones before the Havana airstrike, a letter to Congress has said.",
+    "outlet": "Sky News",
+    "url": "https://news.sky.com/story/us-intelligence-did-not-believe-there-was-imminent-threat-from-cuban-drones-before-havana-airstrike-13629086",
+    "date": "2027-01-01T14:15+00:00",
     "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "New York Times",
-      "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
-      "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html"
-     }
-    ],
-    "place": "Sudan",
-    "lat": 16,
-    "lon": 29.8
+    "others": [],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
    },
    {
     "title": "Trump 'briefed that Cuban drones could target his Florida estate'",
@@ -254,16 +221,46 @@
     "lon": -98.7
    },
    {
-    "title": "John Roberts warns of dangers of threats to judges in end-of-year message",
-    "text": "Chief justice of US supreme court also warns of ‘inappropriate political influence’ in his year-end report The chief justice of the US supreme court has warned of the dangers of threats to judges on America’s highest legal body…",
+    "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
+    "text": "Britain withdraws staff from Tehran and Israeli military on high alert amid flurry of diplomatic activity Donald Trump reportedly met with top national security advisers on Friday to discuss options for new military strikes on…",
     "outlet": "The Guardian",
-    "url": "https://www.theguardian.com/us-news/2027/jan/01/john-roberts-us-supreme-court-threats",
-    "date": "2027-01-01T15:01+00:00",
+    "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+    "date": "2027-01-01T22:48+00:00",
     "topic": "Conflict",
     "others": [],
     "place": "United States",
     "lat": 39.9,
     "lon": -98.7
+   },
+   {
+    "title": "Did Iran supply Cuba with drones? What we know about US claims",
+    "text": "The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+    "date": "2027-01-01T22:32+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Iran",
+    "lat": 32.5,
+    "lon": 54.5
+   },
+   {
+    "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+    "text": "Escalating violence in Gedaref state, in the eastern part of Sudan, is taking a devastating toll on civilians and driving further displacement, the UN humanitarian coordination office, OCHA, said on Thursday.",
+    "outlet": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169098",
+    "date": "2027-01-01T20:18+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+      "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss"
+     }
+    ],
+    "place": "Sudan",
+    "lat": 16,
+    "lon": 29.8
    },
    {
     "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
@@ -276,24 +273,6 @@
     "place": "United States",
     "lat": 39.9,
     "lon": -98.7
-   },
-   {
-    "title": "Pope in New Year's message condemns recent slaughter of Christians",
-    "text": "Dozens of people were beheaded in Mozambique after Islamic jihadists stormed a Catholic church in the northern part of the country last month.",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/pope-new-years-message-condemns-slaughter-christians/",
-    "date": "2027-01-01T14:07+00:00",
-    "topic": "Disaster",
-    "others": [
-     {
-      "outlet": "New York Times",
-      "title": "Islamic State Militants Behead 34 Catholics in Mozambique",
-      "url": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html"
-     }
-    ],
-    "place": "Mozambique",
-    "lat": -17.2,
-    "lon": 35.5
    },
    {
     "title": "After US airstrikes, an uneasy calm in Havana",
@@ -310,7 +289,7 @@
   ]
  },
  "costa-rica": {
-  "updated": "2027-01-01T16:42+00:00",
+  "updated": "2027-01-01T23:38+00:00",
   "outlets": [
    "Delfino.cr",
    "El Observador",
@@ -332,28 +311,17 @@
       "outlet": "La Nación",
       "title": "Empuje frío intensificará los vientos este viernes 1.° de enero: IMN prevé ráfagas de hasta 90 km/h",
       "url": "https://www.nacion.com/sucesos/empuje-frio-intensificara-los-vientos-este-viernes/RM7FAP3FQVE5ZGD43DCQHCBRJI/story/"
-     },
-     {
-      "outlet": "El Observador",
-      "title": "Costa Rica despedirá el año y recibirá el 2027 con fuertes vientos y lluvias en el Caribe por nuevo empuje frío",
-      "url": "https://observador.cr/costa-rica-despedira-el-ano-y-recibira-el-2027-con-fuertes-vientos-y-lluvias-en-el-caribe-por-nuevo-empuje-frio/"
      }
     ]
    },
    {
-    "title": "JPS: Segundo Sorteo de Consolación repartirá ₡900 millones en premio mayor este 31 de diciembre",
-    "text": "El sorteo N.° 4934 se jugará en horario especial a las 5:00 p. m., con un plan de premios total de ₡2.947 millones en tres emisiones y fracciones a ₡1.500.",
-    "outlet": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/jps-segundo-sorteo-de-consolacion-repartira-900-millones-en-premio-mayor-este-31-de-diciembre",
-    "date": "2026-12-31T23:13+00:00",
+    "title": "BBC Mundo en San Vicente, una de las localidades de Ecuador más golpeadas por El Niño, con muertos y destrozos",
+    "text": "A escala nacional, la emergencia suma ya 108 muertos y más de 188 mil personas damnificadas. El Niño ya entró en su fase madura.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/bbc-mundo-en-san-vicente-una-de-las-localidades-de-ecuador-mas-golpeadas-por-el-nino-con-muertos-y-destrozos/",
+    "date": "2027-01-01T19:00+00:00",
     "topic": "General",
-    "others": [
-     {
-      "outlet": "La Nación",
-      "title": "Segundo sorteo extraordinario de consolación 2026: vea qué número se llevó el premio mayor y cuáles fueron los otros ganadores",
-      "url": "https://www.nacion.com/el-pais/segundo-sorteo-extraordinario-de-consolacion-2026/6CCZZQZMIJEDTF5MSXAO6ARVYY/story/"
-     }
-    ]
+    "others": []
    },
    {
     "title": "Video | Australia recibe el 2027 con nueve toneladas de fuegos artificiales y un millón de espectadores en Sídney",
@@ -371,6 +339,45 @@
     ]
    },
    {
+    "title": "Video | Tornado con vientos de 129 km/h vuelca casa rodante con un hombre dentro en el condado de Los Ángeles",
+    "text": "El fenómeno se produjo el 31 de diciembre en Altadena, una comunidad devastada por los incendios forestales de 2025.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/video-tornado-con-vientos-de-129-km-h-vuelca-casa-rodante-con-un-hombre-dentro-en-el-condado-de-los-angeles/",
+    "date": "2027-01-01T22:53+00:00",
+    "topic": "Climate and nature",
+    "others": []
+   },
+   {
+    "title": "Fiscalía lleva a juicio a Jonathan Pérez alias ‘Tan’, el hombre que fue detenido junto a Diablo",
+    "text": "Un grupo de 24 personas, incluido Jonathan Pérez Méndez, alias Tan, será sometido a juicio ante el Tribunal Penal de Limón desde el 4 de enero hasta el 2 de julio del 2027.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/sucesos/fiscalia-lleva-a-juicio-a-jonathan-perez-alias-tan/LI6LE537O5AQLLAD2AHZKIHK3Y/story/",
+    "date": "2027-01-01T21:30+00:00",
+    "topic": "Crime and justice",
+    "others": [],
+    "place": "Limón",
+    "lat": 9.99,
+    "lon": -83.04
+   },
+   {
+    "title": "Handling Wildlife for a Photo in Costa Rica Could Be a Crime, Prosecutors Warn",
+    "text": "Costa Rica wildlife selfies can harm animals and, in some cases, break the law. See what prosecutors want you to avoid and where to report abuse.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2027/01/01/costa-rica-wildlife-selfies-warning",
+    "date": "2027-01-01T19:39+00:00",
+    "topic": "Conflict",
+    "others": []
+   },
+   {
+    "title": "La historia de 1.500 millones de personas: cómo es el museo más grande del mundo que inaugura India",
+    "text": "Este emblemático lugar de 175.000 m² será más grande que el Museo de Arte Moderno de Nueva York y el Louvre juntos.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/la-historia-de-1-500-millones-de-personas-como-es-el-museo-mas-grande-del-mundo-que-inaugura-india/",
+    "date": "2027-01-01T21:30+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
     "title": "CNE actualiza alerta verde en cuatro regiones por empuje frío N.° 11: ráfagas de hasta 95 km/h y lluvias hasta el domingo",
     "text": "Alerta para el Caribe, la Zona Norte, el Valle Central y el Pacífico Norte en plena temporada de vacaciones y celebraciones de fin de año.",
     "outlet": "El Observador",
@@ -384,14 +391,49 @@
       "url": "https://www.nacion.com/sucesos/cne-amplia-alerta-verde-al-caribe-por-la/5VHCQHBNKRHBVG4PZ4R2EOWJBI/story/"
      }
     ]
+   }
+  ],
+  "briefs": [
+   {
+    "title": "Contraloría pide anular tres beneficios de la convención colectiva de la Municipalidad de Desamparados, por considerarlos irrazonables",
+    "text": "La Contraloría General de la República (CGR) pidió a la Sala Constitucional anular tres beneficios de la Convención Colectiva de Trabajo de la Municipalidad de Desamparados, por considerarlos irrazonables.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/el-pais/contraloria-pide-anular-tres-beneficios-de-la/V354Y76RIFHA3KRCJJDTCYXY4M/story/",
+    "date": "2027-01-01T22:11+00:00",
+    "topic": "General",
+    "others": [],
+    "place": "Desamparados",
+    "lat": 9.9,
+    "lon": -84.06
    },
    {
-    "title": "6 muertos y al menos 16 heridos: Cruz Roja reporta numerosas víctimas por balaceras y accidentes de tránsito durante la noche de Año Nuevo",
-    "text": "La Cruz Roja Costarricense atendió 24 emergencias por balaceras y accidentes de tránsito en distintos puntos del país en la noche de Año Nuevo, periodo en el que seis personas fallecieron de forma tráfica y al menos 16…",
+    "title": "El Salvador Draws More Tourists Than Costa Rica in First Nine Months of 2026",
+    "text": "El Salvador had more tourists from January to September 2026, then Costa Rica. See the latest UN Tourism and national figures.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2027/01/01/el-salvador-leads-costa-rica-tourists-2026",
+    "date": "2027-01-01T17:26+00:00",
+    "topic": "Economy",
+    "others": []
+   },
+   {
+    "title": "Caso ‘agencia de sicarios’: Tribunal de Hatillo se apresta a dictar sentencia contra 9 acusados de asesinar a cuatro personas en un lapso de dos meses",
+    "text": "El Tribunal Penal de Hatillo dictará sentencia el lunes 4 de enero, a las 10 a. m., en el Primer Circuito Judicial de San José, en el juicio de nueve personas acusadas de cuatro haber cometido cuatro delitos de homicidio…",
     "outlet": "La Nación",
-    "url": "https://www.nacion.com/sucesos/6-muertos-y-al-menos-16-heridos-cruz-roja-reporta/WYD43OKNRZCJTNFJCEUCBAKBFM/story/",
-    "date": "2027-01-01T15:23+00:00",
-    "topic": "General",
+    "url": "https://www.nacion.com/sucesos/caso-agencia-de-sicarios-tribunal-de-hatillo-se/JZJP7MLCRNEYRFRINHUPZ5M72E/story/",
+    "date": "2027-01-01T20:05+00:00",
+    "topic": "Crime and justice",
+    "others": [],
+    "place": "San José",
+    "lat": 9.93,
+    "lon": -84.08
+   },
+   {
+    "title": "Bombardeo militar contra grupo narco deja 29 muertos en Colombia",
+    "text": "Presidente colombiano informó de ofensiva contra Autodefensas Conquistadoras de la Sierra Nevada en el departamento caribeño de La Guajira",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/el-mundo/bombardeo-militar-contra-grupo-narco-deja-29/FDN775B7SBAVHF4BXHVJCP4FVI/story/",
+    "date": "2027-01-01T19:06+00:00",
+    "topic": "Crime and justice",
     "others": []
    },
    {
@@ -407,99 +449,31 @@
     "lon": -83.04
    },
    {
-    "title": "El Niño en 2027: Costa Rica se encamina hacia una de sus peores temporadas secas y un posible giro en las condiciones del clima. Temperaturas podrían alcanzar los 44 °C",
-    "text": "Conozca cómo evolucionará El Niño en Costa Rica durante el 2027, sus efectos sobre las temperaturas y las lluvias, y qué podría suceder tras su desaparición.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/sucesos/el-nino-en-2027-costa-rica-se-encamina-hacia-una/PVKUMO5XEND7BACUNVBRNH563M/story/",
-    "date": "2027-01-01T16:38+00:00",
-    "topic": "Climate and nature",
-    "others": []
-   },
-   {
-    "title": "Las espectaculares celebraciones en el mundo para celebrar la llegada de 2027",
-    "text": "Desde las espectaculares imágenes en la Ópera de Sídney, el London Eye, en Londres hasta el Taipei 101 o el Times Square, en Nueva York.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/las-espectaculares-celebraciones-en-el-mundo-para-celebrar-la-llegada-de-2027/",
-    "date": "2027-01-01T16:16+00:00",
-    "topic": "General",
-    "others": []
-   }
-  ],
-  "briefs": [
-   {
-    "title": "Tipo de cambio del dólar: viernes 1.º de enero de 2027",
-    "text": "Valor de referencia del Banco Central y los precios de compra y venta por ventanilla anunciados por los intermediarios autorizados.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/economia/indicadores/tipo-de-cambio-del-dolar-miercoles-30-de-agosto/PXD4E7KMCFFHVP2L4ULJYU5Y6I/story/",
-    "date": "2027-01-01T16:36+00:00",
-    "topic": "Economy",
-    "others": []
-   },
-   {
-    "title": "Rose Parade Moves to Saturday at 10 a.m. for Costa Rica’s Don Bosco Band",
-    "text": "Rose Parade moves to Saturday, Jan. 2, at 10 a.m. Costa Rica time after a storm. See where to watch the Don Bosco band make its historic debut.",
+    "title": "White-Lipped Peccaries Born in Costa Rica Park 18 Years After Species Vanished",
+    "text": "White-lipped peccaries have been born in Costa Rica's Piedras Blancas National Park, six months after 13 animals were moved there to restore the species.",
     "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2027/01/01/rose-parade-saturday-costa-rica-don-bosco-band-time",
-    "date": "2027-01-01T14:26+00:00",
-    "topic": "Disaster",
+    "url": "https://ticotimes.net/2027/01/01/white-lipped-peccaries-born-piedras-blancas-costa-rica",
+    "date": "2027-01-01T15:38+00:00",
+    "topic": "General",
     "others": []
    },
    {
-    "title": "De un increíble eclipse solar a un robot atleta que se desploma: 15 de las imágenes más impactantes de 2026",
-    "text": "Una pareja de bañistas que aparece en una fotografía viral de julio parece haber dominado el arte del desapego.",
+    "title": "Fotos | De Gal Gadot a las estrellas de ‘Élite’: Costa Rica vuelve a atraer a los famosos en Año Nuevo",
+    "text": "Playas, atardeceres, surf y hasta una cerveza Imperial figuran entre las imágenes que han despertado la atención de medios internacionales.",
     "outlet": "El Observador",
-    "url": "https://observador.cr/de-un-increible-eclipse-solar-a-un-robot-atleta-que-se-desploma-15-de-las-imagenes-mas-impactantes-de-2026/",
-    "date": "2027-01-01T15:00+00:00",
-    "topic": "Crime and justice",
+    "url": "https://observador.cr/de-gal-gadot-a-las-estrellas-de-elite-costa-rica-vuelve-a-atraer-a-los-famosos-en-ano-nuevo/",
+    "date": "2027-01-01T17:23+00:00",
+    "topic": "General",
     "others": []
    },
    {
-    "title": "Avalancha de nieve mata a 30 personas y 26 siguen desaparecidas",
-    "text": "30 personas murieron por una avalancha de nieve en Cachemira y 26 siguen desaparecidas.",
+    "title": "Vehículo cae a guindo y a río en Vuelta de Jorco, Aserrí",
+    "text": "La Cruz Roja Costarricense atiende este viernes 1.° de enero una emergencia Vuelta de Jorco, Aserrí, luego de que un vehículo liviano cayera a un guindo y terminara en un río.",
     "outlet": "La Nación",
-    "url": "https://www.nacion.com/el-mundo/avalancha-de-nieve-mata-a-30-personas-y-26-siguen/CPGJ35WU3VDCZCPY3HXDHW2DMU/story/",
-    "date": "2027-01-01T15:28+00:00",
+    "url": "https://www.nacion.com/sucesos/vehiculo-cae-a-guindo-y-a-rio-en-vuelta-de-jorco/QSHPOBABOBDNPLEP4E226OD65U/story/",
+    "date": "2027-01-01T19:42+00:00",
     "topic": "General",
     "others": []
-   },
-   {
-    "title": "Tragedia en la León XIII, Tibás: cuatro personas murieron por balaceras la madrugada de este 1.º de enero",
-    "text": "Cuatro personas murieron por impactos de bala en dos incidentes relacionados con armas de fuego ocurridos durante la madrugada de este viernes 1.º de enero en León XIII de Tibás, según el reporte de emergencias de la Cruz Roja…",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/sucesos/tragedia-en-la-leon-xiii-tibas-cuatro-personas/W5TUQDVXPZDPRBEEMNUDA3UICU/story/",
-    "date": "2027-01-01T14:59+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Salario escolar 2027: esta es la fecha de pago en enero",
-    "text": "Conozca los detalles sobre el pago del salario escolar en 2027, cómo se calcula el monto, las retenciones aplicables y las reglas para el sector privado.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/economia/salario-escolar-2027-esta-es-la-fecha-de-pago-en/YCVNM6QBURAYZFFOPKWUA2WIMA/story/",
-    "date": "2027-01-01T15:11+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Costa Rica conquista al mundo como destino turístico, pero enfrenta una dura prueba de competitividad en 2027",
-    "text": "El dólar bajo, la inseguridad, las presas y una creciente competencia regional plantean desafíos para transformar ese prestigio en crecimiento y bienestar.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/costa-rica-conquista-al-mundo-como-destino-turistico-pero-enfrenta-una-dura-prueba-de-competitividad-en-2027/",
-    "date": "2027-01-01T06:02+00:00",
-    "topic": "Economy",
-    "others": []
-   },
-   {
-    "title": "Se deterioran la seguridad alimentaria y la movilidad en tres distritos de Puntarenas: El Roble registra el mayor retroceso",
-    "text": "Estudio del Incae y la Fundación MarViva revela un deterioro significativo en el bienestar de estas comunidades costeras entre 2021 y 2026.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/se-deterioran-la-seguridad-alimentaria-y-la-movilidad-en-tres-distritos-de-puntarenas-el-roble-registra-el-mayor-retroceso/",
-    "date": "2027-01-01T06:01+00:00",
-    "topic": "General",
-    "others": [],
-    "place": "Puntarenas",
-    "lat": 9.98,
-    "lon": -84.83
    }
   ]
  }
