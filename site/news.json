@@ -1,6 +1,6 @@
 {
  "world": {
-  "updated": "2027-01-02T13:53+00:00",
+  "updated": "2027-01-02T19:28+00:00",
   "outlets": [
    "Al Jazeera",
    "BBC News",
@@ -14,76 +14,79 @@
   ],
   "stories": [
    {
-    "title": "U.S., Israel resume major attacks on Iran after 10 months of war",
-    "text": "President Trump says declassified intelligence will show he \"had an absolute duty to act,\" as U.S. and Israeli strikes hit Tehran and Iran's holy city of Mashhad.",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
-    "date": "2027-01-02T13:43+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "The Guardian",
-      "title": "White House intelligence release offers little to back Trump justification for Iran attack",
-      "url": "https://www.theguardian.com/us-news/2027/jan/02/white-house-intelligence-release-trump-attack-iran"
-     }
-    ],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "Trump to hold news conference on renewed attacks on Iran",
-    "text": "President Trump says he had a \"duty to act\" after the U.S. and Israel launched a wave of strikes that put the region on high alert and drew criticism from incoming Democratic leadership in Congress.",
-    "outlet": "NPR",
-    "url": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
-    "date": "2027-01-02T13:06+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "The Guardian",
-      "title": "Why Trump’s renewed attack on Iran’s leadership is a huge gamble",
-      "url": "https://www.theguardian.com/world/2027/jan/02/trump-renewed-attack-iran-top-brass-huge-gamble"
-     }
-    ],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "Live Updates: Israel Believes Strikes Killed Iran’s Supreme Leader, Israeli Officials Say",
-    "text": "Three Israeli defense officials said that Israel assessed that the supreme leader, Ayatollah Mojtaba Khamenei, was assassinated in U.S.-Israeli strikes.",
+    "title": "Live Updates: Trump Says Iran’s Supreme Leader Was Killed",
+    "text": "The president announced the deaths of Ayatollah Mojtaba Khamenei and top Iranian generals in a social media post. At a news conference earlier, Mr. Trump vowed to keep up large-scale strikes.",
     "outlet": "New York Times",
     "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
-    "date": "2027-01-02T13:49+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "The Guardian",
-      "title": "Fate of Iran’s supreme leader remains unclear as Tehran retaliates for US-Israeli attacks – live",
-      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
-     }
-    ],
-    "place": "Israel",
-    "lat": 31.5,
-    "lon": 35
-   },
-   {
-    "title": "Cuba says drones targeted in US strikes were for defensive use",
-    "text": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
-    "date": "2027-01-01T18:18+00:00",
+    "date": "2027-01-02T19:21+00:00",
     "topic": "Conflict",
     "others": [
      {
       "outlet": "CBS News",
-      "title": "Cuba says drones at military site bombed by U.S. were defensive",
-      "url": "https://www.cbsnews.com/news/cuba-says-drones-bombed-military-site-defensive/"
+      "title": "Trump says Iranian Supreme Leader Mojtaba Khamenei is dead",
+      "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Mojtaba Khamenei: Iran’s supreme leader Trump claims ‘killed’ by US, Israel",
+      "url": "https://www.aljazeera.com/news/2027/1/2/mojtaba-khamenei-irans-supreme-leader-trump-claims-killed-by-us-israel?traffic_source=rss"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Trump says Iran’s supreme leader is dead and that US military action will continue – live",
+      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
      }
     ],
-    "place": "Cuba",
-    "lat": 21.6,
-    "lon": -78.9
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "Trump says attacks on Iran will continue until 'total victory'",
+    "text": "Secretary of Defense Pete Hegseth said there will be no negotiation. Administration officials describe the renewed attacks as necessary for preventing potential threats.",
+    "outlet": "NPR",
+    "url": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
+    "date": "2027-01-02T17:47+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "CBS News",
+      "title": "Trump vows to strike Iran until military objectives \"completed\"",
+      "url": "https://www.cbsnews.com/news/trump-iran-strikes-military-objectives/"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Trump says military strikes on Iran will continue until ‘total victory’",
+      "url": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference?traffic_source=rss"
+     }
+    ],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "Gulf States Face Iranian Attacks Despite Urging Trump Against War",
+    "text": "America’s Arab allies spent months urging President Trump not to attack Iran again, only to find themselves bearing the brunt of Iranian retaliatory strikes.",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html",
+    "date": "2027-01-02T19:09+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Iran",
+    "lat": 32.5,
+    "lon": 54.5
+   },
+   {
+    "title": "Iran: Civilians face ‘further death, destruction and suffering’ as war reignites, warns Türk",
+    "text": "Civilians across the Middle East face more death and destruction “on a shocking scale” following renewed US and Israeli strikes on Iran and retaliatory strikes by Tehran, the UN human rights chief warned on Saturday, urging all…",
+    "outlet": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2027/01/1169100",
+    "date": "2027-01-02T12:00+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Iran",
+    "lat": 32.5,
+    "lon": 54.5
    },
    {
     "title": "Avalanches kill at least 72 in remote part of Kashmir",
@@ -109,29 +112,29 @@
     "lon": 79.5
    },
    {
-    "title": "Ukraine and Russia accuse each other of thousands of New Year truce violations",
-    "text": "Ukraine and Russia have accused each other of violating the latest truce thousands of times with drone attacks and shelling.",
-    "outlet": "Sky News",
-    "url": "https://news.sky.com/story/ukraine-and-russia-accuse-each-other-of-thousands-of-new-year-truce-violations-13629101",
-    "date": "2027-01-01T15:20+00:00",
+    "title": "Attacks across Iraq kill at least 42 as US-Israeli war on Iran resumes",
+    "text": "Civilians and security personnel were among the casualties of attacks in 10 provinces, Iraqi army said.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2027/1/2/attacks-across-iraq-kill-at-least-42-as-us-israeli-war-on-iran-resumes?traffic_source=rss",
+    "date": "2027-01-02T18:28+00:00",
     "topic": "Conflict",
     "others": [
      {
-      "outlet": "CBS News",
-      "title": "Ukraine accuses Russia of killing 6 people during New Year truce",
-      "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/"
+      "outlet": "New York Times",
+      "title": "More Than 200 Killed Across Persian Gulf as War With Iran Resumes",
+      "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-persian-gulf-death-toll.html"
      }
     ],
-    "place": "Ukraine",
-    "lat": 49.2,
-    "lon": 31.3
+    "place": "Iraq",
+    "lat": 33,
+    "lon": 43.8
    },
    {
     "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
     "text": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
     "outlet": "BBC News",
     "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-    "date": "2027-01-01T23:38+00:00",
+    "date": "2027-01-02T18:59+00:00",
     "topic": "Conflict",
     "others": [
      {
@@ -145,19 +148,61 @@
     "lon": 35
    },
    {
-    "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
-    "text": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program.",
-    "outlet": "NPR",
-    "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
-    "date": "2027-01-02T03:38+00:00",
+    "title": "Cuba says drones at military site bombed by U.S. were defensive",
+    "text": "A military official who showed journalists around shrapnel-shredded buildings rejected President Trump's claim they housed weapons posing a threat to the U.S.",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/cuba-says-drones-bombed-military-site-defensive/",
+    "date": "2027-01-01T18:18+00:00",
     "topic": "Conflict",
-    "others": [],
+    "others": [
+     {
+      "outlet": "BBC News",
+      "title": "Cuba says drones targeted in US strikes were for defensive use",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
     "place": "Cuba",
     "lat": 21.6,
     "lon": -78.9
    }
   ],
   "briefs": [
+   {
+    "title": "Photos: See the aftermath of U.S.-Israel strikes",
+    "text": "The Israeli military says it targeted Iranian Supreme Leader Mojtaba Khamenei in a strike in his home city of Mashhad.",
+    "outlet": "NPR",
+    "url": "https://www.npr.org/sections/the-picture-show/2027/01/02/nx-s1-6099738/photos-see-the-aftermath-of-u-s-israel-strikes",
+    "date": "2027-01-02T15:07+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "New York Times",
+      "title": "Airstrikes on Iran Target Area Where Mojtaba Khamenei Was Believed to Be",
+      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html"
+     }
+    ],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "Targets of U.S., Israeli and Iranian Strikes Include Nuclear Complexes and Embassies",
+    "text": "After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire, and at least two U.S.",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
+    "date": "2027-01-02T18:26+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "The Guardian",
+      "title": "Tehran retaliates: which countries have been targeted by Iran after US-Israel strikes?",
+      "url": "https://www.theguardian.com/world/2027/jan/02/eight-countries-hit-after-us-israel-strikes-on-iran"
+     }
+    ],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
    {
     "title": "The U.S. and Israel have launched new strikes against Iran",
     "text": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
@@ -172,6 +217,18 @@
       "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-military-says-it-has-launched-a-crushing-response"
      }
     ],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "What to Know About the New U.S.-Israeli Attacks on Iran",
+    "text": "The strikes on Saturday came about 10 months after Israel and the United States began the war. Iran retaliated, attacking countries across the region.",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/2027/01/02/world/europe/iran-war-us-israel-strikes.html",
+    "date": "2027-01-02T18:57+00:00",
+    "topic": "Conflict",
+    "others": [],
     "place": "United States",
     "lat": 39.9,
     "lon": -98.7
@@ -195,11 +252,11 @@
     "lon": -98.7
    },
    {
-    "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
-    "text": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+    "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+    "text": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
     "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
-    "date": "2027-01-02T03:28+00:00",
+    "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+    "date": "2027-01-02T19:14+00:00",
     "topic": "Conflict",
     "others": [],
     "place": "United States",
@@ -207,11 +264,11 @@
     "lon": -98.7
    },
    {
-    "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
-    "text": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant US and Israel attack Iran – latest updates They used to call it the…",
-    "outlet": "The Guardian",
-    "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
-    "date": "2027-01-02T02:24+00:00",
+    "title": "Iranians brace for wider war as US, Israel strike",
+    "text": "Iranians tell DW of a sleepless night and fears of further destruction but also hopes that renewed fighting could finally bring an end to months of uncertainty.",
+    "outlet": "DW",
+    "url": "https://www.dw.com/en/iranians-brace-for-wider-war-as-us-israel-strike/a-80335544?maca=en-rss-en-world-4025-rdf",
+    "date": "2027-01-02T14:03+00:00",
     "topic": "Conflict",
     "others": [],
     "place": "United States",
@@ -219,57 +276,21 @@
     "lon": -98.7
    },
    {
-    "title": "As US, Israel resume strikes on Iran, what happens next?",
-    "text": "Trump says attacks are 'not over by a long shot', while Tehran warns Washington, Israel to face unprecedented strikes.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
-    "date": "2027-01-02T10:00+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "What sites have been targeted by the U.S., Israel and Iran?",
-    "text": "After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire, and at least two U.S.",
+    "title": "In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread",
+    "text": "Iranians woke up to explosions early Saturday, as sites across the country were attacked by the United States and Israel.",
     "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
-    "date": "2027-01-02T13:01+00:00",
+    "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
+    "date": "2027-01-02T18:42+00:00",
     "topic": "Conflict",
     "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "Return to War",
-    "text": "The U.S. and Israel launched a new round of strikes on Iran. Here’s what to know.",
-    "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2027/01/02/briefing/renewed-strikes-on-iran.html",
-    "date": "2027-01-02T13:14+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
-    "text": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
-    "date": "2027-01-02T06:01+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
+    "place": "Iran",
+    "lat": 32.5,
+    "lon": 54.5
    }
   ]
  },
  "costa-rica": {
-  "updated": "2027-01-02T13:53+00:00",
+  "updated": "2027-01-02T19:28+00:00",
   "outlets": [
    "Delfino.cr",
    "El Observador",
@@ -280,72 +301,169 @@
   ],
   "stories": [
    {
-    "title": "Estados Unidos e Israel lanzaron nuevos ataques contra Irán",
-    "text": "Irán cerró su espacio aéreo",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2027/01/01/estados-unidos-e-israel-lanzaron-nuevos-ataques-contra-iran/",
-    "date": "2027-01-02T07:51+00:00",
+    "title": "EE. UU. lanza nuevo ataque contra Irán; Israel intentó matar al líder supremo",
+    "text": "El presidente amenaza con destruir la energía y la infraestructura iraníes si Teherán ataca instalaciones energéticas de la región. Axios informa que Israel intentó matar al líder supremo, Mojtaba Jameneí, cuyo estado se desconoce",
+    "outlet": "Delfino.cr",
+    "url": "https://delfino.cr/2027/01/ee-uu-lanza-nuevo-ataque-contra-iran-israel-intento-matar-al-lider-supremo",
+    "date": "2027-01-02T18:33+00:00",
     "topic": "Conflict",
     "others": [
      {
-      "outlet": "El Observador",
-      "title": "EE.UU. e Israel intensifican la guerra contra Irán tras meses de estancamiento diplomático y Teherán amenaza el suministro petrolero",
-      "url": "https://observador.cr/ee-uu-e-israel-intensifican-la-guerra-contra-iran/"
+      "outlet": "La Nación",
+      "title": "Donald Trump asegura que el líder supremo de Irán, Mojtaba Jamenei, está muerto, mientras Teherán sostiene que sigue vivo",
+      "url": "https://www.nacion.com/el-mundo/donald-trump-asegura-que-el-lider-supremo-de-iran/WY2TF6DQ4NFOTACVMFYLJHF7WY/story/"
      },
      {
-      "outlet": "La Nación",
-      "title": "Estados Unidos e Israel lanzan ataque militar contra Irán",
-      "url": "https://www.nacion.com/el-mundo/estados-unidos-e-israel-lanzan-ataque-militar/LGPYWDRW2RGXJOM7PVIUBA3JTE/story/"
+      "outlet": "El Observador",
+      "title": "Israel confirma que atacó a líder supremo iraní y trata de confirmar si está muerto",
+      "url": "https://observador.cr/israel-confirma-que-ataco-a-lider-supremo-irani-y-trata-de-confirmar-si-esta-muerto/"
      }
     ]
    },
    {
-    "title": "¡Mucho frío y viento en último día del año! Empuje frío #11 ya está sobre el país",
-    "text": "Se esperan lluvias para el litoral Caribe",
-    "outlet": "Monumental",
-    "url": "https://www.monumental.co.cr/2026/12/31/mucho-frio-y-viento-en-ultimo-dia-del-ano-empuje-frio-11-ya-esta-sobre-el-pais/",
-    "date": "2027-01-01T13:23+00:00",
-    "topic": "Climate and nature",
+    "title": "¿Qué es la ‘Madre de todas las bombas lanzada por EEUU en Irán?",
+    "text": "Esta bomba guiada de 9,8 toneladas es el arma convencional con mayor carga explosiva del arsenal estadounidense, según la organización de control GlobalSecurity.org. Su peso es equivalente al de un caza F-16 sin combustible.",
+    "outlet": "Semanario Universidad",
+    "url": "https://semanariouniversidad.com/mundo/que-es-la-madre-de-todas-las-bombas-lanzada-por-eeuu-en-iran/",
+    "date": "2027-01-02T17:19+00:00",
+    "topic": "General",
     "others": [
      {
       "outlet": "La Nación",
-      "title": "Empuje frío intensificará los vientos este viernes 1.° de enero: IMN prevé ráfagas de hasta 90 km/h",
-      "url": "https://www.nacion.com/sucesos/empuje-frio-intensificara-los-vientos-este-viernes/RM7FAP3FQVE5ZGD43DCQHCBRJI/story/"
+      "title": "Estados Unidos confirma el lanzamiento de la ‘madre de todas las bombas’ contra Irán: ¿qué es y qué se sabe de ella?",
+      "url": "https://www.nacion.com/el-mundo/estados-unidos-confirma-el-lanzamiento-de-la-madre/BIACZEKUONC6ZGO7MLPTD5MSCE/story/"
+     },
+     {
+      "outlet": "El Observador",
+      "title": "EE.UU. usó la “madre de todas las bombas” contra Irán",
+      "url": "https://observador.cr/ee-uu-uso-la-madre-de-todas-las-bombas-contra-iran/"
      }
     ]
    },
    {
-    "title": "¿Pedirá el PLN votar Sí o No en eventual referéndum de Crucitas? Esto dicen sus autoridades",
-    "text": "¿Qué les pedirá el Partido Liberación Nacional (PLN) a los costarricenses si llega el momento de votar en referéndum sobre la minería metálica en Crucitas: apoyar o rechazar la iniciativa?",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/politica/pedira-el-pln-votar-si-o-no-en-eventual-referendum/QRXXKJ2AE5DVHDLWGDIUK6KR7M/story/",
-    "date": "2027-01-02T11:00+00:00",
-    "topic": "Climate and nature",
-    "others": [],
-    "place": "Crucitas",
-    "lat": 10.86,
-    "lon": -84.37
-   },
-   {
-    "title": "Paul Rueda: ‘Considero que la sociedad debe reflexionar sobre lo que ha distinguido a Costa Rica: la paz social, la democracia...’",
-    "text": "En un año de fuertes tensiones, el magistrado Paul Rueda asegura que la responsabilidad de una Sala Constitucional es ante la ciudadanía, no ante los aplausos ni las críticas",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/revista-dominical/paul-rueda-considero-que-la-sociedad-debe/PSCV6I2HOREMXCRMRLSKQFZFYA/story/",
-    "date": "2027-01-02T12:56+00:00",
+    "title": "Woman, 25, Killed in New Year’s Shooting in Costa Rica’s Santa Teresa",
+    "text": "A Santa Teresa shooting killed a 25-year-old woman from Malpaís during New Year's celebrations. Judicial agents are investigating who fired.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2027/01/02/santa-teresa-shooting-new-year-woman-killed",
+    "date": "2027-01-02T17:45+00:00",
     "topic": "General",
     "others": []
    },
    {
-    "title": "Costa Rica Ends 2026 With 858 Homicides as Killings Shift to Limón",
-    "text": "Costa Rica ended 2026 with 858 homicides, 12 fewer than 2025, as killings surged by 55 in Limón and fell by nearly 70 in San José, OIJ figures show.",
+    "title": "Toros de Zapote cierran la temporada con dos corridas adicionales y entradas desde ₡5.000",
+    "text": "Las funciones especiales de este sábado y domingo se realizan de 11 a. m. a 1 p. m., con precios diferenciados para las localidades general y de palco.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/toros-de-zapote-cierran-la-temporada-con-dos-corridas-adicionales-y-entradas-desde-5-000/",
+    "date": "2027-01-02T18:06+00:00",
+    "topic": "Economy",
+    "others": []
+   },
+   {
+    "title": "Costa Rica’s January Gas Price Cut May Not Last as Iran Strikes Push Oil Toward $100",
+    "text": "Costa Rica gas prices could drop in January, but new strikes on Iran may push them back up. See the proposed prices and when a spike could hit.",
     "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2027/01/01/costa-rica-858-homicides-2026-limon",
-    "date": "2027-01-01T21:46+00:00",
+    "url": "https://ticotimes.net/2027/01/02/costa-rica-gas-prices-january-2027-iran-strikes",
+    "date": "2027-01-02T15:30+00:00",
+    "topic": "Economy",
+    "others": []
+   },
+   {
+    "title": "Vallejo Draws World No. 1 Zverev as Latin Players Chase Australian Open Seeds",
+    "text": "Four Latin American players are in line for Australian Open 2027 seeds, with Buse just 10 points clear. See who plays next as Vallejo draws Zverev.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2027/01/02/vallejo-zverev-buse-latin-players-australian-open-2027-seeds",
+    "date": "2027-01-02T17:09+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "Un tico, cinco novios más y un millonario: así es la relación de Tristan Schukraft que impacta en redes",
+    "text": "Un empresario millonario, seis novios latinoamericanos, viajes en avión privado y una relación sentimental organizada de una manera poco convencional.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/un-tico-cinco-novios-mas-y-un-millonario-asi-es-la-relacion-de-tristan-schukraft-que-causa-sensacion-en-redes/",
+    "date": "2027-01-02T17:00+00:00",
+    "topic": "Economy",
+    "others": []
+   },
+   {
+    "title": "Parts of Costa Rica Could Hit 44°C in One of the Worst Dry Seasons on Record",
+    "text": "The Costa Rica dry season could be one of the worst on record, with up to 44°C in Guanacaste. See where it will be hottest and when El Niño should fade.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2027/01/02/costa-rica-dry-season-2027-44c-el-nino",
+    "date": "2027-01-02T16:45+00:00",
+    "topic": "General",
+    "others": [],
+    "place": "Guanacaste",
+    "lat": 10.5,
+    "lon": -85.4
+   }
+  ],
+  "briefs": [
+   {
+    "title": "Irán anuncia 161 muertos por bombardeos de Israel y EE. UU.; 27 muertes en una fábrica de automóviles",
+    "text": "El jefe de la Organización Nacional de Gestión de Emergencias, Jafar Miadfar, afirmó que \"765 personas resultaron heridas y 161 murieron durante los recientes bombardeos\".",
+    "outlet": "Semanario Universidad",
+    "url": "https://semanariouniversidad.com/mundo/iran-anuncia-161-muertos-por-bombardeos-de-israel-y-ee-uu-27-muertes-en-una-fabrica-de-automoviles/",
+    "date": "2027-01-02T14:54+00:00",
+    "topic": "Economy",
+    "others": [
+     {
+      "outlet": "La Nación",
+      "title": "Irán reporta 27 muertos tras ataques de Estados Unidos e Israel contra fábrica de automóviles",
+      "url": "https://www.nacion.com/el-mundo/iran-reporta-27-muertos-tras-ataques-de-estados/AF7HEKRP5RCGDOEC45G5U4BLIM/story/"
+     }
+    ]
+   },
+   {
+    "title": "Shakira en Costa Rica: aún quedan entradas para ambos conciertos y abren convocatoria para emprendimientos",
+    "text": "En La Villa pequeñas empresas y emprendimientos nacionales podrán exhibir sus marcas. Habrá dos modalidades de participación.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/shakira-en-costa-rica-aun-quedan-entradas-para-ambos-conciertos-y-abren-convocatoria-para-emprendimientos/",
+    "date": "2027-01-02T16:30+00:00",
+    "topic": "Economy",
+    "others": []
+   },
+   {
+    "title": "Empuje frío N.° 11 mantendrá fuertes vientos y lluvias este sábado 2 de enero en Costa Rica",
+    "text": "Conozca las condiciones del tiempo previstas por el IMN para este sábado 2 de enero y cuándo comenzará a disminuir la influencia del empuje frío N.° 11 en Costa Rica.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/sucesos/empuje-frio-n-11-mantendra-fuertes-vientos-y/T3I3ABCVAFHQFIS332M7QBUZHQ/story/",
+    "date": "2027-01-02T16:29+00:00",
+    "topic": "Climate and nature",
+    "others": []
+   },
+   {
+    "title": "Bomberos rescata cachorros atrapados en incendio en veterinaria",
+    "text": "Los animales rescatados fueron entregados a oficiales de la Policía Municipal de Escazú",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/sucesos/bomberos-rescata-cachorros-atrapados-en-incendio/D4AG7OQEURH7NPUHJBV3T5CJXA/story/",
+    "date": "2027-01-02T16:37+00:00",
     "topic": "Crime and justice",
     "others": [],
-    "place": "Limón",
-    "lat": 9.99,
-    "lon": -83.04
+    "place": "Escazú",
+    "lat": 9.92,
+    "lon": -84.14
+   },
+   {
+    "title": "Driving Back From the Beach Sunday? Route 27 Gives You Every Lane From 2 to 6 p.m.",
+    "text": "Costa Rica's Route 27 reversible lane gives drivers returning from the Pacific every lane 2-6 p.m. Sunday. Lanes to Caldera close 1-7 p.m.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2027/01/02/route-27-reversible-lane-sunday-january-3-2027",
+    "date": "2027-01-02T13:38+00:00",
+    "topic": "General",
+    "others": [],
+    "place": "Caldera",
+    "lat": 9.91,
+    "lon": -84.72
+   },
+   {
+    "title": "EE.UU. e Israel intensifican la guerra contra Irán tras meses de estancamiento diplomático y Teherán amenaza el suministro petrolero",
+    "text": "(Teherán, Irán) Estados Unidos e Israel lanzaron el sábado una nueva serie de bombardeos contra Irán, que respondió con ataques, en una reanudación del conflicto en Oriente Medio iniciado hace casi un año.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/ee-uu-e-israel-intensifican-la-guerra-contra-iran/",
+    "date": "2027-01-02T07:51+00:00",
+    "topic": "Conflict",
+    "others": []
    },
    {
     "title": "Si usted es hombre, vive en Limón y tiene entre 18 y 30 años… tiene alta probabilidad de morir asesinado, según director interino del OIJ",
@@ -360,108 +478,16 @@
     "lon": -83.04
    },
    {
-    "title": "JPS decidió devolver el Mercedes Benz donado por el emir de Catar porque podría generar más gastos que beneficios",
-    "text": "Junta aseguró que su rifa o remate implicaría posibles pérdidas económicas",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/jps-decidio-devolver-el-mercedes-benz-donado-por-el-emir-de-catar-porque-podria-generar-mas-gastos-que-beneficios/",
-    "date": "2027-01-02T08:09+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Conozca el salario del alcalde de su cantón",
-    "text": "Consulte los salarios de los alcaldes y vicealcaldes para el 2027.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/el-pais/conozca-el-salario-del-alcalde-de-su-canton/OGUZ5DEN5NFWHKCOQKLBPRLV4E/story/",
-    "date": "2027-01-02T08:00+00:00",
-    "topic": "Economy",
-    "others": []
-   }
-  ],
-  "briefs": [
-   {
-    "title": "Sinac pidió a Sala Constitucional dos años más para cumplir sentencia sobre lío con aguas en Parque Corcovado, pero el mismo día subió un 63% el aforo turístico",
-    "text": "En carta de setiembre, Minae alegó limitaciones en planta de aguas residuales y dijo que dejaría el tope en 225 visitantes al día. Horas después, el aforo subió a 366 personas.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/el-pais/sinac-pidio-a-sala-constitucional-dos-anos-mas/G43R6EORFVFWVC7CR3D57N2PRI/story/",
-    "date": "2027-01-02T09:16+00:00",
-    "topic": "General",
-    "others": [],
-    "place": "Corcovado",
-    "lat": 8.54,
-    "lon": -83.57
-   },
-   {
-    "title": "Israel confirma que atacó a líder supremo iraní y trata de confirmar si está muerto",
-    "text": "(Jerusalén) Israel confirmó este sábado que había intentado matar al líder supremo iraní, Mojtaba Jamenei, en los bombardeos lanzados conjuntamente con Estados Unidos contra Irán, y que está intentando verificar si ha muerto.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/israel-confirma-que-ataco-a-lider-supremo-irani-y-trata-de-confirmar-si-esta-muerto/",
-    "date": "2027-01-02T11:52+00:00",
-    "topic": "Politics",
-    "others": [
-     {
-      "outlet": "Delfino.cr",
-      "title": "EE. UU. lanza nuevo ataque contra Irán; Israel intentó matar al líder supremo",
-      "url": "https://delfino.cr/2027/01/ee-uu-lanza-nuevo-ataque-contra-iran-israel-intento-matar-al-lider-supremo"
-     }
-    ]
-   },
-   {
-    "title": "Rare Video Captures Mother and Baby Anteater in Costa Rica’s Corcovado",
-    "text": "A silky anteater and its baby were filmed in Costa Rica's Corcovado National Park. Watch the rare video and see why this tiny mammal is so hard to spot.",
+    "title": "Costa Rica Ends 2026 With 858 Homicides as Killings Shift to Limón",
+    "text": "Costa Rica ended 2026 with 858 homicides, 12 fewer than 2025, as killings surged by 55 in Limón and fell by nearly 70 in San José, OIJ figures show.",
     "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2027/01/01/silky-anteater-baby-video-corcovado-costa-rica",
-    "date": "2027-01-01T23:30+00:00",
-    "topic": "General",
-    "others": [],
-    "place": "Corcovado",
-    "lat": 8.54,
-    "lon": -83.57
-   },
-   {
-    "title": "Río atmosférico golpea California con tornados y lluvias extremas: ¿puede un fenómeno similar afectar a Costa Rica?",
-    "text": "La geografía costarricense también favorece episodios de lluvias extraordinarias asociados al transporte de humedad.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/rio-atmosferico-golpea-california-con-tornados-y-lluvias-extremas-puede-un-fenomeno-similar-afectar-a-costa-rica/",
-    "date": "2027-01-02T06:03+00:00",
-    "topic": "Climate and nature",
-    "others": []
-   },
-   {
-    "title": "Video | Angustia a bordo: pasajero graba aterrizaje de emergencia de avión de JetBlue con 141 personas en Florida",
-    "text": "La aeronave procedente de Cartagena, Colombia, aterrizó sin desplegar su tren delantero. Cinco pasajeros fueron trasladados a un hospital.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/video-angustia-a-bordo-pasajero-graba-aterrizaje-de-emergencia-de-avion-de-jetblue-con-141-personas-en-florida/",
-    "date": "2027-01-02T02:53+00:00",
-    "topic": "Health",
-    "others": []
-   },
-   {
-    "title": "Handling Wildlife for a Photo in Costa Rica Could Be a Crime, Prosecutors Warn",
-    "text": "Costa Rica wildlife selfies can harm animals and, in some cases, break the law. See what prosecutors want you to avoid and where to report abuse.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2027/01/01/costa-rica-wildlife-selfies-warning",
-    "date": "2027-01-01T19:39+00:00",
-    "topic": "Conflict",
-    "others": []
-   },
-   {
-    "title": "Bombardeo militar contra grupo narco deja 29 muertos en Colombia",
-    "text": "Presidente colombiano informó de ofensiva contra Autodefensas Conquistadoras de la Sierra Nevada en el departamento caribeño de La Guajira",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/el-mundo/bombardeo-militar-contra-grupo-narco-deja-29/FDN775B7SBAVHF4BXHVJCP4FVI/story/",
-    "date": "2027-01-01T19:06+00:00",
+    "url": "https://ticotimes.net/2027/01/01/costa-rica-858-homicides-2026-limon",
+    "date": "2027-01-01T21:46+00:00",
     "topic": "Crime and justice",
-    "others": []
-   },
-   {
-    "title": "BBC Mundo en San Vicente, una de las localidades de Ecuador más golpeadas por El Niño, con muertos y destrozos",
-    "text": "A escala nacional, la emergencia suma ya 108 muertos y más de 188 mil personas damnificadas. El Niño ya entró en su fase madura.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/bbc-mundo-en-san-vicente-una-de-las-localidades-de-ecuador-mas-golpeadas-por-el-nino-con-muertos-y-destrozos/",
-    "date": "2027-01-01T19:00+00:00",
-    "topic": "General",
-    "others": []
+    "others": [],
+    "place": "Limón",
+    "lat": 9.99,
+    "lon": -83.04
    }
   ]
  }
