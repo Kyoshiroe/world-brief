@@ -1,6 +1,6 @@
 {
  "world": {
-  "updated": "2027-01-02T06:16+00:00",
+  "updated": "2027-01-02T13:53+00:00",
   "outlets": [
    "Al Jazeera",
    "BBC News",
@@ -14,50 +14,17 @@
   ],
   "stories": [
    {
-    "title": "Ukraine and Russia accuse each other of thousands of New Year truce violations",
-    "text": "Ukraine and Russia have accused each other of violating the latest truce thousands of times with drone attacks and shelling.",
-    "outlet": "Sky News",
-    "url": "https://news.sky.com/story/ukraine-and-russia-accuse-each-other-of-thousands-of-new-year-truce-violations-13629101",
-    "date": "2027-01-01T23:37+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "Al Jazeera",
-      "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
-      "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
-     },
-     {
-      "outlet": "CBS News",
-      "title": "Ukraine accuses Russia of killing 6 people during New Year truce",
-      "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/"
-     },
-     {
-      "outlet": "BBC News",
-      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "place": "Ukraine",
-    "lat": 49.2,
-    "lon": 31.3
-   },
-   {
-    "title": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
-    "text": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
+    "title": "U.S., Israel resume major attacks on Iran after 10 months of war",
+    "text": "President Trump says declassified intelligence will show he \"had an absolute duty to act,\" as U.S. and Israeli strikes hit Tehran and Iran's holy city of Mashhad.",
     "outlet": "CBS News",
     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
-    "date": "2027-01-02T05:41+00:00",
+    "date": "2027-01-02T13:43+00:00",
     "topic": "Conflict",
     "others": [
      {
-      "outlet": "Al Jazeera",
-      "title": "Iran war live: Trump’s US, Israel launch attacks on Iran; IRGC hits back",
-      "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss"
-     },
-     {
       "outlet": "The Guardian",
-      "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
-      "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump"
+      "title": "White House intelligence release offers little to back Trump justification for Iran attack",
+      "url": "https://www.theguardian.com/us-news/2027/jan/02/white-house-intelligence-release-trump-attack-iran"
      }
     ],
     "place": "United States",
@@ -65,32 +32,17 @@
     "lon": -98.7
    },
    {
-    "title": "US raises tariffs on Canadian vehicles, auto parts",
-    "text": "Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement.",
-    "outlet": "DW",
-    "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-world-4025-rdf",
-    "date": "2027-01-01T21:28+00:00",
-    "topic": "Economy",
+    "title": "Trump to hold news conference on renewed attacks on Iran",
+    "text": "President Trump says he had a \"duty to act\" after the U.S. and Israel launched a wave of strikes that put the region on high alert and drew criticism from incoming Democratic leadership in Congress.",
+    "outlet": "NPR",
+    "url": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
+    "date": "2027-01-02T13:06+00:00",
+    "topic": "Conflict",
     "others": [
      {
-      "outlet": "Sky News",
-      "title": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
-      "url": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038"
-     },
-     {
-      "outlet": "New York Times",
-      "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
-      "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html"
-     },
-     {
-      "outlet": "BBC News",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
-     },
-     {
       "outlet": "The Guardian",
-      "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-      "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+      "title": "Why Trump’s renewed attack on Iran’s leadership is a huge gamble",
+      "url": "https://www.theguardian.com/world/2027/jan/02/trump-renewed-attack-iran-top-brass-huge-gamble"
      }
     ],
     "place": "United States",
@@ -98,43 +50,25 @@
     "lon": -98.7
    },
    {
-    "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
-    "text": "The US said it dropped the GBU-43 Massive Ordnance Air Blast munition - considered to be the military’s most powerful non-nuclear bomb - on an island in the strait of Hormuz US and Israel launch airstrikes against Iran as Trump…",
-    "outlet": "The Guardian",
-    "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-    "date": "2027-01-02T05:56+00:00",
+    "title": "Live Updates: Israel Believes Strikes Killed Iran’s Supreme Leader, Israeli Officials Say",
+    "text": "Three Israeli defense officials said that Israel assessed that the supreme leader, Ayatollah Mojtaba Khamenei, was assassinated in U.S.-Israeli strikes.",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
+    "date": "2027-01-02T13:49+00:00",
     "topic": "Conflict",
     "others": [
      {
-      "outlet": "New York Times",
-      "title": "Airstrikes on Iran Target Area Where Mojtaba Khamenei Was Believed to Be",
-      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html"
+      "outlet": "The Guardian",
+      "title": "Fate of Iran’s supreme leader remains unclear as Tehran retaliates for US-Israeli attacks – live",
+      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
      }
     ],
-    "place": "Iran",
-    "lat": 32.5,
-    "lon": 54.5
+    "place": "Israel",
+    "lat": 31.5,
+    "lon": 35
    },
    {
-    "title": "Iran fires missiles after new joint US-Israeli attack",
-    "text": "US President Donald Trump says 'the long wait is over' as explosions are heard in Iran, Jerusalem and Tel Aviv.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
-    "date": "2027-01-02T00:34+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "New York Times",
-      "title": "Tel Aviv, Jerusalem and other Israeli cities are under fire from Iranian missiles.",
-      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles"
-     }
-    ],
-    "place": "Iran",
-    "lat": 32.5,
-    "lon": 54.5
-   },
-   {
-    "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+    "title": "Cuba says drones targeted in US strikes were for defensive use",
     "text": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
     "outlet": "BBC News",
     "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
@@ -150,6 +84,47 @@
     "place": "Cuba",
     "lat": 21.6,
     "lon": -78.9
+   },
+   {
+    "title": "Avalanches kill at least 72 in remote part of Kashmir",
+    "text": "At least 72 people have died after a series of avalanches in a remote part of Indian-controlled Kashmir, officials have said.",
+    "outlet": "Sky News",
+    "url": "https://news.sky.com/story/at-least-72-people-die-in-avalanches-in-remote-part-of-kashmir-officials-say-13629319",
+    "date": "2027-01-02T10:15+00:00",
+    "topic": "General",
+    "others": [
+     {
+      "outlet": "NPR",
+      "title": "Avalanches kill dozens in the Indian Himalayas",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+      "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir"
+     }
+    ],
+    "place": "India",
+    "lat": 22.8,
+    "lon": 79.5
+   },
+   {
+    "title": "Ukraine and Russia accuse each other of thousands of New Year truce violations",
+    "text": "Ukraine and Russia have accused each other of violating the latest truce thousands of times with drone attacks and shelling.",
+    "outlet": "Sky News",
+    "url": "https://news.sky.com/story/ukraine-and-russia-accuse-each-other-of-thousands-of-new-year-truce-violations-13629101",
+    "date": "2027-01-01T15:20+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "CBS News",
+      "title": "Ukraine accuses Russia of killing 6 people during New Year truce",
+      "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/"
+     }
+    ],
+    "place": "Ukraine",
+    "lat": 49.2,
+    "lon": 31.3
    },
    {
     "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
@@ -202,11 +177,29 @@
     "lon": -98.7
    },
    {
-    "title": "US and Israel attack Iran again: What we know so far",
-    "text": "Israel reportedly tried to kill Iran's supreme leader as Tehran fires missiles and Gulf states brace for attacks.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
-    "date": "2027-01-02T04:35+00:00",
+    "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+    "text": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+    "date": "2027-01-02T01:47+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "BBC News",
+      "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+      "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+    "text": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+    "date": "2027-01-02T03:28+00:00",
     "topic": "Conflict",
     "others": [],
     "place": "United States",
@@ -215,7 +208,7 @@
    },
    {
     "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
-    "text": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant Middle East crisis – latest updates They used to call it the madman…",
+    "text": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant US and Israel attack Iran – latest updates They used to call it the…",
     "outlet": "The Guardian",
     "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
     "date": "2027-01-02T02:24+00:00",
@@ -226,11 +219,11 @@
     "lon": -98.7
    },
    {
-    "title": "U.S. releases report on Iran's \"efforts to target US officials\"",
-    "text": "The Trump administration released an intelligence analysis that alleged Iran is \"expanding its efforts to target US officials, military sites, and US and allied interests globally.\" It doesn't allege any specific future plot…",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/",
-    "date": "2027-01-02T05:52+00:00",
+    "title": "As US, Israel resume strikes on Iran, what happens next?",
+    "text": "Trump says attacks are 'not over by a long shot', while Tehran warns Washington, Israel to face unprecedented strikes.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
+    "date": "2027-01-02T10:00+00:00",
     "topic": "Conflict",
     "others": [],
     "place": "United States",
@@ -238,23 +231,11 @@
     "lon": -98.7
    },
    {
-    "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
-    "text": "Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’ Middle East crisis – latest updates Reaction to a new round of US-Israel joint strikes on Iran poured in from US lawmakers on both sides of…",
-    "outlet": "The Guardian",
-    "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
-    "date": "2027-01-02T00:30+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "Congressional Democrats Vow to Curb Trump’s Use of Military Force",
-    "text": "“The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in,” Senator Chuck Schumer said in a statement.",
+    "title": "What sites have been targeted by the U.S., Israel and Iran?",
+    "text": "After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire, and at least two U.S.",
     "outlet": "New York Times",
-    "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html",
-    "date": "2027-01-02T03:37+00:00",
+    "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
+    "date": "2027-01-02T13:01+00:00",
     "topic": "Conflict",
     "others": [],
     "place": "United States",
@@ -262,11 +243,11 @@
     "lon": -98.7
    },
    {
-    "title": "US intelligence did not believe there was imminent threat from Cuban drones before airstrike",
-    "text": "US Intelligence agencies stopped short of warning of an imminent threat from Cuban drones before the Havana airstrike, a letter to Congress has said.",
-    "outlet": "Sky News",
-    "url": "https://news.sky.com/story/us-intelligence-did-not-believe-there-was-imminent-threat-from-cuban-drones-before-havana-airstrike-13629086",
-    "date": "2027-01-01T14:15+00:00",
+    "title": "Return to War",
+    "text": "The U.S. and Israel launched a new round of strikes on Iran. Here’s what to know.",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/2027/01/02/briefing/renewed-strikes-on-iran.html",
+    "date": "2027-01-02T13:14+00:00",
     "topic": "Conflict",
     "others": [],
     "place": "United States",
@@ -274,11 +255,11 @@
     "lon": -98.7
    },
    {
-    "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
-    "text": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
-    "outlet": "NPR",
-    "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
-    "date": "2027-01-01T12:23+00:00",
+    "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+    "text": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+    "date": "2027-01-02T06:01+00:00",
     "topic": "Conflict",
     "others": [],
     "place": "United States",
@@ -288,7 +269,7 @@
   ]
  },
  "costa-rica": {
-  "updated": "2027-01-02T06:16+00:00",
+  "updated": "2027-01-02T13:53+00:00",
   "outlets": [
    "Delfino.cr",
    "El Observador",
@@ -299,22 +280,22 @@
   ],
   "stories": [
    {
-    "title": "Ataque conjunto de EE. UU. e Israel contra Irán en vivo: Bombardeo alcanzó el sitio nuclear de Fordo; descartan contaminación radiológica",
-    "text": "Los ejércitos de Estados Unidos e Israel lanzaron la mañana del sábado 2 de enero un ataque conjunto contra Irán, en donde se registraron múltiples explosiones en las principales ciudades. Siga en vivo la cobertura.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/el-mundo/ataque-conjunto-de-ee-uu-e-israel-contra-iran-en/7LXDF24CP5F6NAPNR4ZMS7VW2M/story/",
-    "date": "2027-01-02T05:21+00:00",
-    "topic": "Climate and nature",
+    "title": "Estados Unidos e Israel lanzaron nuevos ataques contra Irán",
+    "text": "Irán cerró su espacio aéreo",
+    "outlet": "Monumental",
+    "url": "https://www.monumental.co.cr/2027/01/01/estados-unidos-e-israel-lanzaron-nuevos-ataques-contra-iran/",
+    "date": "2027-01-02T07:51+00:00",
+    "topic": "Conflict",
     "others": [
      {
-      "outlet": "Monumental",
-      "title": "Estados Unidos e Israel lanzaron nuevos ataques contra Irán",
-      "url": "https://www.monumental.co.cr/2027/01/01/estados-unidos-e-israel-lanzaron-nuevos-ataques-contra-iran/"
+      "outlet": "El Observador",
+      "title": "EE.UU. e Israel intensifican la guerra contra Irán tras meses de estancamiento diplomático y Teherán amenaza el suministro petrolero",
+      "url": "https://observador.cr/ee-uu-e-israel-intensifican-la-guerra-contra-iran/"
      },
      {
-      "outlet": "El Observador",
-      "title": "Estados Unidos e Israel reanudan los bombardeos contra Irán, que advierte de una crisis económica mundial",
-      "url": "https://observador.cr/estados-unidos-e-israel-reanudan-los-bombardeos-contra-iran-que-advierte-de-una-crisis-economica-mundial/"
+      "outlet": "La Nación",
+      "title": "Estados Unidos e Israel lanzan ataque militar contra Irán",
+      "url": "https://www.nacion.com/el-mundo/estados-unidos-e-israel-lanzan-ataque-militar/LGPYWDRW2RGXJOM7PVIUBA3JTE/story/"
      }
     ]
    },
@@ -334,16 +315,25 @@
     ]
    },
    {
-    "title": "Si usted es hombre, vive en Limón y tiene entre 18 y 30 años… tiene alta probabilidad de morir asesinado, según director interino del OIJ",
-    "text": "La provincia registra una tasa de 47,4 homicidios por cada 100.000 habitantes, casi cuatro veces la del resto del país, que se ubica en 12,8.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/si-usted-es-hombre-vive-en-limon-y-tiene-entre-18-y-30-anos-tiene-alta-probabilidad-de-morir-asesinado-segun-director-interino-del-oij/",
-    "date": "2027-01-02T06:02+00:00",
-    "topic": "Crime and justice",
+    "title": "¿Pedirá el PLN votar Sí o No en eventual referéndum de Crucitas? Esto dicen sus autoridades",
+    "text": "¿Qué les pedirá el Partido Liberación Nacional (PLN) a los costarricenses si llega el momento de votar en referéndum sobre la minería metálica en Crucitas: apoyar o rechazar la iniciativa?",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/politica/pedira-el-pln-votar-si-o-no-en-eventual-referendum/QRXXKJ2AE5DVHDLWGDIUK6KR7M/story/",
+    "date": "2027-01-02T11:00+00:00",
+    "topic": "Climate and nature",
     "others": [],
-    "place": "Limón",
-    "lat": 9.99,
-    "lon": -83.04
+    "place": "Crucitas",
+    "lat": 10.86,
+    "lon": -84.37
+   },
+   {
+    "title": "Paul Rueda: ‘Considero que la sociedad debe reflexionar sobre lo que ha distinguido a Costa Rica: la paz social, la democracia...’",
+    "text": "En un año de fuertes tensiones, el magistrado Paul Rueda asegura que la responsabilidad de una Sala Constitucional es ante la ciudadanía, no ante los aplausos ni las críticas",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/revista-dominical/paul-rueda-considero-que-la-sociedad-debe/PSCV6I2HOREMXCRMRLSKQFZFYA/story/",
+    "date": "2027-01-02T12:56+00:00",
+    "topic": "General",
+    "others": []
    },
    {
     "title": "Costa Rica Ends 2026 With 858 Homicides as Killings Shift to Limón",
@@ -356,6 +346,77 @@
     "place": "Limón",
     "lat": 9.99,
     "lon": -83.04
+   },
+   {
+    "title": "Si usted es hombre, vive en Limón y tiene entre 18 y 30 años… tiene alta probabilidad de morir asesinado, según director interino del OIJ",
+    "text": "La provincia registra una tasa de 47,4 homicidios por cada 100.000 habitantes, casi cuatro veces la del resto del país, que se ubica en 12,8.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/si-usted-es-hombre-vive-en-limon-y-tiene-entre-18-y-30-anos-tiene-alta-probabilidad-de-morir-asesinado-segun-director-interino-del-oij/",
+    "date": "2027-01-02T06:02+00:00",
+    "topic": "Crime and justice",
+    "others": [],
+    "place": "Limón",
+    "lat": 9.99,
+    "lon": -83.04
+   },
+   {
+    "title": "JPS decidió devolver el Mercedes Benz donado por el emir de Catar porque podría generar más gastos que beneficios",
+    "text": "Junta aseguró que su rifa o remate implicaría posibles pérdidas económicas",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/jps-decidio-devolver-el-mercedes-benz-donado-por-el-emir-de-catar-porque-podria-generar-mas-gastos-que-beneficios/",
+    "date": "2027-01-02T08:09+00:00",
+    "topic": "General",
+    "others": []
+   },
+   {
+    "title": "Conozca el salario del alcalde de su cantón",
+    "text": "Consulte los salarios de los alcaldes y vicealcaldes para el 2027.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/el-pais/conozca-el-salario-del-alcalde-de-su-canton/OGUZ5DEN5NFWHKCOQKLBPRLV4E/story/",
+    "date": "2027-01-02T08:00+00:00",
+    "topic": "Economy",
+    "others": []
+   }
+  ],
+  "briefs": [
+   {
+    "title": "Sinac pidió a Sala Constitucional dos años más para cumplir sentencia sobre lío con aguas en Parque Corcovado, pero el mismo día subió un 63% el aforo turístico",
+    "text": "En carta de setiembre, Minae alegó limitaciones en planta de aguas residuales y dijo que dejaría el tope en 225 visitantes al día. Horas después, el aforo subió a 366 personas.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/el-pais/sinac-pidio-a-sala-constitucional-dos-anos-mas/G43R6EORFVFWVC7CR3D57N2PRI/story/",
+    "date": "2027-01-02T09:16+00:00",
+    "topic": "General",
+    "others": [],
+    "place": "Corcovado",
+    "lat": 8.54,
+    "lon": -83.57
+   },
+   {
+    "title": "Israel confirma que atacó a líder supremo iraní y trata de confirmar si está muerto",
+    "text": "(Jerusalén) Israel confirmó este sábado que había intentado matar al líder supremo iraní, Mojtaba Jamenei, en los bombardeos lanzados conjuntamente con Estados Unidos contra Irán, y que está intentando verificar si ha muerto.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/israel-confirma-que-ataco-a-lider-supremo-irani-y-trata-de-confirmar-si-esta-muerto/",
+    "date": "2027-01-02T11:52+00:00",
+    "topic": "Politics",
+    "others": [
+     {
+      "outlet": "Delfino.cr",
+      "title": "EE. UU. lanza nuevo ataque contra Irán; Israel intentó matar al líder supremo",
+      "url": "https://delfino.cr/2027/01/ee-uu-lanza-nuevo-ataque-contra-iran-israel-intento-matar-al-lider-supremo"
+     }
+    ]
+   },
+   {
+    "title": "Rare Video Captures Mother and Baby Anteater in Costa Rica’s Corcovado",
+    "text": "A silky anteater and its baby were filmed in Costa Rica's Corcovado National Park. Watch the rare video and see why this tiny mammal is so hard to spot.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2027/01/01/silky-anteater-baby-video-corcovado-costa-rica",
+    "date": "2027-01-01T23:30+00:00",
+    "topic": "General",
+    "others": [],
+    "place": "Corcovado",
+    "lat": 8.54,
+    "lon": -83.57
    },
    {
     "title": "Río atmosférico golpea California con tornados y lluvias extremas: ¿puede un fenómeno similar afectar a Costa Rica?",
@@ -376,41 +437,6 @@
     "others": []
    },
    {
-    "title": "Rare Video Captures Mother and Baby Anteater in Costa Rica’s Corcovado",
-    "text": "A silky anteater and its baby were filmed in Costa Rica's Corcovado National Park. Watch the rare video and see why this tiny mammal is so hard to spot.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2027/01/01/silky-anteater-baby-video-corcovado-costa-rica",
-    "date": "2027-01-01T23:30+00:00",
-    "topic": "General",
-    "others": [],
-    "place": "Corcovado",
-    "lat": 8.54,
-    "lon": -83.57
-   },
-   {
-    "title": "BBC Mundo en San Vicente, una de las localidades de Ecuador más golpeadas por El Niño, con muertos y destrozos",
-    "text": "A escala nacional, la emergencia suma ya 108 muertos y más de 188 mil personas damnificadas. El Niño ya entró en su fase madura.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/bbc-mundo-en-san-vicente-una-de-las-localidades-de-ecuador-mas-golpeadas-por-el-nino-con-muertos-y-destrozos/",
-    "date": "2027-01-01T19:00+00:00",
-    "topic": "General",
-    "others": []
-   }
-  ],
-  "briefs": [
-   {
-    "title": "Fiscalía lleva a juicio a Jonathan Pérez alias ‘Tan’, el hombre que fue detenido junto a Diablo",
-    "text": "Un grupo de 24 personas, incluido Jonathan Pérez Méndez, alias Tan, será sometido a juicio ante el Tribunal Penal de Limón desde el 4 de enero hasta el 2 de julio del 2027.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/sucesos/fiscalia-lleva-a-juicio-a-jonathan-perez-alias-tan/LI6LE537O5AQLLAD2AHZKIHK3Y/story/",
-    "date": "2027-01-01T21:30+00:00",
-    "topic": "Crime and justice",
-    "others": [],
-    "place": "Limón",
-    "lat": 9.99,
-    "lon": -83.04
-   },
-   {
     "title": "Handling Wildlife for a Photo in Costa Rica Could Be a Crime, Prosecutors Warn",
     "text": "Costa Rica wildlife selfies can harm animals and, in some cases, break the law. See what prosecutors want you to avoid and where to report abuse.",
     "outlet": "The Tico Times",
@@ -418,39 +444,6 @@
     "date": "2027-01-01T19:39+00:00",
     "topic": "Conflict",
     "others": []
-   },
-   {
-    "title": "Video | Tornado con vientos de 129 km/h vuelca casa rodante con un hombre dentro en el condado de Los Ángeles",
-    "text": "El fenómeno se produjo el 31 de diciembre en Altadena, una comunidad devastada por los incendios forestales de 2025.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/video-tornado-con-vientos-de-129-km-h-vuelca-casa-rodante-con-un-hombre-dentro-en-el-condado-de-los-angeles/",
-    "date": "2027-01-01T22:53+00:00",
-    "topic": "Climate and nature",
-    "others": []
-   },
-   {
-    "title": "Contraloría pide anular tres beneficios de la convención colectiva de la Municipalidad de Desamparados, por considerarlos irrazonables",
-    "text": "La Contraloría General de la República (CGR) pidió a la Sala Constitucional anular tres beneficios de la Convención Colectiva de Trabajo de la Municipalidad de Desamparados, por considerarlos irrazonables.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/el-pais/contraloria-pide-anular-tres-beneficios-de-la/V354Y76RIFHA3KRCJJDTCYXY4M/story/",
-    "date": "2027-01-01T22:11+00:00",
-    "topic": "General",
-    "others": [],
-    "place": "Desamparados",
-    "lat": 9.9,
-    "lon": -84.06
-   },
-   {
-    "title": "Caso ‘agencia de sicarios’: Tribunal de Hatillo se apresta a dictar sentencia contra 9 acusados de asesinar a cuatro personas en un lapso de dos meses",
-    "text": "El Tribunal Penal de Hatillo dictará sentencia el lunes 4 de enero, a las 10 a. m., en el Primer Circuito Judicial de San José, en el juicio de nueve personas acusadas de cuatro haber cometido cuatro delitos de homicidio…",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/sucesos/caso-agencia-de-sicarios-tribunal-de-hatillo-se/JZJP7MLCRNEYRFRINHUPZ5M72E/story/",
-    "date": "2027-01-01T20:05+00:00",
-    "topic": "Crime and justice",
-    "others": [],
-    "place": "San José",
-    "lat": 9.93,
-    "lon": -84.08
    },
    {
     "title": "Bombardeo militar contra grupo narco deja 29 muertos en Colombia",
@@ -462,20 +455,11 @@
     "others": []
    },
    {
-    "title": "El Salvador Draws More Tourists Than Costa Rica in First Nine Months of 2026",
-    "text": "El Salvador had more tourists from January to September 2026, then Costa Rica. See the latest UN Tourism and national figures.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2027/01/01/el-salvador-leads-costa-rica-tourists-2026",
-    "date": "2027-01-01T17:26+00:00",
-    "topic": "Economy",
-    "others": []
-   },
-   {
-    "title": "La historia de 1.500 millones de personas: cómo es el museo más grande del mundo que inaugura India",
-    "text": "Este emblemático lugar de 175.000 m² será más grande que el Museo de Arte Moderno de Nueva York y el Louvre juntos.",
+    "title": "BBC Mundo en San Vicente, una de las localidades de Ecuador más golpeadas por El Niño, con muertos y destrozos",
+    "text": "A escala nacional, la emergencia suma ya 108 muertos y más de 188 mil personas damnificadas. El Niño ya entró en su fase madura.",
     "outlet": "El Observador",
-    "url": "https://observador.cr/la-historia-de-1-500-millones-de-personas-como-es-el-museo-mas-grande-del-mundo-que-inaugura-india/",
-    "date": "2027-01-01T21:30+00:00",
+    "url": "https://observador.cr/bbc-mundo-en-san-vicente-una-de-las-localidades-de-ecuador-mas-golpeadas-por-el-nino-con-muertos-y-destrozos/",
+    "date": "2027-01-01T19:00+00:00",
     "topic": "General",
     "others": []
    }
