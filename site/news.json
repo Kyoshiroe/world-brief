@@ -1,6 +1,6 @@
 {
  "world": {
-  "updated": "2027-01-01T23:38+00:00",
+  "updated": "2027-01-02T06:16+00:00",
   "outlets": [
    "Al Jazeera",
    "BBC News",
@@ -14,13 +14,69 @@
   ],
   "stories": [
    {
-    "title": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
-    "text": "US President Donald Trump has raised tariffs on cars imported from Canada in the latest round of a trade war the White House had launched against its neighbour.",
+    "title": "Ukraine and Russia accuse each other of thousands of New Year truce violations",
+    "text": "Ukraine and Russia have accused each other of violating the latest truce thousands of times with drone attacks and shelling.",
     "outlet": "Sky News",
-    "url": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038",
-    "date": "2027-01-01T21:28+00:00",
+    "url": "https://news.sky.com/story/ukraine-and-russia-accuse-each-other-of-thousands-of-new-year-truce-violations-13629101",
+    "date": "2027-01-01T23:37+00:00",
     "topic": "Conflict",
     "others": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+      "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
+     },
+     {
+      "outlet": "CBS News",
+      "title": "Ukraine accuses Russia of killing 6 people during New Year truce",
+      "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "place": "Ukraine",
+    "lat": 49.2,
+    "lon": 31.3
+   },
+   {
+    "title": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
+    "text": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+    "date": "2027-01-02T05:41+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Iran war live: Trump’s US, Israel launch attacks on Iran; IRGC hits back",
+      "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump"
+     }
+    ],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "US raises tariffs on Canadian vehicles, auto parts",
+    "text": "Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement.",
+    "outlet": "DW",
+    "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-world-4025-rdf",
+    "date": "2027-01-01T21:28+00:00",
+    "topic": "Economy",
+    "others": [
+     {
+      "outlet": "Sky News",
+      "title": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
+      "url": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038"
+     },
      {
       "outlet": "New York Times",
       "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
@@ -42,109 +98,40 @@
     "lon": -98.7
    },
    {
-    "title": "Ukraine and Russia accuse each other of thousands of New Year truce violations",
-    "text": "Ukraine and Russia have accused each other of violating the latest truce thousands of times with drone attacks and shelling.",
-    "outlet": "Sky News",
-    "url": "https://news.sky.com/story/ukraine-and-russia-accuse-each-other-of-thousands-of-new-year-truce-violations-13629101",
-    "date": "2027-01-01T15:20+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "CBS News",
-      "title": "Ukraine accuses Russia of killing 6 people during New Year truce",
-      "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/"
-     },
-     {
-      "outlet": "BBC News",
-      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "place": "Ukraine",
-    "lat": 49.2,
-    "lon": 31.3
-   },
-   {
-    "title": "U.S. launches renewed airstrikes on Iran, President Trump confirms",
-    "text": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
-    "date": "2027-01-01T23:37+00:00",
+    "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
+    "text": "The US said it dropped the GBU-43 Massive Ordnance Air Blast munition - considered to be the military’s most powerful non-nuclear bomb - on an island in the strait of Hormuz US and Israel launch airstrikes against Iran as Trump…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+    "date": "2027-01-02T05:56+00:00",
     "topic": "Conflict",
     "others": [
      {
       "outlet": "New York Times",
-      "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
-      "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html"
+      "title": "Airstrikes on Iran Target Area Where Mojtaba Khamenei Was Believed to Be",
+      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html"
      }
     ],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
+    "place": "Iran",
+    "lat": 32.5,
+    "lon": 54.5
    },
    {
-    "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-    "text": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-    "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-    "date": "2027-01-01T22:20+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "New York Times",
-      "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
-      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html"
-     },
-     {
-      "outlet": "The Guardian",
-      "title": "Israeli strikes in Gaza kill at least 20 Palestinians",
-      "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank"
-     }
-    ],
-    "place": "Israel",
-    "lat": 31.5,
-    "lon": 35
-   },
-   {
-    "title": "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13",
-    "text": "Winter storms have battered India's Himalayan Jammu and Kashmir region for a week, unleashing deadly avalanches.",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
-    "date": "2027-01-01T16:45+00:00",
-    "topic": "Disaster",
-    "others": [
-     {
-      "outlet": "New York Times",
-      "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
-      "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html"
-     },
-     {
-      "outlet": "The Guardian",
-      "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
-      "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades"
-     }
-    ],
-    "place": "India",
-    "lat": 22.8,
-    "lon": 79.5
-   },
-   {
-    "title": "UK migrant crossings fall to lowest level in six years in 2026",
-    "text": "About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.",
+    "title": "Iran fires missiles after new joint US-Israeli attack",
+    "text": "US President Donald Trump says 'the long wait is over' as explosions are heard in Iran, Jerusalem and Tel Aviv.",
     "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
-    "date": "2027-01-01T22:52+00:00",
-    "topic": "Humanitarian",
+    "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+    "date": "2027-01-02T00:34+00:00",
+    "topic": "Conflict",
     "others": [
      {
-      "outlet": "UN News",
-      "title": "Refugee and migrant deaths at sea rise despite fewer crossings",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169092"
+      "outlet": "New York Times",
+      "title": "Tel Aviv, Jerusalem and other Israeli cities are under fire from Iranian missiles.",
+      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles"
      }
     ],
-    "place": "United Kingdom",
-    "lat": 53.8,
-    "lon": -2.6
+    "place": "Iran",
+    "lat": 32.5,
+    "lon": 54.5
    },
    {
     "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
@@ -165,31 +152,109 @@
     "lon": -78.9
    },
    {
-    "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-    "text": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+    "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+    "text": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
     "outlet": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-31T17:05+00:00",
+    "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+    "date": "2027-01-01T23:38+00:00",
     "topic": "Conflict",
     "others": [
      {
-      "outlet": "The Guardian",
-      "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-      "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
+      "outlet": "New York Times",
+      "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
+      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html"
      }
     ],
-    "place": "Iran",
-    "lat": 32.5,
-    "lon": 54.5
+    "place": "Israel",
+    "lat": 31.5,
+    "lon": 35
+   },
+   {
+    "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+    "text": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program.",
+    "outlet": "NPR",
+    "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+    "date": "2027-01-02T03:38+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "Cuba",
+    "lat": 21.6,
+    "lon": -78.9
    }
   ],
   "briefs": [
    {
-    "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
-    "text": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
+    "title": "The U.S. and Israel have launched new strikes against Iran",
+    "text": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
     "outlet": "NPR",
-    "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
-    "date": "2027-01-01T12:23+00:00",
+    "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+    "date": "2027-01-02T00:36+00:00",
+    "topic": "Conflict",
+    "others": [
+     {
+      "outlet": "New York Times",
+      "title": "Iran’s military says it has launched a ‘crushing’ response.",
+      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-military-says-it-has-launched-a-crushing-response"
+     }
+    ],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "US and Israel attack Iran again: What we know so far",
+    "text": "Israel reportedly tried to kill Iran's supreme leader as Tehran fires missiles and Gulf states brace for attacks.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+    "date": "2027-01-02T04:35+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+    "text": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant Middle East crisis – latest updates They used to call it the madman…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+    "date": "2027-01-02T02:24+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "U.S. releases report on Iran's \"efforts to target US officials\"",
+    "text": "The Trump administration released an intelligence analysis that alleged Iran is \"expanding its efforts to target US officials, military sites, and US and allied interests globally.\" It doesn't allege any specific future plot…",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/",
+    "date": "2027-01-02T05:52+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
+    "text": "Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’ Middle East crisis – latest updates Reaction to a new round of US-Israel joint strikes on Iran poured in from US lawmakers on both sides of…",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+    "date": "2027-01-02T00:30+00:00",
+    "topic": "Conflict",
+    "others": [],
+    "place": "United States",
+    "lat": 39.9,
+    "lon": -98.7
+   },
+   {
+    "title": "Congressional Democrats Vow to Curb Trump’s Use of Military Force",
+    "text": "“The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in,” Senator Chuck Schumer said in a statement.",
+    "outlet": "New York Times",
+    "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html",
+    "date": "2027-01-02T03:37+00:00",
     "topic": "Conflict",
     "others": [],
     "place": "United States",
@@ -209,77 +274,11 @@
     "lon": -98.7
    },
    {
-    "title": "Trump 'briefed that Cuban drones could target his Florida estate'",
-    "text": "Donald Trump said he was briefed, ahead of the US strike on Cuba, that its drones could target his Mar-a-Lago estate in Florida - the site of December's G20 summit of world leaders.",
-    "outlet": "Sky News",
-    "url": "https://news.sky.com/story/trump-claims-he-was-briefed-that-cuban-drones-could-target-his-florida-estate-13628984",
-    "date": "2026-12-31T21:22+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
-    "text": "Britain withdraws staff from Tehran and Israeli military on high alert amid flurry of diplomatic activity Donald Trump reportedly met with top national security advisers on Friday to discuss options for new military strikes on…",
-    "outlet": "The Guardian",
-    "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
-    "date": "2027-01-01T22:48+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "Did Iran supply Cuba with drones? What we know about US claims",
-    "text": "The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
-    "date": "2027-01-01T22:32+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "Iran",
-    "lat": 32.5,
-    "lon": 54.5
-   },
-   {
-    "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
-    "text": "Escalating violence in Gedaref state, in the eastern part of Sudan, is taking a devastating toll on civilians and driving further displacement, the UN humanitarian coordination office, OCHA, said on Thursday.",
-    "outlet": "UN News",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1169098",
-    "date": "2027-01-01T20:18+00:00",
-    "topic": "Conflict",
-    "others": [
-     {
-      "outlet": "Al Jazeera",
-      "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
-      "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss"
-     }
-    ],
-    "place": "Sudan",
-    "lat": 16,
-    "lon": 29.8
-   },
-   {
-    "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-    "text": "With conflict nearing fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the…",
-    "outlet": "The Guardian",
-    "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
-    "date": "2026-12-31T22:45+00:00",
-    "topic": "Conflict",
-    "others": [],
-    "place": "United States",
-    "lat": 39.9,
-    "lon": -98.7
-   },
-   {
-    "title": "After US airstrikes, an uneasy calm in Havana",
-    "text": "The markets are open, cafes are busy, and Havana appears calm. But after US airstrikes, fear hangs over Cuba's capital. Will Trump strike again, or can diplomacy prevent further escalation?",
-    "outlet": "DW",
-    "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-world-4025-rdf",
-    "date": "2026-12-31T15:46+00:00",
+    "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+    "text": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
+    "outlet": "NPR",
+    "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+    "date": "2027-01-01T12:23+00:00",
     "topic": "Conflict",
     "others": [],
     "place": "United States",
@@ -289,7 +288,7 @@
   ]
  },
  "costa-rica": {
-  "updated": "2027-01-01T23:38+00:00",
+  "updated": "2027-01-02T06:16+00:00",
   "outlets": [
    "Delfino.cr",
    "El Observador",
@@ -299,6 +298,26 @@
    "The Tico Times"
   ],
   "stories": [
+   {
+    "title": "Ataque conjunto de EE. UU. e Israel contra Irán en vivo: Bombardeo alcanzó el sitio nuclear de Fordo; descartan contaminación radiológica",
+    "text": "Los ejércitos de Estados Unidos e Israel lanzaron la mañana del sábado 2 de enero un ataque conjunto contra Irán, en donde se registraron múltiples explosiones en las principales ciudades. Siga en vivo la cobertura.",
+    "outlet": "La Nación",
+    "url": "https://www.nacion.com/el-mundo/ataque-conjunto-de-ee-uu-e-israel-contra-iran-en/7LXDF24CP5F6NAPNR4ZMS7VW2M/story/",
+    "date": "2027-01-02T05:21+00:00",
+    "topic": "Climate and nature",
+    "others": [
+     {
+      "outlet": "Monumental",
+      "title": "Estados Unidos e Israel lanzaron nuevos ataques contra Irán",
+      "url": "https://www.monumental.co.cr/2027/01/01/estados-unidos-e-israel-lanzaron-nuevos-ataques-contra-iran/"
+     },
+     {
+      "outlet": "El Observador",
+      "title": "Estados Unidos e Israel reanudan los bombardeos contra Irán, que advierte de una crisis económica mundial",
+      "url": "https://observador.cr/estados-unidos-e-israel-reanudan-los-bombardeos-contra-iran-que-advierte-de-una-crisis-economica-mundial/"
+     }
+    ]
+   },
    {
     "title": "¡Mucho frío y viento en último día del año! Empuje frío #11 ya está sobre el país",
     "text": "Se esperan lluvias para el litoral Caribe",
@@ -315,6 +334,60 @@
     ]
    },
    {
+    "title": "Si usted es hombre, vive en Limón y tiene entre 18 y 30 años… tiene alta probabilidad de morir asesinado, según director interino del OIJ",
+    "text": "La provincia registra una tasa de 47,4 homicidios por cada 100.000 habitantes, casi cuatro veces la del resto del país, que se ubica en 12,8.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/si-usted-es-hombre-vive-en-limon-y-tiene-entre-18-y-30-anos-tiene-alta-probabilidad-de-morir-asesinado-segun-director-interino-del-oij/",
+    "date": "2027-01-02T06:02+00:00",
+    "topic": "Crime and justice",
+    "others": [],
+    "place": "Limón",
+    "lat": 9.99,
+    "lon": -83.04
+   },
+   {
+    "title": "Costa Rica Ends 2026 With 858 Homicides as Killings Shift to Limón",
+    "text": "Costa Rica ended 2026 with 858 homicides, 12 fewer than 2025, as killings surged by 55 in Limón and fell by nearly 70 in San José, OIJ figures show.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2027/01/01/costa-rica-858-homicides-2026-limon",
+    "date": "2027-01-01T21:46+00:00",
+    "topic": "Crime and justice",
+    "others": [],
+    "place": "Limón",
+    "lat": 9.99,
+    "lon": -83.04
+   },
+   {
+    "title": "Río atmosférico golpea California con tornados y lluvias extremas: ¿puede un fenómeno similar afectar a Costa Rica?",
+    "text": "La geografía costarricense también favorece episodios de lluvias extraordinarias asociados al transporte de humedad.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/rio-atmosferico-golpea-california-con-tornados-y-lluvias-extremas-puede-un-fenomeno-similar-afectar-a-costa-rica/",
+    "date": "2027-01-02T06:03+00:00",
+    "topic": "Climate and nature",
+    "others": []
+   },
+   {
+    "title": "Video | Angustia a bordo: pasajero graba aterrizaje de emergencia de avión de JetBlue con 141 personas en Florida",
+    "text": "La aeronave procedente de Cartagena, Colombia, aterrizó sin desplegar su tren delantero. Cinco pasajeros fueron trasladados a un hospital.",
+    "outlet": "El Observador",
+    "url": "https://observador.cr/video-angustia-a-bordo-pasajero-graba-aterrizaje-de-emergencia-de-avion-de-jetblue-con-141-personas-en-florida/",
+    "date": "2027-01-02T02:53+00:00",
+    "topic": "Health",
+    "others": []
+   },
+   {
+    "title": "Rare Video Captures Mother and Baby Anteater in Costa Rica’s Corcovado",
+    "text": "A silky anteater and its baby were filmed in Costa Rica's Corcovado National Park. Watch the rare video and see why this tiny mammal is so hard to spot.",
+    "outlet": "The Tico Times",
+    "url": "https://ticotimes.net/2027/01/01/silky-anteater-baby-video-corcovado-costa-rica",
+    "date": "2027-01-01T23:30+00:00",
+    "topic": "General",
+    "others": [],
+    "place": "Corcovado",
+    "lat": 8.54,
+    "lon": -83.57
+   },
+   {
     "title": "BBC Mundo en San Vicente, una de las localidades de Ecuador más golpeadas por El Niño, con muertos y destrozos",
     "text": "A escala nacional, la emergencia suma ya 108 muertos y más de 188 mil personas damnificadas. El Niño ya entró en su fase madura.",
     "outlet": "El Observador",
@@ -322,31 +395,9 @@
     "date": "2027-01-01T19:00+00:00",
     "topic": "General",
     "others": []
-   },
-   {
-    "title": "Video | Australia recibe el 2027 con nueve toneladas de fuegos artificiales y un millón de espectadores en Sídney",
-    "text": "Una gigantesca cascada dorada descendió desde el puente de la bahía mientras el cielo estallaba en una sucesión de destellos.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/video-australia-recibe-el-2027-con-nueve-toneladas-de-fuegos-artificiales-y-un-millon-de-espectadores-en-sidney/",
-    "date": "2026-12-31T20:30+00:00",
-    "topic": "General",
-    "others": [
-     {
-      "outlet": "La Nación",
-      "title": "Sídney, la ‘capital mundial del Año Nuevo’, recibe 2027 con sus fuegos artificiales",
-      "url": "https://www.nacion.com/el-mundo/sidney-la-capital-mundial-del-ano-nuevo-recibe/4FZPEGWZSZE4FA4IGHREUDWHKA/story/"
-     }
-    ]
-   },
-   {
-    "title": "Video | Tornado con vientos de 129 km/h vuelca casa rodante con un hombre dentro en el condado de Los Ángeles",
-    "text": "El fenómeno se produjo el 31 de diciembre en Altadena, una comunidad devastada por los incendios forestales de 2025.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/video-tornado-con-vientos-de-129-km-h-vuelca-casa-rodante-con-un-hombre-dentro-en-el-condado-de-los-angeles/",
-    "date": "2027-01-01T22:53+00:00",
-    "topic": "Climate and nature",
-    "others": []
-   },
+   }
+  ],
+  "briefs": [
    {
     "title": "Fiscalía lleva a juicio a Jonathan Pérez alias ‘Tan’, el hombre que fue detenido junto a Diablo",
     "text": "Un grupo de 24 personas, incluido Jonathan Pérez Méndez, alias Tan, será sometido a juicio ante el Tribunal Penal de Limón desde el 4 de enero hasta el 2 de julio del 2027.",
@@ -369,31 +420,14 @@
     "others": []
    },
    {
-    "title": "La historia de 1.500 millones de personas: cómo es el museo más grande del mundo que inaugura India",
-    "text": "Este emblemático lugar de 175.000 m² será más grande que el Museo de Arte Moderno de Nueva York y el Louvre juntos.",
+    "title": "Video | Tornado con vientos de 129 km/h vuelca casa rodante con un hombre dentro en el condado de Los Ángeles",
+    "text": "El fenómeno se produjo el 31 de diciembre en Altadena, una comunidad devastada por los incendios forestales de 2025.",
     "outlet": "El Observador",
-    "url": "https://observador.cr/la-historia-de-1-500-millones-de-personas-como-es-el-museo-mas-grande-del-mundo-que-inaugura-india/",
-    "date": "2027-01-01T21:30+00:00",
-    "topic": "General",
+    "url": "https://observador.cr/video-tornado-con-vientos-de-129-km-h-vuelca-casa-rodante-con-un-hombre-dentro-en-el-condado-de-los-angeles/",
+    "date": "2027-01-01T22:53+00:00",
+    "topic": "Climate and nature",
     "others": []
    },
-   {
-    "title": "CNE actualiza alerta verde en cuatro regiones por empuje frío N.° 11: ráfagas de hasta 95 km/h y lluvias hasta el domingo",
-    "text": "Alerta para el Caribe, la Zona Norte, el Valle Central y el Pacífico Norte en plena temporada de vacaciones y celebraciones de fin de año.",
-    "outlet": "El Observador",
-    "url": "https://observador.cr/cne-actualiza-alerta-verde-en-cuatro-regiones-por-empuje-frio-n-11-rafagas-de-hasta-95-km-h-y-lluvias-hasta-el-domingo/",
-    "date": "2026-12-31T18:02+00:00",
-    "topic": "Climate and nature",
-    "others": [
-     {
-      "outlet": "La Nación",
-      "title": "CNE amplía alerta verde al Caribe por la influencia del empuje frío N.° 11",
-      "url": "https://www.nacion.com/sucesos/cne-amplia-alerta-verde-al-caribe-por-la/5VHCQHBNKRHBVG4PZ4R2EOWJBI/story/"
-     }
-    ]
-   }
-  ],
-  "briefs": [
    {
     "title": "Contraloría pide anular tres beneficios de la convención colectiva de la Municipalidad de Desamparados, por considerarlos irrazonables",
     "text": "La Contraloría General de la República (CGR) pidió a la Sala Constitucional anular tres beneficios de la Convención Colectiva de Trabajo de la Municipalidad de Desamparados, por considerarlos irrazonables.",
@@ -405,15 +439,6 @@
     "place": "Desamparados",
     "lat": 9.9,
     "lon": -84.06
-   },
-   {
-    "title": "El Salvador Draws More Tourists Than Costa Rica in First Nine Months of 2026",
-    "text": "El Salvador had more tourists from January to September 2026, then Costa Rica. See the latest UN Tourism and national figures.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2027/01/01/el-salvador-leads-costa-rica-tourists-2026",
-    "date": "2027-01-01T17:26+00:00",
-    "topic": "Economy",
-    "others": []
    },
    {
     "title": "Caso ‘agencia de sicarios’: Tribunal de Hatillo se apresta a dictar sentencia contra 9 acusados de asesinar a cuatro personas en un lapso de dos meses",
@@ -437,41 +462,20 @@
     "others": []
    },
    {
-    "title": "Fernández Promises 7 Major Projects for 2027, From Route 1 to Two Hospitals",
-    "text": "In her New Year message, President Fernández promised to speed up 7 projects in 2027, from Route 1 to new hospitals in Limón and Cartago.",
+    "title": "El Salvador Draws More Tourists Than Costa Rica in First Nine Months of 2026",
+    "text": "El Salvador had more tourists from January to September 2026, then Costa Rica. See the latest UN Tourism and national figures.",
     "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2027/01/01/fernandez-new-year-message-2027-projects",
-    "date": "2027-01-01T14:11+00:00",
-    "topic": "Health",
-    "others": [],
-    "place": "Limón",
-    "lat": 9.99,
-    "lon": -83.04
-   },
-   {
-    "title": "White-Lipped Peccaries Born in Costa Rica Park 18 Years After Species Vanished",
-    "text": "White-lipped peccaries have been born in Costa Rica's Piedras Blancas National Park, six months after 13 animals were moved there to restore the species.",
-    "outlet": "The Tico Times",
-    "url": "https://ticotimes.net/2027/01/01/white-lipped-peccaries-born-piedras-blancas-costa-rica",
-    "date": "2027-01-01T15:38+00:00",
-    "topic": "General",
+    "url": "https://ticotimes.net/2027/01/01/el-salvador-leads-costa-rica-tourists-2026",
+    "date": "2027-01-01T17:26+00:00",
+    "topic": "Economy",
     "others": []
    },
    {
-    "title": "Fotos | De Gal Gadot a las estrellas de ‘Élite’: Costa Rica vuelve a atraer a los famosos en Año Nuevo",
-    "text": "Playas, atardeceres, surf y hasta una cerveza Imperial figuran entre las imágenes que han despertado la atención de medios internacionales.",
+    "title": "La historia de 1.500 millones de personas: cómo es el museo más grande del mundo que inaugura India",
+    "text": "Este emblemático lugar de 175.000 m² será más grande que el Museo de Arte Moderno de Nueva York y el Louvre juntos.",
     "outlet": "El Observador",
-    "url": "https://observador.cr/de-gal-gadot-a-las-estrellas-de-elite-costa-rica-vuelve-a-atraer-a-los-famosos-en-ano-nuevo/",
-    "date": "2027-01-01T17:23+00:00",
-    "topic": "General",
-    "others": []
-   },
-   {
-    "title": "Vehículo cae a guindo y a río en Vuelta de Jorco, Aserrí",
-    "text": "La Cruz Roja Costarricense atiende este viernes 1.° de enero una emergencia Vuelta de Jorco, Aserrí, luego de que un vehículo liviano cayera a un guindo y terminara en un río.",
-    "outlet": "La Nación",
-    "url": "https://www.nacion.com/sucesos/vehiculo-cae-a-guindo-y-a-rio-en-vuelta-de-jorco/QSHPOBABOBDNPLEP4E226OD65U/story/",
-    "date": "2027-01-01T19:42+00:00",
+    "url": "https://observador.cr/la-historia-de-1-500-millones-de-personas-como-es-el-museo-mas-grande-del-mundo-que-inaugura-india/",
+    "date": "2027-01-01T21:30+00:00",
     "topic": "General",
     "others": []
    }
